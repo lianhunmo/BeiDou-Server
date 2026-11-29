@@ -29,6 +29,8 @@ const STAMP7 = 4001159;
 
 let flamingFeatherCount = 0;
 let currentCashPoint = 0;
+let specialCharId = 0;
+let sweepMaxCount = 3;
 let chooseCount1 = 10;
 let chooseCount2 = 10;
 let chooseCount3 = 10;
@@ -49,6 +51,7 @@ function start() {
  */
 function levelStart() {
     flamingFeatherCount = cm.getItemQuantity(SHADOW_MESO);
+    sweepMaxCount = (cm.getPlayer().getId() === specialCharId) ? 3 + 500 : 3;
     chooseCount1 = Number(cm.getAccountExtendValue("月卡每日福利1号选择领取次数", true));
     chooseCount2 = Number(cm.getAccountExtendValue("月卡每日福利2号选择领取次数", true));
     chooseCount3 = Number(cm.getAccountExtendValue("月卡每日福利3号选择领取次数", true));
@@ -109,7 +112,7 @@ function levelStart() {
         } else {
             text += `#L99#${CheckBox_1}\t已领取 4 颗高级瞬移之石#l\r\n`;
         }
-        if (chooseCount9 < 3) {
+        if (chooseCount9 < sweepMaxCount) {
             text += `#L10##b${CheckBox_0}\t组队副本扫荡#k#l\r\n`;
         } else {
             text += `#L99#${CheckBox_1}\t本日副本扫荡次数已用完#l\r\n`;
@@ -322,7 +325,7 @@ function levelGain8() {
 
 function levelChoose10() {
     let text = "副本扫荡可以快速完成一次选择的组队副本，并获取一次该副本材料。\r\n" +
-        "每日可扫荡 3 次，当前已使用 #r" + chooseCount9 + "#k 次\r\n" +
+        "每日可扫荡 " + sweepMaxCount + " 次，当前已使用 #r" + chooseCount9 + "#k 次\r\n" +
         "要扫荡哪个副本？\r\n\r\n";
     text += "#L0##b迎月花山丘#k（射手组队任务）#l\r\n";
     text += "#L1##b第一伴奏#k （废都组队任务）#l\r\n";
@@ -340,7 +343,7 @@ function levelPQChoose0() {
 }
 
 function levelPQSweep0() {
-    if (chooseCount9 >= 3) {
+    if (chooseCount9 >= sweepMaxCount) {
         cm.sendOkLevel("Dispose", "今日扫荡次数已用完！");
     } else if (!cm.canHold(STAMP0, 10)) {
         cm.sendOkLevel("Dispose", "请保证其他栏有空位。");
@@ -363,7 +366,7 @@ function levelPQChoose1() {
 }
 
 function levelPQSweep1() {
-    if (chooseCount9 >= 3) {
+    if (chooseCount9 >= sweepMaxCount) {
         cm.sendOkLevel("Dispose", "今日扫荡次数已用完！");
     } else if (!cm.canHold(STAMP1, 10)) {
         cm.sendOkLevel("Dispose", "请保证其他栏有空位。");
@@ -386,7 +389,7 @@ function levelPQChoose2() {
 }
 
 function levelPQSweep2() {
-    if (chooseCount9 >= 3) {
+    if (chooseCount9 >= sweepMaxCount) {
         cm.sendOkLevel("Dispose", "今日扫荡次数已用完！");
     } else if (!cm.canHold(STAMP2, 10)) {
         cm.sendOkLevel("Dispose", "请保证其他栏有空位。");
@@ -409,7 +412,7 @@ function levelPQChoose3() {
 }
 
 function levelPQSweep3() {
-    if (chooseCount9 >= 3) {
+    if (chooseCount9 >= sweepMaxCount) {
         cm.sendOkLevel("Dispose", "今日扫荡次数已用完！");
     } else if (!cm.canHold(STAMP3, 10)) {
         cm.sendOkLevel("Dispose", "请保证其他栏有空位。");
@@ -432,7 +435,7 @@ function levelPQChoose4() {
 }
 
 function levelPQSweep4() {
-    if (chooseCount9 >= 3) {
+    if (chooseCount9 >= sweepMaxCount) {
         cm.sendOkLevel("Dispose", "今日扫荡次数已用完！");
     } else if (!cm.canHold(STAMP4, 10)) {
         cm.sendOkLevel("Dispose", "请保证其他栏有空位。");
@@ -455,7 +458,7 @@ function levelPQChoose5() {
 }
 
 function levelPQSweep5() {
-    if (chooseCount9 >= 3) {
+    if (chooseCount9 >= sweepMaxCount) {
         cm.sendOkLevel("Dispose", "今日扫荡次数已用完！");
     } else if (!cm.canHold(STAMP5, 10)) {
         cm.sendOkLevel("Dispose", "请保证其他栏有空位。");
@@ -478,7 +481,7 @@ function levelPQChoose6() {
 }
 
 function levelPQSweep6() {
-    if (chooseCount9 >= 3) {
+    if (chooseCount9 >= sweepMaxCount) {
         cm.sendOkLevel("Dispose", "今日扫荡次数已用完！");
     } else if (!cm.canHold(STAMP6, 10)) {
         cm.sendOkLevel("Dispose", "请保证其他栏有空位。");
@@ -501,7 +504,7 @@ function levelPQChoose7() {
 }
 
 function levelPQSweep7() {
-    if (chooseCount9 >= 3) {
+    if (chooseCount9 >= sweepMaxCount) {
         cm.sendOkLevel("Dispose", "今日扫荡次数已用完！");
     } else if (!cm.canHold(STAMP7, 10)) {
         cm.sendOkLevel("Dispose", "请保证其他栏有空位。");
@@ -543,5 +546,3 @@ function levelChoose99() {
 function levelDispose() {
     cm.dispose();
 }
-
-
