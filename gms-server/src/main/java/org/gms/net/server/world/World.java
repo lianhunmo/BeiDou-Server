@@ -256,7 +256,10 @@ public class World {
         mountsSchedule = tman.register(new MountTirednessTask(this), MINUTES.toMillis(1), MINUTES.toMillis(1));
         merchantSchedule = tman.register(new HiredMerchantTask(this), 10 * MINUTES.toMillis(1), 10 * MINUTES.toMillis(1));
         timedMapObjectsSchedule = tman.register(new TimedMapObjectTask(this), MINUTES.toMillis(1), MINUTES.toMillis(1));
-        charactersSchedule = tman.registerWithFixedDelay(new CharacterAutosaverTask(this), HOURS.toMillis(1), HOURS.toMillis(1));
+        // 自动保存改为"分批滚动"：每 autosave_interval_seconds 保存一批角色，
+        // 把原本整点一次性保存所有角色的尖峰摊平，避免与晚高峰数据库写入互相拖慢。
+        long autosaveInterval = CharacterAutosaverTask.getIntervalMillis();
+        charactersSchedule = tman.registerWithFixedDelay(new CharacterAutosaverTask(this), autosaveInterval, autosaveInterval);
         marriagesSchedule = tman.register(new WeddingReservationTask(this), MINUTES.toMillis(GameConfig.getServerLong("wedding_reservation_interval")), MINUTES.toMillis(GameConfig.getServerLong("wedding_reservation_interval")));
         mapOwnershipSchedule = tman.register(new MapOwnershipTask(this), SECONDS.toMillis(20), SECONDS.toMillis(20));
         fishingSchedule = tman.register(new FishingTask(this), SECONDS.toMillis(10), SECONDS.toMillis(10));

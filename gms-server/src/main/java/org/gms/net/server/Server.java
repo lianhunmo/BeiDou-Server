@@ -1690,6 +1690,13 @@ public class Server {
         if (getWorlds() == null) {
             return;//already shutdown
         }
+
+        // 先关闭登录端口，避免关服过程中仍有新玩家/切服请求进来，
+        // 与正在执行的存档一起抢数据库连接。
+        if (loginServer != null) {
+            loginServer.stop();
+        }
+
         for (World w : getWorlds()) {
             w.shutdown();
         }
@@ -1712,7 +1719,6 @@ public class Server {
         ThreadManager.getInstance().stop();
         TimerManager.getInstance().purge();
         TimerManager.getInstance().stop();
-        loginServer.stop();
         online = false;
         log.info(I18nUtil.getLogMessage("Server.shutdownInternal.info4"));
         if (restart) {
@@ -1722,6 +1728,10 @@ public class Server {
             shuttingDown = false;
             getInstance().init();
         }
+    }
+
+    public boolean isShuttingDown() {
+        return shuttingDown;
     }
 
     public boolean isNextTime() {

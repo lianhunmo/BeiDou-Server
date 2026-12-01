@@ -15,9 +15,26 @@ mybatis-flex:
     mysql:
       type: com.alibaba.druid.pool.DruidDataSource
       driver-class-name: com.mysql.cj.jdbc.Driver
-      url: jdbc:mysql://localhost:3306/beidou?useUnicode=true&characterEncoding=utf-8&useSSL=false&serverTimezone=Asia/Shanghai
+      url: jdbc:mysql://localhost:3306/beidou_local?useUnicode=true&characterEncoding=utf-8&useSSL=false&serverTimezone=Asia/Shanghai&rewriteBatchedStatements=true
       username: root
       password: root
+      # Druid 连接池调优：默认最大连接数只有 8，且 maxWait 为 -1（无限等待），
+      # 晚高峰整点存档时单角色要写 10+ 张表，很容易打满连接导致所有请求线程排队卡死。
+      initial-size: 4
+      min-idle: 8
+      max-active: 32
+      # 连接池打满后最多等待 5s，超时抛出异常而不是无限期挂起
+      max-wait: 5000
+      # 空闲连接保活校验，避免 MySQL wait_timeout 回收后拿到失效连接
+      validation-query: SELECT 1
+      test-while-idle: true
+      test-on-borrow: false
+      test-on-return: false
+      keep-alive: true
+      time-between-eviction-runs-millis: 60000
+      min-evictable-idle-time-millis: 300000
+      # Druid 默认公平锁，高并发下吞吐较差
+      use-unfair-lock: true
   global-config:
     print-banner: false
 

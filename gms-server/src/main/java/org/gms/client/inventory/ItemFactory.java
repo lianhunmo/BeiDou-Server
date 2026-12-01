@@ -224,62 +224,66 @@ public enum ItemFactory {
                     ps.executeUpdate();
                 }
 
-                try (PreparedStatement psItem = con.prepareStatement("INSERT INTO `inventoryitems` VALUES (DEFAULT, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)", Statement.RETURN_GENERATED_KEYS)) {
-                    if (!items.isEmpty()) {
-                        for (Pair<Item, InventoryType> pair : items) {
-                            Item item = pair.getLeft();
-                            InventoryType mit = pair.getRight();
-                            psItem.setInt(1, value);
-                            psItem.setString(2, account ? null : String.valueOf(id));
-                            psItem.setString(3, account ? String.valueOf(id) : null);
-                            psItem.setInt(4, item.getItemId());
-                            psItem.setInt(5, mit.getType());
-                            psItem.setInt(6, item.getPosition());
-                            psItem.setInt(7, item.getQuantity());
-                            psItem.setString(8, item.getOwner());
-                            psItem.setInt(9, item.getPetId());      // thanks Daddy Egg for alerting a case of unique petid constraint breach getting raised
-                            psItem.setInt(10, item.getFlag());
-                            psItem.setLong(11, item.getExpiration());
-                            psItem.setString(12, item.getGiftFrom());
-                            psItem.executeUpdate();
+                // 复用同一条 INSERT 语句与同一个 PreparedStatement：
+                // 原先每件装备都要新建一条 PreparedStatement 并单独 executeUpdate，
+                // 一个满背包玩家会额外产生上百次语句编译与网络往返；
+                // 改为装备数据走 addBatch，统一 executeBatch 提交。
+                try (PreparedStatement psItem = con.prepareStatement("INSERT INTO `inventoryitems` VALUES (DEFAULT, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)", Statement.RETURN_GENERATED_KEYS);
+                     PreparedStatement psEquip = con.prepareStatement("INSERT INTO `inventoryequipment` VALUES (DEFAULT, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)")) {
+                    for (Pair<Item, InventoryType> pair : items) {
+                        Item item = pair.getLeft();
+                        InventoryType mit = pair.getRight();
+                        psItem.setInt(1, value);
+                        psItem.setString(2, account ? null : String.valueOf(id));
+                        psItem.setString(3, account ? String.valueOf(id) : null);
+                        psItem.setInt(4, item.getItemId());
+                        psItem.setInt(5, mit.getType());
+                        psItem.setInt(6, item.getPosition());
+                        psItem.setInt(7, item.getQuantity());
+                        psItem.setString(8, item.getOwner());
+                        psItem.setInt(9, item.getPetId());      // thanks Daddy Egg for alerting a case of unique petid constraint breach getting raised
+                        psItem.setInt(10, item.getFlag());
+                        psItem.setLong(11, item.getExpiration());
+                        psItem.setString(12, item.getGiftFrom());
+                        psItem.executeUpdate();
 
-                            if (mit.equals(InventoryType.EQUIP) || mit.equals(InventoryType.EQUIPPED)) {
-                                try (PreparedStatement psEquip = con.prepareStatement("INSERT INTO `inventoryequipment` VALUES (DEFAULT, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)")) {
-                                    try (ResultSet rs = psItem.getGeneratedKeys()) {
-                                        if (!rs.next()) {
-                                            throw new RuntimeException("Inserting item failed.");
-                                        }
-
-                                        psEquip.setLong(1, rs.getLong(1));
-                                    }
-
-                                    Equip equip = (Equip) item;
-                                    psEquip.setInt(2, equip.getUpgradeSlots());
-                                    psEquip.setInt(3, equip.getLevel());
-                                    psEquip.setInt(4, equip.getStr());
-                                    psEquip.setInt(5, equip.getDex());
-                                    psEquip.setInt(6, equip.getInt());
-                                    psEquip.setInt(7, equip.getLuk());
-                                    psEquip.setInt(8, equip.getHp());
-                                    psEquip.setInt(9, equip.getMp());
-                                    psEquip.setInt(10, equip.getWatk());
-                                    psEquip.setInt(11, equip.getMatk());
-                                    psEquip.setInt(12, equip.getWdef());
-                                    psEquip.setInt(13, equip.getMdef());
-                                    psEquip.setInt(14, equip.getAcc());
-                                    psEquip.setInt(15, equip.getAvoid());
-                                    psEquip.setInt(16, equip.getHands());
-                                    psEquip.setInt(17, equip.getSpeed());
-                                    psEquip.setInt(18, equip.getJump());
-                                    psEquip.setInt(19, 0);
-                                    psEquip.setInt(20, equip.getVicious());
-                                    psEquip.setInt(21, equip.getItemLevel());
-                                    psEquip.setInt(22, equip.getItemExp());
-                                    psEquip.setInt(23, equip.getRingId());
-                                    psEquip.executeUpdate();
+                        if (mit.equals(InventoryType.EQUIP) || mit.equals(InventoryType.EQUIPPED)) {
+                            try (ResultSet rs = psItem.getGeneratedKeys()) {
+                                if (!rs.next()) {
+                                    throw new RuntimeException("Inserting item failed.");
                                 }
+
+                                psEquip.setLong(1, rs.getLong(1));
                             }
+
+                            Equip equip = (Equip) item;
+                            psEquip.setInt(2, equip.getUpgradeSlots());
+                            psEquip.setInt(3, equip.getLevel());
+                            psEquip.setInt(4, equip.getStr());
+                            psEquip.setInt(5, equip.getDex());
+                            psEquip.setInt(6, equip.getInt());
+                            psEquip.setInt(7, equip.getLuk());
+                            psEquip.setInt(8, equip.getHp());
+                            psEquip.setInt(9, equip.getMp());
+                            psEquip.setInt(10, equip.getWatk());
+                            psEquip.setInt(11, equip.getMatk());
+                            psEquip.setInt(12, equip.getWdef());
+                            psEquip.setInt(13, equip.getMdef());
+                            psEquip.setInt(14, equip.getAcc());
+                            psEquip.setInt(15, equip.getAvoid());
+                            psEquip.setInt(16, equip.getHands());
+                            psEquip.setInt(17, equip.getSpeed());
+                            psEquip.setInt(18, equip.getJump());
+                            psEquip.setInt(19, 0);
+                            psEquip.setInt(20, equip.getVicious());
+                            psEquip.setInt(21, equip.getItemLevel());
+                            psEquip.setInt(22, equip.getItemExp());
+                            psEquip.setInt(23, equip.getRingId());
+                            psEquip.addBatch();
                         }
+                    }
+                    if (!items.isEmpty()) {
+                        psEquip.executeBatch();
                     }
                 }
                 if (ownTransaction) {

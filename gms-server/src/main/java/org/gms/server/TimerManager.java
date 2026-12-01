@@ -36,6 +36,7 @@ import java.util.concurrent.atomic.AtomicInteger;
 
 import static java.util.concurrent.TimeUnit.MILLISECONDS;
 import static java.util.concurrent.TimeUnit.MINUTES;
+import static java.util.concurrent.TimeUnit.SECONDS;
 
 public class TimerManager implements TimerManagerMBean {
     private static final Logger log = LoggerFactory.getLogger(TimerManager.class);
@@ -69,6 +70,9 @@ public class TimerManager implements TimerManagerMBean {
         });
         //this is a no-no, it actually does nothing..then why the fuck are you doing it?
         stpe.setContinueExistingPeriodicTasksAfterShutdownPolicy(false);
+        // 关服时不再执行排队中的一次性延时任务（例如已排期的关服、公告等），
+        // 避免它们拖住线程池退出，影响后续存档流程。
+        stpe.setExecuteExistingDelayedTasksAfterShutdownPolicy(false);
         stpe.setRemoveOnCancelPolicy(true);
 
         stpe.setKeepAliveTime(5, MINUTES);
@@ -77,8 +81,40 @@ public class TimerManager implements TimerManagerMBean {
         ses = stpe;
     }
 
+    /**
+     * 优雅停止定时任务线程池。
+     * <p>
+     * 原实现直接 shutdownNow()，会中断正在执行的定时任务线程：若此时该线程正在写库
+     * （例如角色存档、CharacterSaveService 的周期保存），JDBC socket 读会被打断，
+     * 抛出 "SQLException: interrupt"，存档失败甚至丢数据。
+     * 因此这里先 shutdown 等待正在运行的任务自然结束，超时才强制中断。
+     */
     public void stop() {
-        ses.shutdownNow();
+        ScheduledThreadPoolExecutor executor = ses;
+        if (executor == null) {
+            return;
+        }
+        if (executor.isShutdown()) {
+            return;
+        }
+
+        executor.shutdown();
+
+        // 关服流程本身可能就跑在定时任务线程上（例如定时关服），
+        // 此时等待线程池结束会等到自己，只能先返回，由该线程执行完剩余流程。
+        if (Thread.currentThread().getName().startsWith("TimerManager-Worker")) {
+            return;
+        }
+
+        try {
+            if (!executor.awaitTermination(10, SECONDS)) {
+                log.warn("TimerManager did not terminate in 10s, forcing shutdownNow");
+                executor.shutdownNow();
+            }
+        } catch (InterruptedException e) {
+            executor.shutdownNow();
+            Thread.currentThread().interrupt();
+        }
     }
 
     public Runnable purge() {//Yay?

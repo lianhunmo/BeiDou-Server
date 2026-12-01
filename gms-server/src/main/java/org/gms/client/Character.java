@@ -8027,26 +8027,31 @@ public class Character extends AbstractCharacterObject {
                         psStatus.setInt(7, qs.getCompleted());
                         psStatus.executeUpdate();
 
+                        // questprogress/medalmaps 依赖 queststatus 的自增主键，无法与服务端批量插入合并，
+                        // 但可以先把两批数据累积起来，最后统一 executeBatch 提交，
+                        // 避免每个任务各触发两次网络往返（任务多时是上百次）。
                         try (ResultSet rs = psStatus.getGeneratedKeys()) {
                             rs.next();
+                            long statusId = rs.getLong(1);
                             for (int mob : qs.getProgress().keySet()) {
                                 psProgress.setInt(1, id);
-                                psProgress.setLong(2, rs.getLong(1));
+                                psProgress.setLong(2, statusId);
                                 psProgress.setInt(3, mob);
                                 psProgress.setString(4, qs.getProgress(mob));
                                 psProgress.addBatch();
                             }
-                            psProgress.executeBatch();
 
                             for (int i = 0; i < qs.getMedalMaps().size(); i++) {
                                 psMedal.setInt(1, id);
-                                psMedal.setLong(2, rs.getLong(1));
+                                psMedal.setLong(2, statusId);
                                 psMedal.setInt(3, qs.getMedalMaps().get(i));
                                 psMedal.addBatch();
                             }
-                            psMedal.executeBatch();
                         }
                     }
+
+                    psProgress.executeBatch();
+                    psMedal.executeBatch();
                 }
 
                 FamilyEntry familyEntry = getFamilyEntry(); //save family rep
