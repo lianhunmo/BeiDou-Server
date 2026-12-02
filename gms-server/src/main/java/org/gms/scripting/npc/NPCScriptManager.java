@@ -200,21 +200,22 @@ public class NPCScriptManager extends AbstractScriptManager {
                             dispose(c, true);
                             return;
                         }
-                        iv.invokeFunction("level" + nextLevelContext.getPrefix() + selection);
+                        String prefix = nextLevelContext.getPrefix() == null ? "" : nextLevelContext.getPrefix();
+                        iv.invokeFunction("level" + prefix + selection);
                     }
                     case NextLevelType.GET_INPUT_NUMBER, NextLevelType.SEND_NEXT_SELECT -> {
                         if (mode == 0) {
                             dispose(c, true);
                             return;
                         }
-                        iv.invokeFunction("level" + nextLevelContext.getNextLevel(), selection);
+                        invokeLevel(iv, c, nextLevelContext.getNextLevel(), selection);
                     }
                     case NextLevelType.GET_INPUT_TEXT -> {
                         if (mode == 0) {
                             dispose(c, true);
                             return;
                         }
-                        iv.invokeFunction("level" + nextLevelContext.getNextLevel(), c.getCM().getText());
+                        invokeLevel(iv, c, nextLevelContext.getNextLevel(), c.getCM().getText());
                     }
                     case NextLevelType.SEND_LAST_NEXT, NextLevelType.SEND_NEXT, NextLevelType.SEND_LAST,
                          NextLevelType.SEND_OK, NextLevelType.SEND_ACCEPT_DECLINE, NextLevelType.SEND_YES_NO -> {
@@ -223,9 +224,9 @@ public class NPCScriptManager extends AbstractScriptManager {
                             return;
                         }
                         if (mode == 0) {
-                            iv.invokeFunction("level" + nextLevelContext.getLastLevel());
+                            invokeLevel(iv, c, nextLevelContext.getLastLevel());
                         } else {
-                            iv.invokeFunction("level" + nextLevelContext.getNextLevel());
+                            invokeLevel(iv, c, nextLevelContext.getNextLevel());
                         }
                     }
                     default -> {
@@ -242,6 +243,14 @@ public class NPCScriptManager extends AbstractScriptManager {
                 c.releaseClient();
             }
         }
+    }
+
+    private void invokeLevel(Invocable iv, Client c, String level, Object... args) throws NoSuchMethodException, ScriptException {
+        if (level == null) {
+            dispose(c, true);
+            return;
+        }
+        iv.invokeFunction("level" + level, args);
     }
 
     public void dispose(NPCConversationManager cm) {
