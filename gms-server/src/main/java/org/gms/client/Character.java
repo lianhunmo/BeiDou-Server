@@ -2600,10 +2600,8 @@ public class Character extends AbstractCharacterObject {
 
     public void giveDebuff(final Disease disease, MobSkill skill) {
         if (!hasDisease(disease) && getDiseasesSize() < 2) {
-            if (!(disease == Disease.SEDUCE || disease == Disease.STUN)) {
-                if (hasActiveBuff(Bishop.HOLY_SHIELD)) {
-                    return;
-                }
+            if (hasActiveBuff(Bishop.HOLY_SHIELD)) {
+                return;
             }
 
             chrLock.lock();
