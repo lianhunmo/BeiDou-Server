@@ -67,6 +67,7 @@ function action(mode, type, selection) {
     } else if (status === 1) {
         let text = "你想让我帮你做什么呢？\r\n\r\n#L0##b我想使用神秘力量进行重生#l\r\n#L3##b我想通过奋斗进行重生#l\r\n#L2##b找回遗失的的属性点#k#l";
         text += "\r\n#L4##b技能学习#k#l";
+        text += "\r\n#L5##b一键转职#k#l";
         text += "\r\n#L1##b现在什么都不想做...#k#l";
         cm.sendSimple(text);
     } else if (status === 2) {
@@ -108,7 +109,15 @@ function action(mode, type, selection) {
                 cm.dispose();
                 cm.openNpc(cm.getNpc(), "技能学习");
             } else {
-                cm.sendOk("只有经历过重生的冒险者才能进行技能学习。");
+                cm.sendOk("只有经历过重生的冒险者才能使用技能学习。");
+                cm.dispose();
+            }
+        } else if (selection === 5) {
+            if (cm.getChar().getReborns() > 0) {
+                cm.dispose();
+                cm.openNpc(cm.getNpc(), "一键转职");
+            } else {
+                cm.sendOk('只有经历过重生的冒险者才能使用一键转职。');
                 cm.dispose();
             }
         } else if (selection === 1) {

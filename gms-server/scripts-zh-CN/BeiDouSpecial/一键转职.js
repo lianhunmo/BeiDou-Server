@@ -36,6 +36,8 @@ function levelStart() {
                 text += "#L3#飞侠#l\r\n";
                 text += "#L4#海盗#l\r\n";
                 cm.sendSelectLevel("SelectFirstJob", text);
+            } else {
+                cm.sendOkLevel("Dispose", "你当前不符合转职条件！");
             }
         } else if (charCurrentJobId % 100 == 0 && charCurrentLevel > 29)
         {
