@@ -30,7 +30,7 @@ var OldTitle ="\t\t\t\t\t"+mogu+"#e欢迎来到#r小时候#k帮助中心"+mogu+"
 var status = -1;
 
 // 维护补偿入口显示时间：开始时间起 3 天内（月份从 0 开始，10 表示 11 月）
-var COMPENSATION_START_TIME = new Date(2026, 10, 17, 0, 0, 0).getTime();
+var COMPENSATION_START_TIME = new Date(2026, 12, 3, 0, 0, 0).getTime();
 var COMPENSATION_DURATION_DAYS = 3;
 var COMPENSATION_END_TIME = COMPENSATION_START_TIME + COMPENSATION_DURATION_DAYS * 24 * 60 * 60 * 1000 - 1;
 

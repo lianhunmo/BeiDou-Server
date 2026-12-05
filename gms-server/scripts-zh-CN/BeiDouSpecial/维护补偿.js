@@ -2,18 +2,18 @@
  * @description 维护补偿
  * @author
  */
-const COMPENSATION_START_TIME = new Date(2026, 10, 17, 0, 0, 0).getTime();  // 注意：月份从0开始，10表示11月
-const COMPENSATION_END_TIME   = new Date(2026, 10, 24, 23, 59, 59).getTime(); // 2026-11-24 23:59:59
+const COMPENSATION_START_TIME = new Date(2026, 11, 3, 0, 0, 0).getTime();  // 注意：月份从0开始，10表示11月
+const COMPENSATION_END_TIME   = new Date(2026, 11, 5, 23, 59, 59).getTime();
 
-const ACCOUNT_COMPENSATION_KEY = "维护补偿领取_20261117";
+const ACCOUNT_COMPENSATION_KEY = "维护补偿领取_20261203";
 
 const EXP_COUPON_2X_1H30M = 5211049;
-const AP_RESET_SCROLL = 5050000;
-const VIP_TELEPORT_ROCK = 5041000;
+const AP_RESET_SCROLL = 2022282;
+const VIP_TELEPORT_ROCK = 2022283;
 
 const EXP_COUPON_COUNT = 1;
-const AP_RESET_SCROLL_COUNT = 20;
-const VIP_TELEPORT_ROCK_COUNT = 10;
+const AP_RESET_SCROLL_COUNT = 5;
+const VIP_TELEPORT_ROCK_COUNT = 5;
 const COMPENSATION_MESOS = 100000;
 const COMPENSATION_CASH = 10000;
 
@@ -55,10 +55,10 @@ function compensationStart() {
 
 function getRewardListText() {
     let text = "本次补偿内容：\r\n";
-    text += "#b#z" + EXP_COUPON_2X_1H30M + "##k #b#i" + EXP_COUPON_2X_1H30M + "##k x" + EXP_COUPON_COUNT + "\r\n";
-    text += "#b" + AP_RESET_SCROLL_COUNT + "张 #z" + AP_RESET_SCROLL + "##k #b#i" + AP_RESET_SCROLL + "##k\r\n";
-    text += "#b" + VIP_TELEPORT_ROCK_COUNT + "颗 #z" + VIP_TELEPORT_ROCK + "##k #b#i" + VIP_TELEPORT_ROCK + "##k\r\n";
-    text += "金币 #b" + COMPENSATION_MESOS + "#k\r\n";
+    // text += "#b#z" + EXP_COUPON_2X_1H30M + "##k #b#i" + EXP_COUPON_2X_1H30M + "##k x" + EXP_COUPON_COUNT + "\r\n";
+    text += "#b" + AP_RESET_SCROLL_COUNT + "份 #z" + AP_RESET_SCROLL + "##k #b#i" + AP_RESET_SCROLL + "##k\r\n";
+    text += "#b" + VIP_TELEPORT_ROCK_COUNT + "份 #z" + VIP_TELEPORT_ROCK + "##k #b#i" + VIP_TELEPORT_ROCK + "##k\r\n";
+    // text += "金币 #b" + COMPENSATION_MESOS + "#k\r\n";
     text += "抵用券 #b" + COMPENSATION_CASH + "#k\r\n";
     return text;
 }
@@ -126,19 +126,19 @@ function levelGainMaintenanceReward() {
         return;
     }
 
-    cm.gainItem(EXP_COUPON_2X_1H30M, 1, false, true, 7200000);
+    // cm.gainItem(EXP_COUPON_2X_1H30M, 1, false, true, 7200000);
     cm.gainItem(AP_RESET_SCROLL, AP_RESET_SCROLL_COUNT);
     cm.gainItem(VIP_TELEPORT_ROCK, VIP_TELEPORT_ROCK_COUNT);
-    cm.gainMeso(COMPENSATION_MESOS);
+    // cm.gainMeso(COMPENSATION_MESOS);
     cm.getPlayer().getCashShop().gainCash(2, COMPENSATION_CASH);
 
     cm.saveOrUpdateAccountExtendValue(ACCOUNT_COMPENSATION_KEY, "1");
 
     let text = "恭喜你已领取维护补偿：\r\n";
-    text += "#b#z" + EXP_COUPON_2X_1H30M + "##k #b#i" + EXP_COUPON_2X_1H30M + "##k x" + EXP_COUPON_COUNT + "\r\n";
-    text += "#b" + AP_RESET_SCROLL_COUNT + "张 #z" + AP_RESET_SCROLL + "##k #b#i" + AP_RESET_SCROLL + "##k\r\n";
-    text += "#b" + VIP_TELEPORT_ROCK_COUNT + "颗 #z" + VIP_TELEPORT_ROCK + "##k #b#i" + VIP_TELEPORT_ROCK + "##k\r\n";
-    text += "金币 #b" + COMPENSATION_MESOS + "#k\r\n";
+    // text += "#b#z" + EXP_COUPON_2X_1H30M + "##k #b#i" + EXP_COUPON_2X_1H30M + "##k x" + EXP_COUPON_COUNT + "\r\n";
+    text += "#b" + AP_RESET_SCROLL_COUNT + "份 #z" + AP_RESET_SCROLL + "##k #b#i" + AP_RESET_SCROLL + "##k\r\n";
+    text += "#b" + VIP_TELEPORT_ROCK_COUNT + "份 #z" + VIP_TELEPORT_ROCK + "##k #b#i" + VIP_TELEPORT_ROCK + "##k\r\n";
+    // text += "金币 #b" + COMPENSATION_MESOS + "#k\r\n";
     text += "抵用券 #b" + COMPENSATION_CASH + "#k\r\n";
 
     cm.dropMessage(0, "你已成功领取了维护补偿！");
