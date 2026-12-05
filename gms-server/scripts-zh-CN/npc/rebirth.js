@@ -28,6 +28,7 @@ let jobId = 0;
 const EVENT_TROPHY = 4000038;
 let COST_EVENT_TROPHY = 100;
 let choice = 0;
+let menu = 0;
 let rebornAPPerCount = 200;
 
 const ITEM_COST_MAP = new Map([
@@ -65,66 +66,98 @@ function action(mode, type, selection) {
         text += "4.已学习过的技能和技能书不需要重复学习\r\n";
         cm.sendNext(text);
     } else if (status === 1) {
-        let text = "你想让我帮你做什么呢？\r\n\r\n#L0##b我想使用神秘力量进行重生#l\r\n#L3##b我想通过奋斗进行重生#l\r\n#L2##b找回遗失的的属性点#k#l";
-        text += "\r\n#L4##b技能学习#k#l";
-        text += "\r\n#L5##b一键转职#k#l";
-        text += "\r\n#L1##b现在什么都不想做...#k#l";
+        let text = "你想让我帮你做什么呢？\r\n\r\n#L0##b我要转生#l\r\n#L1##b重生者特权#k#l";
+        text += "\r\n#L2##b现在什么都不想做...#k#l";
         cm.sendSimple(text);
     } else if (status === 2) {
         if (selection === 0) {
-            choice = 0;
-            let itemQuantity = cm.getItemQuantity(EVENT_TROPHY);
-            if (itemQuantity < COST_EVENT_TROPHY) {
-                cm.sendOk("你的 #r#z" + EVENT_TROPHY + "##k 不够" + COST_EVENT_TROPHY + "个，无法重生。");
-                cm.dispose();
-            } else if (cm.getChar().getLevel() === cm.getChar().getMaxClassLevel()) {
-                cm.sendSimple("我明白了... 你想选择哪条路？\r\n\r\n#L0##b冒险家（新手）#l\r\n");
-            } else {
-                cm.sendOk("看起来你的冒险之旅还没有结束……当你达到等级 " + cm.getChar().getMaxClassLevel() +"时再回来吧。");
-                cm.dispose();
-            }
-        } else if (selection === 3) {
-            choice = 1;
-            if (cm.getChar().getLevel() === cm.getChar().getMaxClassLevel()) {
-                let text = "我明白了... 想要重生需要：\r\n\r\n";
-                text = buildExchangeInfoMessage(text);
-                text += "你想选择哪条路？\r\n\r\n#L0##b冒险家（新手）#l\r\n";
-                cm.sendSimple(text);
-            } else {
-                cm.sendOk("看起来你的冒险之旅还没有结束……当你达到等级 " + cm.getChar().getMaxClassLevel() +"时再回来吧。");
-                cm.dispose();
-            }
-        } else if (selection === 2) {
-            let rebornAPCount = Number(cm.getAccountExtendValue("重生属性点"));
-            if (rebornAPCount > 0) {
-                cm.getChar().rewardRebirthAp();
-                cm.saveOrUpdateAccountExtendValue("重生属性点", "0");
-                cm.sendOk(`你已恢复 #b${rebornAPCount}#k 属性点!`)
-            } else {
-                cm.sendOk(`你本次重生已领取过属性点!`)
-            }
-            cm.dispose();
-        } else if (selection === 4) {
-            if (cm.getChar().getReborns() > 0) {
-                cm.dispose();
-                cm.openNpc(cm.getNpc(), "技能学习");
-            } else {
-                cm.sendOk("只有经历过重生的冒险者才能使用技能学习。");
-                cm.dispose();
-            }
-        } else if (selection === 5) {
-            if (cm.getChar().getReborns() > 0) {
-                cm.dispose();
-                cm.openNpc(cm.getNpc(), "一键转职");
-            } else {
-                cm.sendOk('只有经历过重生的冒险者才能使用一键转职。');
-                cm.dispose();
-            }
+            menu = 1;
+            cm.sendSimple("请选择重生方式：\r\n\r\n#L0##b我想使用神秘力量进行重生#l\r\n#L1##b我想通过奋斗进行重生#k#l");
         } else if (selection === 1) {
-            cm.sendOk("后会有期!")
+            menu = 2;
+            let text = "重生者特权：\r\n\r\n";
+            text += "#L0##b找回遗失的的属性点#k#l";
+            text += "\r\n#L1##b技能学习#k#l";
+            text += "\r\n#L2##b一键转职#k#l";
+            text += "\r\n#L3##b领取转生戒指#k#l";
+            cm.sendSimple(text);
+        } else if (selection === 2) {
+            cm.sendOk("后会有期!");
             cm.dispose();
         }
     } else if (status === 3) {
+        if (menu === 1) {
+            if (selection === 0) {
+                choice = 0;
+                let itemQuantity = cm.getItemQuantity(EVENT_TROPHY);
+                if (itemQuantity < COST_EVENT_TROPHY) {
+                    cm.sendOk("你的 #r#z" + EVENT_TROPHY + "##k 不够" + COST_EVENT_TROPHY + "个，无法重生。");
+                    cm.dispose();
+                } else if (cm.getChar().getLevel() === cm.getChar().getMaxClassLevel()) {
+                    cm.sendSimple("我明白了... 你想选择哪条路？\r\n\r\n#L0##b冒险家（新手）#l\r\n");
+                } else {
+                    cm.sendOk("看起来你的冒险之旅还没有结束……当你达到等级 " + cm.getChar().getMaxClassLevel() +"时再回来吧。");
+                    cm.dispose();
+                }
+            } else if (selection === 1) {
+                choice = 1;
+                if (cm.getChar().getLevel() === cm.getChar().getMaxClassLevel()) {
+                    let text = "我明白了... 想要重生需要：\r\n\r\n";
+                    text = buildExchangeInfoMessage(text);
+                    text += "你想选择哪条路？\r\n\r\n#L0##b冒险家（新手）#l\r\n";
+                    cm.sendSimple(text);
+                } else {
+                    cm.sendOk("看起来你的冒险之旅还没有结束……当你达到等级 " + cm.getChar().getMaxClassLevel() +"时再回来吧。");
+                    cm.dispose();
+                }
+            }
+        } else if (menu === 2) {
+            if (selection === 0) {
+                let rebornAPCount = Number(cm.getAccountExtendValue("重生属性点"));
+                if (rebornAPCount > 0) {
+                    cm.getChar().rewardRebirthAp();
+                    cm.saveOrUpdateAccountExtendValue("重生属性点", "0");
+                    cm.sendOk(`你已恢复 #b${rebornAPCount}#k 属性点!`)
+                } else {
+                    cm.sendOk(`你本次重生已领取过属性点!`)
+                }
+                cm.dispose();
+            } else if (selection === 1) {
+                if (cm.getChar().getReborns() > 0) {
+                    cm.dispose();
+                    cm.openNpc(cm.getNpc(), "技能学习");
+                } else {
+                    cm.sendOk("只有经历过重生的冒险者才能使用技能学习。");
+                    cm.dispose();
+                }
+            } else if (selection === 2) {
+                if (cm.getChar().getReborns() > 0) {
+                    cm.dispose();
+                    cm.openNpc(cm.getNpc(), "一键转职");
+                } else {
+                    cm.sendOk('只有经历过重生的冒险者才能使用一键转职。');
+                    cm.dispose();
+                }
+            } else if (selection === 3) {
+                let reborns = cm.getChar().getReborns();
+                if (reborns <= 0) {
+                    cm.sendOk("只有经历过重生的冒险者才能领取转生戒指。");
+                    cm.dispose();
+                } else {
+                    let ringId = reborns >= 5 ? 1112439 : 1112434 + reborns;
+                    if (cm.haveItem(ringId) || cm.getPlayer().haveItemEquipped(ringId)) {
+                        cm.sendOk("你已经领取过 #b#t" + ringId + "##k 了。");
+                    } else if (!cm.canHold(ringId)) {
+                        cm.sendOk("你的背包空间不足，无法领取 #b#t" + ringId + "##k。");
+                    } else {
+                        cm.gainItem(ringId, 1);
+                        cm.sendOk("你已领取 #b#t" + ringId + "##k！");
+                    }
+                    cm.dispose();
+                }
+            }
+        }
+    } else if (status === 4) {
         // 0 => beginner, 1000 => noblesse, 2000 => legend
         // makes this very easy :-)
         jobId = selection * 1000;
@@ -135,7 +168,7 @@ function action(mode, type, selection) {
         else if (selection === 2) job = "战神（战童）";
         cm.sendYesNo("你确定要重生成为一个 #r" + job + "#k 吗？");
     }
-    else if (status === 4) {
+    else if (status === 5) {
         if (choice == 0) {
             cm.gainItem(EVENT_TROPHY, -COST_EVENT_TROPHY);
         } else {
