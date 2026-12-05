@@ -1373,6 +1373,7 @@ public class Monster extends AbstractLoadedLife {
                 for (MonsterStatus ms : statups) {
                     debuffMobStat(ms);
                 }
+                debuffReflect();
             } else {    // is a crash skill
                 int i = (skillid == Crusader.ARMOR_CRASH ? 1 : (skillid == WhiteKnight.MAGIC_CRASH ? 2 : 0));
                 debuffMobStat(statups[i]);
@@ -1396,6 +1397,21 @@ public class Monster extends AbstractLoadedLife {
                     }
                 }
             }
+        }
+    }
+
+    private void debuffReflect() {
+        MonsterStatus[] reflectStats = {MonsterStatus.WEAPON_REFLECT, MonsterStatus.MAGIC_REFLECT};
+        MonsterStatus[] immunityStats = {MonsterStatus.WEAPON_IMMUNITY, MonsterStatus.MAGIC_IMMUNITY};
+        for (int i = 0; i < reflectStats.length; i++) {
+            MonsterStatusEffect effect = getStati(reflectStats[i]);
+            if (effect == null) {
+                continue;
+            }
+            if (effect.getStati().containsKey(immunityStats[i])) {
+                debuffMobStat(immunityStats[i]);
+            }
+            debuffMobStat(reflectStats[i]);
         }
     }
 
