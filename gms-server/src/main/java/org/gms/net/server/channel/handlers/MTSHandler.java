@@ -29,6 +29,7 @@ import org.gms.client.inventory.InventoryType;
 import org.gms.client.inventory.Item;
 import org.gms.client.inventory.manipulator.InventoryManipulator;
 import org.gms.client.processor.npc.DueyProcessor;
+import org.gms.constants.id.ItemId;
 import org.gms.constants.inventory.ItemConstants;
 import org.gms.net.AbstractPacketHandler;
 import org.gms.net.packet.InPacket;
@@ -68,6 +69,13 @@ public final class MTSHandler extends AbstractPacketHandler {
             case 2: { //put item up for sale
                 byte itemtype = p.readByte();
                 int itemid = p.readInt();
+                if (ItemId.isIntruderRing(itemid)) {
+                    c.getPlayer().dropMessage(1, "不速之客戒指无法在拍卖行出售。");
+                    c.sendPacket(getMTS(1, 0, 0));
+                    c.sendPacket(PacketCreator.transferInventory(getTransfer(c.getPlayer().getId())));
+                    c.sendPacket(PacketCreator.notYetSoldInv(getNotYetSold(c.getPlayer().getId())));
+                    return;
+                }
                 p.readShort();
                 p.skip(7);
                 short stars = 1;

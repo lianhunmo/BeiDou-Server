@@ -1883,6 +1883,16 @@ public class ItemInformationProvider {
             return false;
         }
 
+        if (ItemId.isIntruderRing(id)) {
+            for (Item item : chr.getInventory(InventoryType.EQUIPPED).list()) {
+                if (item.getPosition() != dst && ItemId.isIntruderRing(item.getItemId())) {
+                    chr.dropMessage(1, I18nUtil.getMessage("ItemInformationProvider.equip.message.ringOnly"));
+                    equip.wear(false);
+                    return false;
+                }
+            }
+        }
+
         if (chr.getJob() == Job.SUPERGM || chr.getJob() == Job.GM) {
             equip.wear(true);
             return true;

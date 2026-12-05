@@ -162,6 +162,12 @@ public class StorageProcessor {
                                     return;
                                 }
 
+                                if (ItemId.isIntruderRing(itemId)) {
+                                    chr.dropMessage(1, "不速之客戒指无法存入仓库。");
+                                    c.sendPacket(PacketCreator.enableActions());
+                                    return;
+                                }
+
                                 if (ItemConstants.isRechargeable(itemId)) {
                                     quantity = item.getQuantity();
                                 }

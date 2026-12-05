@@ -27,6 +27,8 @@ import org.gms.client.Job;
 import org.gms.client.Skill;
 import org.gms.client.SkillFactory;
 import org.gms.client.autoban.AutobanFactory;
+import org.gms.client.inventory.InventoryType;
+import org.gms.client.inventory.Item;
 import org.gms.client.status.MonsterStatus;
 import org.gms.client.status.MonsterStatusEffect;
 import org.gms.config.GameConfig;
@@ -39,6 +41,7 @@ import org.gms.net.AbstractPacketHandler;
 import org.gms.net.packet.InPacket;
 import org.gms.net.server.PlayerBuffValueHolder;
 import org.gms.scripting.AbstractPlayerInteraction;
+import org.gms.server.ItemInformationProvider;
 import org.gms.server.StatEffect;
 import org.gms.server.TimerManager;
 import org.gms.server.life.Element;
@@ -626,6 +629,7 @@ public abstract class AbstractDealDamageHandler extends AbstractPacketHandler {
 
     private static void damageMonsterWithSkill(final Character attacker, final MapleMap map, final Monster monster, final int damage, int skillid, int fixedTime) {
         int animationTime;
+        int finalDamage = monster.isBoss() ? amplifyBossDamage(damage, getIntruderRingBossDamagePercent(attacker)) : damage;
 
         if (fixedTime == 0) {
             animationTime = SkillFactory.getSkill(skillid).getAnimationTime();
@@ -635,13 +639,85 @@ public abstract class AbstractDealDamageHandler extends AbstractPacketHandler {
 
         if (animationTime > 0) { // be sure to only use LIMITED ATTACKS with animation time here
             TimerManager.getInstance().schedule(() -> {
-                map.broadcastMessage(PacketCreator.damageMonster(monster.getObjectId(), damage), monster.getPosition());
-                map.damageMonster(attacker, monster, damage);
+                map.broadcastMessage(PacketCreator.damageMonster(monster.getObjectId(), finalDamage), monster.getPosition());
+                map.damageMonster(attacker, monster, finalDamage);
             }, animationTime);
         } else {
-            map.broadcastMessage(PacketCreator.damageMonster(monster.getObjectId(), damage), monster.getPosition());
-            map.damageMonster(attacker, monster, damage);
+            map.broadcastMessage(PacketCreator.damageMonster(monster.getObjectId(), finalDamage), monster.getPosition());
+            map.damageMonster(attacker, monster, finalDamage);
         }
+    }
+
+    /**
+     * 读取玩家已装备的不速之客戒指的BOSS增伤百分比，数值来自WZ中的incBossDamage。
+     */
+    private static int getIntruderRingBossDamagePercent(Character chr) {
+        int percent = 0;
+        for (Item item : chr.getInventory(InventoryType.EQUIPPED).list()) {
+            if (!ItemId.isIntruderRing(item.getItemId())) {
+                continue;
+            }
+            Map<String, Integer> stats = ItemInformationProvider.getInstance().getEquipStats(item.getItemId());
+            Integer value = stats == null ? null : stats.get("BossDamage");
+            if (value != null && value > percent) {
+                percent = value;
+            }
+        }
+        return percent;
+    }
+
+    /**
+     * 按百分比放大单段伤害，同时保留客户端上报的暴击标记（最高位）。
+     */
+    private static int amplifyBossDamage(int damage, int percent) {
+        if (damage == 0 || percent <= 0) {
+            return damage;
+        }
+        boolean critical = damage < 0;
+        int plain = critical ? damage & Integer.MAX_VALUE : damage;
+        int boosted = (int) Math.min((long) Math.floor(plain * (100.0 + percent) / 100.0), Integer.MAX_VALUE);
+        return critical ? (-Integer.MAX_VALUE + boosted - 1) : boosted;
+    }
+
+    /**
+     * 攻击解析完成后，按不速之客戒指的BOSS增伤比例放大对BOSS的每段伤害，
+     * 放大结果同时用于广播伤害数字与实际扣血，保证两端一致。
+     */
+    private static AttackInfo applyIntruderRingBossDamage(Character chr, AttackInfo attack) {
+        int percent = getIntruderRingBossDamagePercent(chr);
+        if (percent <= 0) {
+            return attack;
+        }
+        if (attack.skill != 0 && hasFixedDamage(attack.skill, attack.skilllevel)) {
+            return attack;
+        }
+        MapleMap map = chr.getMap();
+        for (Map.Entry<Integer, List<Integer>> entry : attack.allDamage.entrySet()) {
+            List<Integer> damages = entry.getValue();
+            if (damages == null) {
+                continue;
+            }
+            Monster monster = map.getMonsterByOid(entry.getKey());
+            if (monster == null || !monster.isBoss()) {
+                continue;
+            }
+            for (int i = 0; i < damages.size(); i++) {
+                damages.set(i, amplifyBossDamage(damages.get(i), percent));
+            }
+        }
+        return attack;
+    }
+
+    /**
+     * 固定伤害技能（如蜗牛投掷术）的伤害由技能决定，不参与百分比放大，避免触发伤害校验。
+     */
+    private static boolean hasFixedDamage(int skillId, int skillLevel) {
+        Skill skill = SkillFactory.getSkill(skillId);
+        if (skill == null || skill.getMaxLevel() < 1) {
+            return false;
+        }
+        int level = Math.min(Math.max(skillLevel, 1), skill.getMaxLevel());
+        return skill.getEffect(level).getFixDamage() != -1;
     }
 
     protected AttackInfo parseDamage(InPacket p, Character chr, boolean ranged, boolean magic) {
@@ -687,7 +763,7 @@ public abstract class AbstractDealDamageHandler extends AbstractPacketHandler {
                     p.skip(1);
                     ret.allDamage.put(mesoid, null);
                 }
-                return ret;
+                return applyIntruderRingBossDamage(chr, ret);
             } else {
                 p.skip(6);
             }
@@ -712,7 +788,7 @@ public abstract class AbstractDealDamageHandler extends AbstractPacketHandler {
                     }
                 }
             }
-            return ret;
+            return applyIntruderRingBossDamage(chr, ret);
         }
         if (ranged) {
             p.readByte();
@@ -1009,7 +1085,7 @@ public abstract class AbstractDealDamageHandler extends AbstractPacketHandler {
             p.skip(4);
             ret.position.setLocation(p.readShort(), p.readShort());
         }
-        return ret;
+        return applyIntruderRingBossDamage(chr, ret);
     }
 
     /**

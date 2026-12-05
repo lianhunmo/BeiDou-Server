@@ -288,6 +288,14 @@ public class ItemId {
                 itemId == WEDDING_RING_GOLDEN || itemId == WEDDING_RING_SILVER;
     }
 
+    // Intruder ring (only one of this group can be worn at a time)
+    public static final int INTRUDER_RING_FIRST = 1112435;
+    public static final int INTRUDER_RING_LAST = 1112439;
+
+    public static boolean isIntruderRing(int itemId) {
+        return itemId >= INTRUDER_RING_FIRST && itemId <= INTRUDER_RING_LAST;
+    }
+
     // Priority buff
     public static final int ROSE_SCENT = 2022631;
     public static final int FREESIA_SCENT = 2022632;
