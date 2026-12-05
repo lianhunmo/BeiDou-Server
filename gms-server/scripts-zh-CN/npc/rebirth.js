@@ -65,7 +65,9 @@ function action(mode, type, selection) {
         text += "4.已学习过的技能和技能书不需要重复学习\r\n";
         cm.sendNext(text);
     } else if (status === 1) {
-        let text = "你想让我帮你做什么呢？\r\n\r\n#L0##b我想使用神秘力量进行重生#l\r\n#L3##b我想通过奋斗进行重生#l\r\n#L2##b找回遗失的的属性点#k#l\r\n#L1##b现在什么都不想做...#k#l";
+        let text = "你想让我帮你做什么呢？\r\n\r\n#L0##b我想使用神秘力量进行重生#l\r\n#L3##b我想通过奋斗进行重生#l\r\n#L2##b找回遗失的的属性点#k#l";
+        text += "\r\n#L4##b技能学习#k#l";
+        text += "\r\n#L1##b现在什么都不想做...#k#l";
         cm.sendSimple(text);
     } else if (status === 2) {
         if (selection === 0) {
@@ -101,6 +103,14 @@ function action(mode, type, selection) {
                 cm.sendOk(`你本次重生已领取过属性点!`)
             }
             cm.dispose();
+        } else if (selection === 4) {
+            if (cm.getChar().getReborns() > 0) {
+                cm.dispose();
+                cm.openNpc(cm.getNpc(), "技能学习");
+            } else {
+                cm.sendOk("只有经历过重生的冒险者才能进行技能学习。");
+                cm.dispose();
+            }
         } else if (selection === 1) {
             cm.sendOk("后会有期!")
             cm.dispose();

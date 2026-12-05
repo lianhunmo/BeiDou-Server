@@ -13,8 +13,6 @@ function start() {
 function action(mode, type, selection) {
     if (mode === 1) {
         status++;
-    } else if (mode === -1) {
-        status--;
     } else {
         cm.dispose();
         return;
@@ -35,6 +33,7 @@ function showSkillList() {
     // 检查玩家技能状态
     var hasDoubleJump = player.getSkillLevel(4111006) > 0;
     var hasTeleport = player.getSkillLevel(2101002) > 0;
+    var hasSpeedInfusion = player.getSkillLevel(5121009) > 0;
     
     var text = OldTitle;
     text += "点击技能自动完成：#n\r\n\r\n";
@@ -50,12 +49,18 @@ function showSkillList() {
     }
     
     if (hasTeleport) {
-        text += "#L1##b#s2101002# #q2101002##k (已学会，重新绑定#e+#n键)#l\r\n\r\n";
+        text += "#L1##b#s2101002# #q2101002# #k (已学会，重新绑定#e+#n键)#l\r\n\r\n";
     } else {
-        text += "#L1##b#s2101002# #q2101002##k (学习并绑定#e+#n键)#l\r\n\r\n";
+        text += "#L1##b#s2101002# #q2101002# #k (学习并绑定#e+#n键)#l\r\n\r\n";
     }
     
-    text += "#L2#取消#l";
+    if (hasSpeedInfusion) {
+        text += "#L2##b#s5121009# #q5121009# #k (已学会，重新绑定#eF12#n键)#l\r\n\r\n";
+    } else {
+        text += "#L2##b#s5121009# #q5121009# #k (学习并绑定#eF12#n键)#l\r\n\r\n";
+    }
+    
+    text += "#L3#取消#l";
     
     cm.sendSimple(text);
 }
@@ -71,14 +76,21 @@ function handleSkillSelection(selection) {
             keyName = "#e-#n键";
             keySymbol = "#e-#n";
             break;
-        case 1:  // 快速移动
+        case 1:  // 瞬间移动
             skillId = 2101002;
             keyCode = 13;  // +键
             skillName = "#q2101002#";
             keyName = "#e+#n键";
             keySymbol = "#e+#n";
             break;
-        case 2:  // 取消
+        case 2:  // 极速领域
+            skillId = 5121009;
+            keyCode = 88;  // F12键
+            skillName = "#q5121009#";
+            keyName = "#eF12#n键";
+            keySymbol = "#eF12#n";
+            break;
+        case 3:  // 取消
             cm.sendOk("#b已取消。#k");
             cm.dispose();
             return;
@@ -150,6 +162,7 @@ function handleResultSelection(selection) {
                     lastSkillInfo.keySymbol
                 );
                 resultType = result.success ? "success" : "fail";
+                status = 1;
                 showResult(result);
             } else {
                 status = 0;
@@ -259,51 +272,21 @@ function bindSkill(skillId, skillName, keyCode, keyName, keySymbol, alreadyLearn
     
     try {
         var KeyBinding = Java.type('org.gms.client.keybind.KeyBinding');
-        var javaKeyBinding = new KeyBinding(1, skillId);
+        player.changeKeybinding(keyCode, new KeyBinding(1, skillId));
         
-        player.changeKeybinding(keyCode, javaKeyBinding);
-        
-        var message = "";
-        if (alreadyLearned) {
-            message = "#g重新绑定" + skillName + "到" + keyName + "#k";
-        } else {
-            message = "#g绑定" + skillName + "到" + keyName + "#k";
+        try {
+            player.sendKeymap();
+        } catch (e) {
         }
         
+        var action = alreadyLearned ? "重新绑定" : "绑定";
+        var message = "#g" + action + skillName + "到" + keyName + "#k";
         message += "\r\n按键：" + keySymbol + "键";
-        message += "\r\n#e注意：#n换线后才能看到键位变化";
+        message += "\r\n#e注意：#n如键位未立即刷新，换线后即可看到变化";
         
         return {success: true, message: message};
         
     } catch (e1) {
-        try {
-            var KeyBinding = Java.type('org.gms.client.keybind.KeyBinding');
-            var javaKeyBinding = new KeyBinding(1, skillId);
-            
-            if (typeof player.setKeybinding === 'function') {
-                player.setKeybinding(keyCode, javaKeyBinding);
-            } else if (typeof player.setKeyBinding === 'function') {
-                player.setKeyBinding(keyCode, javaKeyBinding);
-            } else if (typeof player.updateKeybinding === 'function') {
-                player.updateKeybinding(keyCode, javaKeyBinding);
-            } else {
-                return {success: false, message: "不支持绑定功能"};
-            }
-            
-            var message = "";
-            if (alreadyLearned) {
-                message = "#g重新绑定" + skillName + "到" + keyName + "#k";
-            } else {
-                message = "#g绑定" + skillName + "到" + keyName + "#k";
-            }
-            
-            message += "\r\n按键：" + keySymbol + "键";
-            message += "\r\n#e注意：#n换线后才能看到键位变化";
-            
-            return {success: true, message: message};
-            
-        } catch (e2) {
-            return {success: false, message: "绑定出错：" + e2.toString()};
-        }
+        return {success: false, message: "绑定出错：" + e1.toString()};
     }
 }
