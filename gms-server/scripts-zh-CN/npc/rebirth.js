@@ -80,6 +80,7 @@ function action(mode, type, selection) {
             text += "\r\n#L1##b技能学习#k#l";
             text += "\r\n#L2##b一键转职#k#l";
             // text += "\r\n#L3##b领取转生戒指#k#l";
+            text += "\r\n#L4##b领取#z2280002##i2280002##k#l";
             cm.sendSimple(text);
         } else if (selection === 2) {
             cm.sendOk("后会有期!");
@@ -158,6 +159,18 @@ function action(mode, type, selection) {
                     }
                     cm.dispose();
                 }
+            } else if (selection === 4) {
+                if (!isFourthJob(cm.getJob().getId())) {
+                    cm.sendOk("只有完成职业四转的冒险者才能领取 #b#t2280002##k。");
+                    cm.dispose();
+                } else if (!cm.canHold(2280002)) {
+                    cm.sendOk("你的背包空间不足，无法领取 #b#t2280002##k。");
+                    cm.dispose();
+                } else {
+                    cm.gainItem(2280002, 1);
+                    cm.sendOk("你已领取 #b#t2280002##k！");
+                    cm.dispose();
+                }
             }
         }
     } else if (status === 4) {
@@ -231,10 +244,6 @@ function buildItemHaveText(itemId, cost) {
     return text;
 }
 
-function isFourthJob(jobId) {
-    return jobId >= 100 && jobId % 10 === 2;
-}
-
 function checkItems(itemId, cost) {
     let itemQuantity = cm.getItemQuantity(itemId);
     let text = "";
@@ -243,6 +252,10 @@ function checkItems(itemId, cost) {
         return text;
     }
     return null;
+}
+
+function isFourthJob(jobId) {
+    return jobId % 10 === 2;
 }
 
 function levelDispose() {

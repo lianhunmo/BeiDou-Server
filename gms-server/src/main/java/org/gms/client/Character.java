@@ -66,6 +66,7 @@ import org.gms.net.server.services.type.WorldServices;
 import org.gms.net.server.world.*;
 import org.gms.provider.Data;
 import org.gms.provider.DataProviderFactory;
+import org.gms.provider.DataTool;
 import org.gms.provider.wz.WZFiles;
 import org.gms.scripting.AbstractPlayerInteraction;
 import org.gms.scripting.event.EventInstanceManager;
@@ -1100,7 +1101,9 @@ public class Character extends AbstractCharacterObject {
                     continue;
                 }
 
-                changeSkillLevel(skill, (byte) 0, 10, -1);
+                // 转生者重生后技能等级归零但大师等级仍保留，此处不能覆盖已有的 masterLevel
+                final int masterLevel = getMasterLevel(skill);
+                changeSkillLevel(skill, (byte) 0, masterLevel > 0 ? masterLevel : 10, -1);
             }
         }
     }
@@ -1839,13 +1842,50 @@ public class Character extends AbstractCharacterObject {
         this.changeRemainingAp(finalAP, false);
     }
     public void resetSkillLevel() {
-        for (Data skill_ : DataProviderFactory.getDataProvider(WZFiles.STRING).getData("Skill.img").getChildren()) {
+        Data skillImg = DataProviderFactory.getDataProvider(WZFiles.STRING).getData("Skill.img");
+
+        // 重置前记录真正已学技能的名称与大师等级，同名技能（含跨职业树）取最高值
+        Map<Integer, String> skillNames = new HashMap<>();
+        Map<String, Integer> learnedMasterLevels = new HashMap<>();
+        for (Data skill_ : skillImg.getChildren()) {
+            Skill skill;
+            try {
+                skill = SkillFactory.getSkill(Integer.parseInt(skill_.getName()));
+            } catch (NumberFormatException nfe) {
+                nfe.printStackTrace();
+                break;
+            }
+            if (skill == null) {
+                continue;
+            }
+            String skillName = DataTool.getString("name", skill_, null);
+            if (skillName != null) {
+                skillNames.put(skill.getId(), skillName);
+            }
+            if (skill.getId() / 10000 == 0 || getSkillLevel(skill) <= 0 || skillName == null) {
+                continue;
+            }
+            learnedMasterLevels.merge(skillName, getMasterLevel(skill), Math::max);
+        }
+
+        for (Data skill_ : skillImg.getChildren()) {
             try {
                 Skill skill = SkillFactory.getSkill(Integer.parseInt(skill_.getName()));
                 if (skill.getId() / 10000 == 0) {
                     continue;
                 }
-                this.changeSkillLevel(skill, (byte) 0, skill.getMaxLevel(), -1);
+                String skillName = skillNames.get(skill.getId());
+                Integer syncedMasterLevel = skillName == null ? null : learnedMasterLevels.get(skillName);
+                if (syncedMasterLevel != null && syncedMasterLevel > 0) {
+                    // 同名技能同步为重置前的大师等级，未学的新职业同名技能也一并赋予
+                    this.changeSkillLevel(skill, (byte) 0, Math.min(syncedMasterLevel, skill.getMaxLevel()), -1);
+                } else if (getSkillLevel(skill) > 0) {
+                    // 已学技能仅清零等级，大师等级保持原值
+                    this.changeSkillLevel(skill, (byte) 0, getMasterLevel(skill), -1);
+                } else if (getMasterLevel(skill) > 0) {
+                    // 未学技能残留的大师等级，恢复为未学状态
+                    this.changeSkillLevel(skill, (byte) -1, -1, -1);
+                }
             } catch (NumberFormatException nfe) {
                 nfe.printStackTrace();
                 break;
