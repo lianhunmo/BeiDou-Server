@@ -75975,18 +75975,23 @@
         <string name="name" value="传道者戒指"/>
       </imgdir>
       <imgdir name="1112435">
+        <string name="desc" value="带着上一世的记忆，对Boss伤害增加5%。"/>
         <string name="name" value="第1不速之客戒指"/>
       </imgdir>
       <imgdir name="1112436">
+        <string name="desc" value="带着上一世的记忆，对Boss伤害增加10%。"/>
         <string name="name" value="第2不速之客戒指"/>
       </imgdir>
       <imgdir name="1112437">
+        <string name="desc" value="带着上一世的记忆，对Boss伤害增加15%。"/>
         <string name="name" value="第3不速之客戒指"/>
       </imgdir>
       <imgdir name="1112438">
+        <string name="desc" value="带着上一世的记忆，对Boss伤害增加20%。"/>
         <string name="name" value="最终不速之客戒指"/>
       </imgdir>
       <imgdir name="1112439">
+        <string name="desc" value="带着上一世的记忆，对Boss伤害增加30%。"/>
         <string name="name" value="至尊不速之客戒指"/>
       </imgdir>
       <imgdir name="1112440">
