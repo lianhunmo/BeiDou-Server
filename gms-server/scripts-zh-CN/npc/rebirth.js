@@ -79,7 +79,7 @@ function action(mode, type, selection) {
             text += "#L0##b找回遗失的的属性点#k#l";
             text += "\r\n#L1##b技能学习#k#l";
             text += "\r\n#L2##b一键转职#k#l";
-            text += "\r\n#L3##b领取转生戒指#k#l";
+            // text += "\r\n#L3##b领取转生戒指#k#l";
             cm.sendSimple(text);
         } else if (selection === 2) {
             cm.sendOk("后会有期!");
@@ -123,12 +123,15 @@ function action(mode, type, selection) {
                 }
                 cm.dispose();
             } else if (selection === 1) {
-                if (cm.getChar().getReborns() > 0) {
-                    cm.dispose();
-                    cm.openNpc(cm.getNpc(), "技能学习");
-                } else {
+                if (cm.getChar().getReborns() <= 0) {
                     cm.sendOk("只有经历过重生的冒险者才能使用技能学习。");
                     cm.dispose();
+                } else if (!isFourthJob(cm.getJob().getId())) {
+                    cm.sendOk("只有完成职业四转的冒险者才能使用技能学习。");
+                    cm.dispose();
+                } else {
+                    cm.dispose();
+                    cm.openNpc(cm.getNpc(), "技能学习");
                 }
             } else if (selection === 2) {
                 if (cm.getChar().getReborns() > 0) {
@@ -226,6 +229,10 @@ function buildItemHaveText(itemId, cost) {
         text += "#b" + cm.getItemQuantity(itemId) + "#k个#b#t" + itemId + "##k#b#i" + itemId + "##k\r\n";
     }
     return text;
+}
+
+function isFourthJob(jobId) {
+    return jobId >= 100 && jobId % 10 === 2;
 }
 
 function checkItems(itemId, cost) {
