@@ -21,11 +21,13 @@
  */
 package org.gms.net.server.channel.handlers;
 
+import org.gms.client.Character;
 import org.gms.client.Client;
 import org.gms.client.Skill;
 import org.gms.client.SkillFactory;
 import org.gms.client.inventory.InventoryType;
 import org.gms.client.keybind.KeyBinding;
+import org.gms.config.GameConfig;
 import org.gms.constants.game.GameConstants;
 import org.gms.net.AbstractPacketHandler;
 import org.gms.net.packet.InPacket;
@@ -44,20 +46,13 @@ public final class KeymapChangeHandler extends AbstractPacketHandler {
 
                     if (type == 1) {
                         Skill skill = SkillFactory.getSkill(action);
-                        boolean isBanndedSkill;
-                        if (skill != null) {
-                            isBanndedSkill = GameConstants.bannedBindSkills(skill.getId());
-                            if (isBanndedSkill || (!c.getPlayer().isGM() && GameConstants.isGMSkills(skill.getId())) || (!GameConstants.isInJobTree(skill.getId(), c.getPlayer().getJob().getId()) && !c.getPlayer().isGM())) { //for those skills are are "technically" in the beginner tab, like bamboo rain in Dojo or skills you find in PYPQ
-                                //AutobanFactory.PACKET_EDIT.alert(c.getPlayer(), c.getPlayer().getName() + " tried to packet edit keymapping.");
-                                //FilePrinter.printError(FilePrinter.EXPLOITS + c.getPlayer().getName() + ".txt", c.getPlayer().getName() + " tried to use skill " + skill.getId());
-                                //c.disconnect(true, false);
-                                //return;
+                        if (skill != null && !canBindSkill(c.getPlayer(), skill.getId())) { //for those skills are are "technically" in the beginner tab, like bamboo rain in Dojo or skills you find in PYPQ
+                            //AutobanFactory.PACKET_EDIT.alert(c.getPlayer(), c.getPlayer().getName() + " tried to packet edit keymapping.");
+                            //FilePrinter.printError(FilePrinter.EXPLOITS + c.getPlayer().getName() + ".txt", c.getPlayer().getName() + " tried to use skill " + skill.getId());
+                            //c.disconnect(true, false);
+                            //return;
 
-                                continue;   // fk that
-                            }
-                                                        /* if (c.getPlayer().getSkillLevel(skill) < 1) {    HOW WOULD A SKILL EVEN BE AVAILABLE TO KEYBINDING
-                                                                continue;                                   IF THERE IS NOT EVEN A SINGLE POINT USED INTO IT??
-                                                        } */
+                            continue;   // fk that
                         }
                     }
 
@@ -78,6 +73,34 @@ public final class KeymapChangeHandler extends AbstractPacketHandler {
                 }
                 c.getPlayer().changeKeybinding(92, new KeyBinding(7, itemID));
             }
+        }
+    }
+
+    private boolean canBindSkill(Character player, int skillId) {
+        if (GameConstants.bannedBindSkills(skillId)) {
+            return false;
+        }
+        if (!player.isGM() && GameConstants.isGMSkills(skillId)) {
+            return false;
+        }
+        if (GameConstants.isInJobTree(skillId, player.getJob().getId())) {
+            return true;
+        }
+        if (player.isGM()) {
+            return true;
+        }
+        // 非本职业技能：仅当玩家确实已拥有该技能且已转生过时，才允许绑定
+        return player.getSkillLevel(skillId) > 0 && hasRebirthed(player);
+    }
+
+    private boolean hasRebirthed(Character player) {
+        if (!GameConfig.getServerBoolean("use_rebirth_system")) {
+            return false;
+        }
+        try {
+            return player.getReborns() > 0;
+        } catch (Exception e) {
+            return false;
         }
     }
 }
