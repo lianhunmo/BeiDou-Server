@@ -126,6 +126,27 @@ public enum Job {
         */
     }
 
+    /**
+     * 获取当前职业的转职层级（即转职次数）。
+     * <p>0 = 新手，1 = 一转，2 = 二转，3 = 三转，4 = 四转；
+     * 战神、龙神等特殊职业按成长阶段继续递增（例如龙神从 2213 起为 5 及以上）。
+     * 因此 {@code getJobTier() >= 4} 表示该职业已完成四转。</p>
+     *
+     * @return 转职层级
+     */
+    public int getJobTier() {
+        if (this == BEGINNER || this == NOBLESSE || this == LEGEND || this == EVAN) {
+            return 0;
+        }
+        if (id % 1000 == 0) {
+            return 0;
+        } else if (id % 100 == 0) {
+            return 1;
+        } else {
+            return 2 + (id % 10);
+        }
+    }
+
     public static Job getJobStyleInternal(int jobid, byte opt) {
         int jobtype = jobid / 100;
 

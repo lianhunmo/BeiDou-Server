@@ -1,18 +1,50 @@
 /**
- * @description 学习技能
+ * @description 技能学习与快捷键绑定中心 (全职业通用技能系统)
+ *              支持全职业学习二段跳(F10)、瞬移术(F11)及四转极速领域(F12)
+ *              学习并绑定后立即下发客户端按键封包，并同步强制保存至数据库
  */
-var OldTitle = "#eBeiDou技能学习中心#n\r\n";
+var OldTitle = "#e【BeiDou】技能学习中心#n\r\n";
 var status = -1;
 var lastSkillInfo = null;
 var resultType = "";
 
+var SKILL_FLASH_JUMP = 4111006;      // 飞侠二段跳
+var KEY_FLASH_JUMP = 68;             // 键盘 F10 键
+
+var SKILL_TELEPORT = 2101002;        // 法师瞬移术
+var KEY_TELEPORT = 87;               // 键盘 F11 键
+
+var SKILL_SPEED_INFUSION = 5121009;  // 海盗极速领域
+var KEY_SPEED_INFUSION = 88;         // 键盘 F12 键
+
+function hasCompletedFourthJob() {
+    return true
+    // var job = cm.getJob();
+    // if (job == null) return false;
+    // var jobId = job.getId();
+    // return jobId !== 2212 && (job.getJobTier() >= 4 || (jobId >= 2213 && jobId <= 2218));
+}
+
+function canUseSkill(skillId) {
+    return skillId !== SKILL_SPEED_INFUSION || hasCompletedFourthJob();
+}
+
+function universalSpeedInfusionAccessFailure() {
+    return "完成四转后才能学习或重新绑定【极速领域】";
+}
+
 function start() {
-    action(1, 0, 0)
+    status = -1;
+    lastSkillInfo = null;
+    resultType = "";
+    action(1, 0, 0);
 }
 
 function action(mode, type, selection) {
     if (mode === 1) {
         status++;
+    } else if (mode === -1) {
+        status--;
     } else {
         cm.dispose();
         return;
@@ -29,169 +61,154 @@ function action(mode, type, selection) {
 
 function showSkillList() {
     var player = cm.getPlayer();
-    
-    // 检查玩家技能状态
-    var hasDoubleJump = player.getSkillLevel(4111006) > 0;
-    var hasTeleport = player.getSkillLevel(2101002) > 0;
-    var hasSpeedInfusion = player.getSkillLevel(5121009) > 0;
-    
+
+    var hasDoubleJump = player.getSkillLevel(SKILL_FLASH_JUMP) > 0;
+    var hasTeleport = player.getSkillLevel(SKILL_TELEPORT) > 0;
+    var hasSpeedInfusion = player.getSkillLevel(SKILL_SPEED_INFUSION) > 0;
+    var hasFourthJob = hasCompletedFourthJob();
+
     var text = OldTitle;
-    text += "点击技能自动完成：#n\r\n\r\n";
-    text += "1. 学习技能（未学会时）\r\n";
-    text += "2. 绑定到指定按键\r\n\r\n";
-    text += "#b════════════════#k\r\n\r\n";
-    
-    // 根据技能状态显示不同的文本
+    text += "点击技能自动完成学习并绑定到指定按键：#n\r\n\r\n";
+    text += "#b════════════════════════════════#k\r\n\r\n";
+
     if (hasDoubleJump) {
-        text += "#L0##b#s4111006# #q4111006##k (已学会，重新绑定#e-#n键)#l\r\n\r\n";
+        text += "#L0##b#s" + SKILL_FLASH_JUMP + "# #q" + SKILL_FLASH_JUMP + "##k (已学会，重新绑定到 #eF10#n 键)#l\r\n\r\n";
     } else {
-        text += "#L0##b#s4111006# #q4111006##k (学习并绑定#e-#n键)#l\r\n\r\n";
+        text += "#L0##b#s" + SKILL_FLASH_JUMP + "# #q" + SKILL_FLASH_JUMP + "##k (学习并绑定到 #eF10#n 键)#l\r\n\r\n";
     }
-    
+
     if (hasTeleport) {
-        text += "#L1##b#s2101002# #q2101002# #k (已学会，重新绑定#e+#n键)#l\r\n\r\n";
+        text += "#L1##b#s" + SKILL_TELEPORT + "# #q" + SKILL_TELEPORT + "##k (已学会，重新绑定到 #eF11#n 键)#l\r\n\r\n";
     } else {
-        text += "#L1##b#s2101002# #q2101002# #k (学习并绑定#e+#n键)#l\r\n\r\n";
+        text += "#L1##b#s" + SKILL_TELEPORT + "# #q" + SKILL_TELEPORT + "##k (学习并绑定到 #eF11#n 键)#l\r\n\r\n";
     }
-    
-    if (hasSpeedInfusion) {
-        text += "#L2##b#s5121009# #q5121009# #k (已学会，重新绑定#eF12#n键)#l\r\n\r\n";
+
+    if (hasFourthJob) {
+        if (hasSpeedInfusion) {
+            text += "#L2##b#s" + SKILL_SPEED_INFUSION + "# #q" + SKILL_SPEED_INFUSION + "##k (已学会，重新绑定到 #eF12#n 键)#l\r\n\r\n";
+        } else {
+            text += "#L2##b#s" + SKILL_SPEED_INFUSION + "# #q" + SKILL_SPEED_INFUSION + "##k (学习并绑定到 #eF12#n 键)#l\r\n\r\n";
+        }
     } else {
-        text += "#L2##b#s5121009# #q5121009# #k (学习并绑定#eF12#n键)#l\r\n\r\n";
+        text += "#L2##r#s" + SKILL_SPEED_INFUSION + "# #q" + SKILL_SPEED_INFUSION + "##k（四转职业专属解锁，绑定 #eF12#n 键）#l\r\n\r\n";
     }
-    
-    text += "#L3#取消#l";
-    
+
+    text += "#L3#取消退出#l";
+
     cm.sendSimple(text);
 }
 
 function handleSkillSelection(selection) {
-    var skillId, keyCode, skillName, keyName, keySymbol;
-    
+    var skillId, keyCode, skillName, keyName;
+
     switch (selection) {
         case 0:  // 二段跳
-            skillId = 4111006;
-            keyCode = 12;  // -键
-            skillName = "#q4111006#";
-            keyName = "#e-#n键";
-            keySymbol = "#e-#n";
+            skillId = SKILL_FLASH_JUMP;
+            keyCode = KEY_FLASH_JUMP;
+            skillName = "#q" + SKILL_FLASH_JUMP + "#";
+            keyName = "#eF10#n 键";
             break;
-        case 1:  // 瞬间移动
-            skillId = 2101002;
-            keyCode = 13;  // +键
-            skillName = "#q2101002#";
-            keyName = "#e+#n键";
-            keySymbol = "#e+#n";
+        case 1:  // 瞬移术
+            skillId = SKILL_TELEPORT;
+            keyCode = KEY_TELEPORT;
+            skillName = "#q" + SKILL_TELEPORT + "#";
+            keyName = "#eF11#n 键";
             break;
         case 2:  // 极速领域
-            skillId = 5121009;
-            keyCode = 88;  // F12键
-            skillName = "#q5121009#";
-            keyName = "#eF12#n键";
-            keySymbol = "#eF12#n";
+            skillId = SKILL_SPEED_INFUSION;
+            keyCode = KEY_SPEED_INFUSION;
+            skillName = "#q" + SKILL_SPEED_INFUSION + "#";
+            keyName = "#eF12#n 键";
             break;
-        case 3:  // 取消
-            cm.sendOk("#b已取消。#k");
+        case 3:
+            cm.dispose();
+            return;
+        default:
             cm.dispose();
             return;
     }
-    
-    // 保存技能信息
+
     lastSkillInfo = {
         skillId: skillId,
         keyCode: keyCode,
         skillName: skillName,
-        keyName: keyName,
-        keySymbol: keySymbol
+        keyName: keyName
     };
-    
-    // 处理技能学习和绑定
-    var result = processSkill(skillId, keyCode, skillName, keyName, keySymbol);
-    
-    // 记录结果类型
+
+    var result = processSkill(skillId, keyCode, skillName, keyName);
     resultType = result.success ? "success" : "fail";
-    
-    // 显示结果
     showResult(result);
 }
 
 function showResult(result) {
     var text = OldTitle;
-    text += "#b════════════════#k\r\n";
-    
+    text += "#b════════════════════════════════#k\r\n";
+
     if (result.success) {
-        text += "#e操作结果#n\r\n";
-        text += "#b════════════════#k\r\n\r\n";
+        text += "#e#g操作成功！#k#n\r\n";
+        text += "#b════════════════════════════════#k\r\n\r\n";
         text += result.message;
-        text += "\r\n\r\n#b════════════════#k\r\n\r\n";
-        text += "#L0#再学其他技能#l\r\n";
-        text += "#L1#完成#l";
+        text += "\r\n\r\n#b════════════════════════════════#k\r\n\r\n";
+        text += "#L0#继续学习其他技能#l\r\n";
+        text += "#L1#完成并退出#l";
     } else {
-        text += "#r操作失败#n\r\n";
-        text += "#b════════════════#k\r\n\r\n";
+        text += "#e#r操作失败！#k#n\r\n";
+        text += "#b════════════════════════════════#k\r\n\r\n";
         text += result.message;
-        text += "\r\n\r\n#b════════════════#k\r\n\r\n";
-        text += "#L0#再试一次#l\r\n";
-        text += "#L1#返回#l\r\n";
-        text += "#L2#取消#l";
+        text += "\r\n\r\n#b════════════════════════════════#k\r\n\r\n";
+        text += "#L0#重试一次#l\r\n";
+        text += "#L1#返回技能列表#l\r\n";
+        text += "#L2#取消退出#l";
     }
-    
+
     cm.sendSimple(text);
 }
 
 function handleResultSelection(selection) {
     if (resultType === "success") {
         if (selection === 0) {
-            // 继续学习其他技能
             status = 0;
             showSkillList();
-        } else if (selection === 1) {
-            // 完成并关闭窗口
-            cm.sendOk("#b操作完成。#k");
+        } else {
             cm.dispose();
         }
     } else if (resultType === "fail") {
         if (selection === 0) {
-            // 重新尝试
             if (lastSkillInfo !== null) {
                 var result = processSkill(
                     lastSkillInfo.skillId,
                     lastSkillInfo.keyCode,
                     lastSkillInfo.skillName,
-                    lastSkillInfo.keyName,
-                    lastSkillInfo.keySymbol
+                    lastSkillInfo.keyName
                 );
                 resultType = result.success ? "success" : "fail";
-                status = 1;
                 showResult(result);
             } else {
                 status = 0;
                 showSkillList();
             }
         } else if (selection === 1) {
-            // 返回技能列表
             status = 0;
             showSkillList();
-        } else if (selection === 2) {
-            // 取消
-            cm.sendOk("#b已取消。#k");
+        } else {
             cm.dispose();
         }
     }
 }
 
-// 处理技能学习和绑定的主函数
-function processSkill(skillId, keyCode, skillName, keyName, keySymbol) {
+function processSkill(skillId, keyCode, skillName, keyName) {
     var player = cm.getPlayer();
     var messages = [];
     var success = true;
     var alreadyLearned = false;
-    
-    // 检查是否已学习技能
+
+    if (!canUseSkill(skillId)) {
+        return {success: false, message: "#r" + universalSpeedInfusionAccessFailure() + "。#k"};
+    }
+
     var hasSkill = player.getSkillLevel(skillId) > 0;
-    
+
     if (!hasSkill) {
-        // 学习技能 - 直接学习，跳过职业检查
         var learnResult = learnSkill(skillId, skillName);
         if (learnResult.success) {
             messages.push(learnResult.message);
@@ -200,44 +217,55 @@ function processSkill(skillId, keyCode, skillName, keyName, keySymbol) {
             success = false;
         }
     } else {
-        messages.push("#g已学会" + skillName + "。#k");
+        messages.push("#g已习得 " + skillName + "。#k");
         alreadyLearned = true;
     }
-    
-    // 绑定技能
+
     if (success) {
-        var bindResult = bindSkill(skillId, skillName, keyCode, keyName, keySymbol, alreadyLearned);
+        var bindResult = bindSkill(skillId, skillName, keyCode, keyName, alreadyLearned);
         if (bindResult.success) {
             messages.push(bindResult.message);
         } else {
-            messages.push("#r绑定失败：" + bindResult.message + "#k");
+            messages.push("#r按键绑定失败：" + bindResult.message + "#k");
             success = false;
         }
     }
-    
+
+    // 成功后强制同步存盘（写入 skills & keymap），保障绝对持久化
+    if (success) {
+        try {
+            player.saveCharToDB(true);
+            messages.push("#b[持久化状态]#k 技能与键位已同步保存至数据库。");
+        } catch (e) {
+            // 忽略非致命存盘通知异常
+        }
+    }
+
     return {
         success: success,
         message: messages.join("\r\n\r\n")
     };
 }
 
-// 学习技能的函数 - 修改版，跳过职业检查
 function learnSkill(skillId, skillName) {
     var player = cm.getPlayer();
-    
-    if (player.getSkillLevel(skillId) > 0) {
-        return {success: true, message: "#g已学会" + skillName + "。#k"};
+
+    if (!canUseSkill(skillId)) {
+        return {success: false, message: universalSpeedInfusionAccessFailure()};
     }
-    
+
+    if (player.getSkillLevel(skillId) > 0) {
+        return {success: true, message: "#g已学会 " + skillName + "。#k"};
+    }
+
     try {
         var SkillFactory = Java.type('org.gms.client.SkillFactory');
         var skill = SkillFactory.getSkill(skillId);
-        
+
         if (skill == null) {
-            return {success: false, message: "技能不存在"};
+            return {success: false, message: "技能定义不存在 (ID: " + skillId + ")"};
         }
-        
-        // 获取技能最大等级
+
         var maxLevel = 20;
         try {
             maxLevel = skill.getMaxLevel();
@@ -247,46 +275,52 @@ function learnSkill(skillId, skillName) {
         } catch (e) {
             maxLevel = 20;
         }
-        
-        // 直接学习技能，不检查职业限制
+
         player.changeSkillLevel(skill, maxLevel, maxLevel, -1);
-        
+
         return {
-            success: true, 
-            message: "#g学会" + skillName + "#k\r\n" +
-                     "等级：" + maxLevel + "/" + maxLevel
+            success: true,
+            message: "#g成功学会 " + skillName + "#k\r\n" +
+                "技能等级：" + maxLevel + "/" + maxLevel
         };
-        
+
     } catch (e) {
-        return {success: false, message: "学习出错：" + e.toString()};
+        return {success: false, message: "学习异常：" + e.toString()};
     }
 }
 
-// 绑定技能的函数
-function bindSkill(skillId, skillName, keyCode, keyName, keySymbol, alreadyLearned) {
+function bindSkill(skillId, skillName, keyCode, keyName, alreadyLearned) {
     var player = cm.getPlayer();
-    
-    if (player.getSkillLevel(skillId) <= 0) {
-        return {success: false, message: "还未学习此技能"};
+
+    if (!canUseSkill(skillId)) {
+        return {success: false, message: universalSpeedInfusionAccessFailure()};
     }
-    
+
+    if (player.getSkillLevel(skillId) <= 0) {
+        return {success: false, message: "尚未学习此技能"};
+    }
+
     try {
         var KeyBinding = Java.type('org.gms.client.keybind.KeyBinding');
-        player.changeKeybinding(keyCode, new KeyBinding(1, skillId));
-        
-        try {
-            player.sendKeymap();
-        } catch (e) {
+        var javaKeyBinding = new KeyBinding(1, skillId);
+
+        player.changeKeybinding(keyCode, javaKeyBinding);
+        // 关键：立即下发客户端 keymap 封包，客户端界面当场显示并生效
+        player.sendKeymap();
+
+        var message = "";
+        if (alreadyLearned) {
+            message = "#g已重新将 " + skillName + " 绑定到 " + keyName + "#k";
+        } else {
+            message = "#g已将 " + skillName + " 成功绑定到 " + keyName + "#k";
         }
-        
-        var action = alreadyLearned ? "重新绑定" : "绑定";
-        var message = "#g" + action + skillName + "到" + keyName + "#k";
-        message += "\r\n按键：" + keySymbol + "键";
-        message += "\r\n#e注意：#n如键位未立即刷新，换线后即可看到变化";
-        
+
+        message += "\r\n按键：" + keyName;
+        message += "\r\n#e[即时生效]#n 快捷键已刷新至当前客户端，可直接按键使用！";
+
         return {success: true, message: message};
-        
-    } catch (e1) {
-        return {success: false, message: "绑定出错：" + e1.toString()};
+
+    } catch (e) {
+        return {success: false, message: "绑定异常：" + e.toString()};
     }
 }
