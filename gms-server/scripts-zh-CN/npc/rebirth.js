@@ -79,8 +79,7 @@ function action(mode, type, selection) {
             text += "#L0##b找回遗失的的属性点#k#l";
             text += "\r\n#L1##b技能学习#k#l";
             text += "\r\n#L2##b一键转职#k#l";
-            // text += "\r\n#L3##b领取转生戒指#k#l";
-            text += "\r\n#L4##b领取#z2280002##i2280002##k#l";
+            text += "\r\n#L3##b领取转生戒指#k#l";
             cm.sendSimple(text);
         } else if (selection === 2) {
             cm.sendOk("后会有期!");
@@ -148,27 +147,18 @@ function action(mode, type, selection) {
                     cm.sendOk("只有经历过重生的冒险者才能领取转生戒指。");
                     cm.dispose();
                 } else {
-                    let ringId = reborns >= 5 ? 1112439 : 1112434 + reborns;
+                    let ringId = reborns >= 6 ? 1112439 : 1112434 + reborns - 1;
                     if (cm.haveItem(ringId) || cm.getPlayer().haveItemEquipped(ringId)) {
                         cm.sendOk("你已经领取过 #b#t" + ringId + "##k 了。");
+                    } else if (cm.getChar().getReborns() <= 1) {
+                        cm.sendOk("只有经历过两次重生的冒险者才能领取转生戒指。");
+                        cm.dispose();
                     } else if (!cm.canHold(ringId)) {
                         cm.sendOk("你的背包空间不足，无法领取 #b#t" + ringId + "##k。");
                     } else {
                         cm.gainItem(ringId, 1);
                         cm.sendOk("你已领取 #b#t" + ringId + "##k！");
                     }
-                    cm.dispose();
-                }
-            } else if (selection === 4) {
-                if (!isFourthJob(cm.getJob().getId())) {
-                    cm.sendOk("只有完成职业四转的冒险者才能领取 #b#t2280002##k。");
-                    cm.dispose();
-                } else if (!cm.canHold(2280002)) {
-                    cm.sendOk("你的背包空间不足，无法领取 #b#t2280002##k。");
-                    cm.dispose();
-                } else {
-                    cm.gainItem(2280002, 1);
-                    cm.sendOk("你已领取 #b#t2280002##k！");
                     cm.dispose();
                 }
             }
