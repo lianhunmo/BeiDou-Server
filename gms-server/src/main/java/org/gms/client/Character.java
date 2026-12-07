@@ -260,6 +260,7 @@ public class Character extends AbstractCharacterObject {
     private long jailExpiration = -1;
     private transient int localstr, localdex, localluk, localint_, localmagic, localwatk;
     private transient int equipmaxhp, equipmaxmp, equipstr, equipdex, equipluk, equipint_, equipmagic, equipwatk, localchairhp, localchairmp;
+    private transient int equipStatLevel = -1;
     private int localchairrate;
     @Getter
     private boolean hidden;
@@ -1216,6 +1217,7 @@ public class Character extends AbstractCharacterObject {
         statWlock.lock();
         try {
             addMaxMPMaxHP(addhp, addmp, true);
+            equipchanged = true;
             recalcLocalStats();
 
             List<Pair<Stat, Integer>> statup = new ArrayList<>(7);
@@ -7102,7 +7104,8 @@ public class Character extends AbstractCharacterObject {
     }
 
     private void recalcEquipStats() {
-        if (equipchanged) {
+        if (equipchanged || equipStatLevel != level) {
+            equipStatLevel = level;
             equipmaxhp = 0;
             equipmaxmp = 0;
             equipdex = 0;
@@ -7114,8 +7117,13 @@ public class Character extends AbstractCharacterObject {
             //equipspeed = 0;
             //equipjump = 0;
 
+            boolean ignoreReqs = getJob() == Job.SUPERGM || getJob() == Job.GM;
+            ItemInformationProvider ii = ItemInformationProvider.getInstance();
             for (Item item : getInventory(InventoryType.EQUIPPED)) {
                 Equip equip = (Equip) item;
+                if (!ignoreReqs && ii.getEquipLevelReq(equip.getItemId()) > level) {
+                    continue;
+                }
                 equipmaxhp += equip.getHp();
                 equipmaxmp += equip.getMp();
                 equipdex += equip.getDex();
