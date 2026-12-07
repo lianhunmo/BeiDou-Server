@@ -92,7 +92,7 @@ function levelStart() {
             text += `#L99#${CheckBox_1}\t已领取 2 颗高级瞬移之石#l\r\n`;
         }
     } else if(cm.haveItem(GOLDEN_MOON_CARD)) {
-        if (chooseCount5 < 1) {
+        if (chooseCount5 < 2) {
             text += `#L6##b${CheckBox_0}\t领取2小时三倍经验卡#k#l\r\n`;
         } else {
             text += `#L99#${CheckBox_1}\t已领取2小时三倍经验卡#l\r\n`;
@@ -132,7 +132,7 @@ function levelStart() {
 
         text += "#L1##r198 个#t" + SHADOW_MESO + "##i" + SHADOW_MESO + "#兑换黄金月卡会员#k#l\r\n\r\n";
         text += "\t黄金月卡福利包含：\r\n";
-        text += "\t领取2小时三倍经验卡\r\n";
+        text += "\t领取2次2小时三倍经验卡\r\n";
         text += "\t领取2次2小时双倍爆率卡\r\n";
         text += "\t领取 1000 点券\r\n";
         text += "\t领取 4 颗高级瞬移之石\r\n";
@@ -260,7 +260,7 @@ function levelChoose6() {
 function levelGain5() {
     if (cm.getItemQuantity(EXP_COUPON_3X) > 0) {
         cm.sendOkLevel("Dispose", "你身上已经有 #r#t" + EXP_COUPON_3X + "##k#i" + EXP_COUPON_3X + "# 了。");
-    } else if (chooseCount5 >= 1) {
+    } else if (chooseCount5 >= 2) {
         cm.sendOkLevel("Dispose", "你今日已领取过该福利！");
     } else if (!cm.canHold(EXP_COUPON_3X, 1)) {
         cm.sendOkLevel("Dispose", "请保证现金栏有空位。");
