@@ -99,18 +99,16 @@ public final class SpecialMoveHandler extends AbstractPacketHandler {
             for (int i = 0; i < num; i++) {
                 int mobOid = p.readInt();
                 byte success = p.readByte();
-                chr.getMap().broadcastMessage(chr, PacketCreator.catchMonster(mobOid, success), false);
-                Monster monster = chr.getMap().getMonsterByOid(mobOid);
-                if (monster != null) {
-                    if (!monster.isBoss()) {
-                        monster.aggroClearDamages();
-                        monster.aggroMonsterDamage(chr, 1);
 
-                        // thanks onechord for pointing out Magnet crashing the caster (issue would actually happen upon failing to catch mob)
-                        // thanks Conrad for noticing Magnet crashing when trying to pull bosses and fixed mobs
-                        monster.aggroSwitchController(chr, true);
-                    }
+                Monster monster = chr.getMap().getMonsterByOid(mobOid);
+                if (monster == null || success != 1 || monster.isBoss() || !monster.isMobile()) {
+                    continue;
                 }
+
+                chr.getMap().broadcastMessage(chr, PacketCreator.catchMonster(mobOid, success), false);
+                monster.aggroClearDamages();
+                monster.aggroMonsterDamage(chr, 1);
+                monster.aggroSwitchController(chr, true);
             }
             byte direction = p.readByte();   // thanks MedicOP for pointing some 3rd-party related issues with Magnet
             chr.getMap().broadcastMessage(chr, PacketCreator.showBuffEffect(chr.getId(), skillid, chr.getSkillLevel(skillid), 1, direction), false);
