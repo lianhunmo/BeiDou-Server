@@ -26,18 +26,24 @@ import org.gms.client.Client;
 import org.gms.client.inventory.Pet;
 import org.gms.config.GameConfig;
 import org.gms.net.packet.InPacket;
-import org.gms.server.maps.MapObject;
-import org.gms.server.maps.MapObjectType;
 import org.gms.server.maps.MapItem;
 import org.gms.server.movement.LifeMovementFragment;
 import org.gms.util.PacketCreator;
 import org.gms.exception.EmptyMovementException;
 
-import java.util.Arrays;
 import java.util.List;
+import java.util.Map;
 import java.util.Set;
+import java.util.concurrent.ConcurrentHashMap;
 
 public final class MovePetHandler extends AbstractMovementPacketHandler {
+    private static final Map<Integer, Long> lastItemVacTime = new ConcurrentHashMap<>();
+    private static final long ITEM_VAC_INTERVAL_MS = 1000;
+    private static final int RANGED_RANGE_X = 400;
+    private static final int RANGED_RANGE_Y = 250;
+    private static final int DEFAULT_RANGE_X = 250;
+    private static final int DEFAULT_RANGE_Y = 250;
+
     @Override
     public final void handlePacket(InPacket p, Client c) {
         int petId = p.readInt();
@@ -58,12 +64,10 @@ public final class MovePetHandler extends AbstractMovementPacketHandler {
         player.getPet(slot).updatePosition(res);
         player.getMap().broadcastMessage(player, PacketCreator.movePet(player.getId(), petId, slot, res), false);
         if (GameConfig.getServerBoolean("pet_itemvac")) {
-            // 根据游戏config参数确定是否开启宠吸
-            itemVac(player,slot);
+            itemVac(player, slot);
         }
 
     }
-    //解决宠吸物品过滤器问题 by pkoukk
     private final boolean shouldPickupItem(Character player, MapItem mapitem, byte petIndex) {
         if (mapitem == null || mapitem.isPickedUp()) {
             return false;
@@ -90,22 +94,48 @@ public final class MovePetHandler extends AbstractMovementPacketHandler {
         return true;
     }
 
-    public void itemVac(Character player,byte slot) {
+    private static final class PickupRange {
+        final int x, y;
+        PickupRange(int x, int y) { this.x = x; this.y = y; }
+    }
+
+    private static PickupRange getPickupRange(Character player) {
+        int j = player.getJob().getId();
+        if (j >= 300 && j <= 511
+                || j >= 1400 && j <= 1611
+                || j >= 3000 && j <= 3211) {
+            return new PickupRange(RANGED_RANGE_X, RANGED_RANGE_Y);
+        }
+        return new PickupRange(DEFAULT_RANGE_X, DEFAULT_RANGE_Y);
+    }
+
+    public void itemVac(Character player, byte slot) {
         Pet pet = player.getPet(slot);
         if (pet == null) return;
-        if (5000060 != pet.getItemId()) {
-            return;
-        }
-        List<MapObject> list = player.getMap().getMapObjectsInRange(pet.getPos(), 60000.0, Arrays.asList(MapObjectType.ITEM));//获取全屏物品列表
-        for (MapObject item : list) {  // 遍历宠物身边一定范围内的物品列表
-            MapItem mapItem = (MapItem) item;
-            //不拾取不可见的任务道具
-            if (mapItem.isPlayerDrop()||!player.needQuestItem(mapItem.getQuest(), mapItem.getItemId()) || 4001074 == mapItem.getItemId()) {
-                continue;
-            }
-            if (shouldPickupItem(player, mapItem, slot) && (mapItem.getOwnerId() == player.getId()
-                    || mapItem.getOwnerId() == player.getPartyId())) {
-                player.pickupItem(item, (int) slot);  // 执行拾取操作
+        if (5000060 != pet.getItemId()) return;
+
+        long now = System.currentTimeMillis();
+        Long last = lastItemVacTime.get(player.getId());
+        if (last != null && now - last < ITEM_VAC_INTERVAL_MS) return;
+        lastItemVacTime.put(player.getId(), now);
+
+        if (!player.isEquippedMesoMagnet(slot) && !player.isEquippedItemPouch(slot)) return;
+
+        PickupRange range = getPickupRange(player);
+        List<MapItem> list = player.getMap().getItemsInRect(pet.getPos(), range.x, range.y);
+        for (MapItem mapItem : list) {
+            if (mapItem.isPickedUp()) continue;
+            int itemId = mapItem.getItemId();
+            if (4001074 == itemId) continue;
+            if (mapItem.isPlayerDrop()) continue;
+
+            int ownerId = mapItem.getOwnerId();
+            if (ownerId != player.getId() && ownerId != player.getPartyId()) continue;
+
+            if (!player.needQuestItem(mapItem.getQuest(), itemId)) continue;
+
+            if (shouldPickupItem(player, mapItem, slot)) {
+                player.pickupItem(mapItem, (int) slot);
             }
         }
     }

@@ -3165,6 +3165,38 @@ public class MapleMap {
         }
     }
 
+    public List<MapItem> getItemsInRange(Point from, double rangeSq) {
+        List<MapItem> ret = new LinkedList<>();
+        objectRLock.lock();
+        try {
+            for (MapItem item : droppedItems.keySet()) {
+                if (from.distanceSq(item.getPosition()) <= rangeSq) {
+                    ret.add(item);
+                }
+            }
+        } finally {
+            objectRLock.unlock();
+        }
+        return ret;
+    }
+
+    public List<MapItem> getItemsInRect(Point from, int rangeX, int rangeY) {
+        List<MapItem> ret = new LinkedList<>();
+        objectRLock.lock();
+        try {
+            int fx = from.x, fy = from.y;
+            for (MapItem item : droppedItems.keySet()) {
+                Point p = item.getPosition();
+                if (Math.abs(p.x - fx) <= rangeX && Math.abs(p.y - fy) <= rangeY) {
+                    ret.add(item);
+                }
+            }
+        } finally {
+            objectRLock.unlock();
+        }
+        return ret;
+    }
+
     public List<MapObject> getMapObjectsInBox(Rectangle box, List<MapObjectType> types) {
         List<MapObject> ret = new LinkedList<>();
         objectRLock.lock();
