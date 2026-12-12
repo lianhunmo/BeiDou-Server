@@ -1166,7 +1166,7 @@ public class ItemInformationProvider {
                         case ItemId.MAPLE_SYRUP:
                             scrollEquipWithChaos(nEquip, GameConfig.getServerInt("chaos_scroll_stat_range")); // 使用混沌卷轴增加随机属性
                             break;
-                        case ItemId.POSITIVE_CHAOS_SCROLL_50:
+                        case ItemId.POSITIVE_CHAOS_SCROLL_100:
                             scrollEquipWithPositiveChaos(nEquip, GameConfig.getServerInt("chaos_scroll_stat_range")); // 使用正向混沌卷轴，属性只增不减
                             break;
 
