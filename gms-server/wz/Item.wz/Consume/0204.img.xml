@@ -7894,6 +7894,15 @@
       <int name="2" value="1132016"/>
     </imgdir>
   </imgdir>
+  <imgdir name="02049115">
+    <imgdir name="info">
+      <uol name="icon" value="../../02049100/info/icon"/>
+      <uol name="iconRaw" value="../../02049100/info/iconRaw"/>
+      <int name="price" value="1"/>
+      <int name="randstat" value="1"/>
+      <int name="success" value="50"/>
+    </imgdir>
+  </imgdir>
   <imgdir name="02044908">
     <imgdir name="info">
       <canvas name="icon" width="30" height="30">

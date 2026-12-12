@@ -635,6 +635,10 @@ public class ItemInformationProvider {
         return (short) Randomizer.rand(-range, range);
     }
 
+    private static short chscrollPositiveRandomizedStat(int range) {
+        return (short) Randomizer.rand(0, range);
+    }
+
     public void scrollOptionEquipWithChaos(Equip nEquip, int range, boolean option) {
         // option: watk, matk, wdef, mdef, spd, jump, hp, mp
         //   stat: dex, luk, str, int, avoid, acc
@@ -1038,6 +1042,57 @@ public class ItemInformationProvider {
         }
     }
 
+    private void scrollEquipWithPositiveChaos(Equip nEquip, int range) {
+        int statRate = GameConfig.getServerInt("chaos_scroll_stat_rate");
+        if (statRate <= 0) {
+            statRate = 1;
+        }
+        for (int i = 0; i < statRate; i++) {
+            if (nEquip.getStr() > 0) {
+                nEquip.setStr(getShortMaxIfOverflow(nEquip.getStr() + chscrollPositiveRandomizedStat(range)));
+            }
+            if (nEquip.getDex() > 0) {
+                nEquip.setDex(getShortMaxIfOverflow(nEquip.getDex() + chscrollPositiveRandomizedStat(range)));
+            }
+            if (nEquip.getInt() > 0) {
+                nEquip.setInt(getShortMaxIfOverflow(nEquip.getInt() + chscrollPositiveRandomizedStat(range)));
+            }
+            if (nEquip.getLuk() > 0) {
+                nEquip.setLuk(getShortMaxIfOverflow(nEquip.getLuk() + chscrollPositiveRandomizedStat(range)));
+            }
+            if (nEquip.getWatk() > 0) {
+                nEquip.setWatk(getShortMaxIfOverflow(nEquip.getWatk() + chscrollPositiveRandomizedStat(range)));
+            }
+            if (nEquip.getWdef() > 0) {
+                nEquip.setWdef(getShortMaxIfOverflow(nEquip.getWdef() + chscrollPositiveRandomizedStat(range)));
+            }
+            if (nEquip.getMatk() > 0) {
+                nEquip.setMatk(getShortMaxIfOverflow(nEquip.getMatk() + chscrollPositiveRandomizedStat(range)));
+            }
+            if (nEquip.getMdef() > 0) {
+                nEquip.setMdef(getShortMaxIfOverflow(nEquip.getMdef() + chscrollPositiveRandomizedStat(range)));
+            }
+            if (nEquip.getAcc() > 0) {
+                nEquip.setAcc(getShortMaxIfOverflow(nEquip.getAcc() + chscrollPositiveRandomizedStat(range)));
+            }
+            if (nEquip.getAvoid() > 0) {
+                nEquip.setAvoid(getShortMaxIfOverflow(nEquip.getAvoid() + chscrollPositiveRandomizedStat(range)));
+            }
+            if (nEquip.getSpeed() > 0) {
+                nEquip.setSpeed(getShortMaxIfOverflow(nEquip.getSpeed() + chscrollPositiveRandomizedStat(range)));
+            }
+            if (nEquip.getJump() > 0) {
+                nEquip.setJump(getShortMaxIfOverflow(nEquip.getJump() + chscrollPositiveRandomizedStat(range)));
+            }
+            if (nEquip.getHp() > 0) {
+                nEquip.setHp(getShortMaxIfOverflow(nEquip.getHp() + chscrollPositiveRandomizedStat(range)));
+            }
+            if (nEquip.getMp() > 0) {
+                nEquip.setMp(getShortMaxIfOverflow(nEquip.getMp() + chscrollPositiveRandomizedStat(range)));
+            }
+        }
+    }
+
     /*
         Issue with clean slate found thanks to Masterrulax
         Vicious added in the clean slate check thanks to Crypter (CrypterDEV)
@@ -1110,6 +1165,9 @@ public class ItemInformationProvider {
                         case ItemId.LIAR_TREE_SAP:
                         case ItemId.MAPLE_SYRUP:
                             scrollEquipWithChaos(nEquip, GameConfig.getServerInt("chaos_scroll_stat_range")); // 使用混沌卷轴增加随机属性
+                            break;
+                        case ItemId.POSITIVE_CHAOS_SCROLL_50:
+                            scrollEquipWithPositiveChaos(nEquip, GameConfig.getServerInt("chaos_scroll_stat_range")); // 使用正向混沌卷轴，属性只增不减
                             break;
 
                         default:
