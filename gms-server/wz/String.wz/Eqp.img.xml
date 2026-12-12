@@ -97037,6 +97037,10 @@
         <string name="desc" value="適用職業: 全職業, 點裝,  可以装备在#c所有武器#上的芝士就是力量。由中国冒险岛玩家阿卡林设计。"/>
         <string name="name" value="芝士就是力量"/>
       </imgdir>
+      <imgdir name="1703089">
+        <string name="desc" value="可装备于#c所有武器#。#c兔趴哥#移植。:)"/>
+        <string name="name" value="（限定）水月刀"/>
+      </imgdir>
     </imgdir>
   </imgdir>
 </imgdir>
