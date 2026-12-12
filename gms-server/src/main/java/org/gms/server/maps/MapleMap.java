@@ -1344,11 +1344,12 @@ public class MapleMap {
     }
 
     public boolean damageMonster(final Character chr, final Monster monster, final int damage) {
-        if (monster.getId() == MobId.ZAKUM_1) {
+        if (monster.getId() == MobId.ZAKUM_1 || monster.getId() == MobId.CHAOS_ZAKUM_1) {
+            boolean chaosZakum = monster.getId() == MobId.CHAOS_ZAKUM_1;
             for (MapObject object : chr.getMap().getMapObjects()) {
                 Monster mons = chr.getMap().getMonsterByOid(object.getObjectId());
                 if (mons != null) {
-                    if (mons.getId() >= MobId.ZAKUM_ARM_1 && mons.getId() <= MobId.ZAKUM_ARM_8) {
+                    if (chaosZakum ? MobId.isChaosZakumArm(mons.getId()) : MobId.isZakumArm(mons.getId())) {
                         return true;
                     }
                 }
@@ -1385,6 +1386,11 @@ public class MapleMap {
     // 扎昆(Zakum)讨伐胜利广播
     public void broadcastZakumVictory() {
         getWorldServer().dropMessage(6,"[远征凯旋] 长久笼罩天空之城的邪恶之树终于倾倒！" +"致那些历经无数次尝试最终征服扎昆的远征队，胜利属于你们！" +"你们是天空之城真正的传说！");
+    }
+
+    // 进阶扎昆(Chaos Zakum)讨伐胜利广播
+    public void broadcastChaosZakumVictory() {
+        getWorldServer().dropMessage(6,"[远征凯旋] 狂暴的远古邪树之影终被斩断！" + "致那些直面进阶扎昆的远征队，你们以" + countAlivePlayers() + "名幸存者的战绩，让天空之城重归宁静！" + "你们书写了新的传说！");
     }
 
     // 品克缤(PinkBean)讨伐胜利广播
@@ -1461,25 +1467,28 @@ public class MapleMap {
                         }
                     }
 
-                    if (MobId.isZakumArm(monster.getId())) {
+                    boolean zakumArm = MobId.isZakumArm(monster.getId());
+                    boolean chaosZakumArm = MobId.isChaosZakumArm(monster.getId());
+                    if (zakumArm || chaosZakumArm) {
                         boolean makeZakReal = true;
                         Collection<MapObject> objects = getMapObjects();
                         for (MapObject object : objects) {
                             Monster mons = getMonsterByOid(object.getObjectId());
                             if (mons != null) {
-                                if (MobId.isZakumArm(mons.getId())) {
+                                if (zakumArm ? MobId.isZakumArm(mons.getId()) : MobId.isChaosZakumArm(mons.getId())) {
                                     makeZakReal = false;
                                     break;
                                 }
                             }
                         }
                         if (makeZakReal) {
+                            int zakumBodyId = zakumArm ? MobId.ZAKUM_1 : MobId.CHAOS_ZAKUM_1;
                             MapleMap map = chr.getMap();
 
                             for (MapObject object : objects) {
                                 Monster mons = map.getMonsterByOid(object.getObjectId());
                                 if (mons != null) {
-                                    if (mons.getId() == MobId.ZAKUM_1) {
+                                    if (mons.getId() == zakumBodyId) {
                                         makeMonsterReal(mons);
                                         break;
                                     }

@@ -5069,6 +5069,10 @@
             <string name="streetName" value="神秘岛"/>
             <string name="mapName" value="扎昆的祭台"/>
         </imgdir>
+        <imgdir name="280030001">
+            <string name="streetName" value="神秘岛"/>
+            <string name="mapName" value="进阶扎昆的祭台"/>
+        </imgdir>
         <imgdir name="280090000">
             <string name="streetName" value="神秘岛"/>
             <string name="mapName" value="悲恋之地"/>

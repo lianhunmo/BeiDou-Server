@@ -5050,6 +5050,10 @@
       <string name="streetName" value="Last Mission"/>
       <string name="mapName" value="Zakum&apos;s Altar"/>
     </imgdir>
+    <imgdir name="280030001">
+      <string name="streetName" value="Last Mission"/>
+      <string name="mapName" value="Chaos Zakum&apos;s Altar"/>
+    </imgdir>
     <imgdir name="280090000">
       <string name="streetName" value="Adobis&apos;s Mission I"/>
       <string name="mapName" value="The Room of Tragedy"/>

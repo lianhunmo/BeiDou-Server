@@ -1101,6 +1101,39 @@
     <imgdir name="8800010">
         <string name="name" value="扎昆手臂8"/>
     </imgdir>
+    <imgdir name="8800100">
+        <string name="name" value="进阶扎昆1"/>
+    </imgdir>
+    <imgdir name="8800101">
+        <string name="name" value="进阶扎昆2"/>
+    </imgdir>
+    <imgdir name="8800102">
+        <string name="name" value="进阶扎昆"/>
+    </imgdir>
+    <imgdir name="8800103">
+        <string name="name" value="进阶扎昆手臂1"/>
+    </imgdir>
+    <imgdir name="8800104">
+        <string name="name" value="进阶扎昆手臂2"/>
+    </imgdir>
+    <imgdir name="8800105">
+        <string name="name" value="进阶扎昆手臂3"/>
+    </imgdir>
+    <imgdir name="8800106">
+        <string name="name" value="进阶扎昆手臂4"/>
+    </imgdir>
+    <imgdir name="8800107">
+        <string name="name" value="进阶扎昆手臂5"/>
+    </imgdir>
+    <imgdir name="8800108">
+        <string name="name" value="进阶扎昆手臂6"/>
+    </imgdir>
+    <imgdir name="8800109">
+        <string name="name" value="进阶扎昆手臂7"/>
+    </imgdir>
+    <imgdir name="8800110">
+        <string name="name" value="进阶扎昆手臂8"/>
+    </imgdir>
     <imgdir name="8810000">
         <string name="name" value="暗黑龙王的左侧头颅"/>
     </imgdir>

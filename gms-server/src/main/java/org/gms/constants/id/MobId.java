@@ -40,6 +40,22 @@ public class MobId {
         return mobId >= ZAKUM_ARM_1 && mobId <= ZAKUM_ARM_8;
     }
 
+    public static final int CHAOS_ZAKUM_1 = 8800100;
+    public static final int CHAOS_ZAKUM_2 = 8800101;
+    public static final int CHAOS_ZAKUM_3 = 8800102;
+    public static final int CHAOS_ZAKUM_ARM_1 = 8800103;
+    public static final int CHAOS_ZAKUM_ARM_2 = 8800104;
+    public static final int CHAOS_ZAKUM_ARM_3 = 8800105;
+    public static final int CHAOS_ZAKUM_ARM_4 = 8800106;
+    public static final int CHAOS_ZAKUM_ARM_5 = 8800107;
+    public static final int CHAOS_ZAKUM_ARM_6 = 8800108;
+    public static final int CHAOS_ZAKUM_ARM_7 = 8800109;
+    public static final int CHAOS_ZAKUM_ARM_8 = 8800110;
+
+    public static boolean isChaosZakumArm(int mobId) {
+        return mobId >= CHAOS_ZAKUM_ARM_1 && mobId <= CHAOS_ZAKUM_ARM_8;
+    }
+
     public static final int HORNTAIL_PREHEAD_LEFT = 8810000;
     public static final int HORNTAIL_PREHEAD_RIGHT = 8810001;
     public static final int HORNTAIL_HEAD_A = 8810002;

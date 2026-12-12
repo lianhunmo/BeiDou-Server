@@ -1101,6 +1101,39 @@
   <imgdir name="8800010">
     <string name="name" value="Zakum&apos;s Arm 8"/>
   </imgdir>
+  <imgdir name="8800100">
+    <string name="name" value="Chaos Zakum1"/>
+  </imgdir>
+  <imgdir name="8800101">
+    <string name="name" value="Chaos Zakum2"/>
+  </imgdir>
+  <imgdir name="8800102">
+    <string name="name" value="Chaos Zakum3"/>
+  </imgdir>
+  <imgdir name="8800103">
+    <string name="name" value="Chaos Zakum&apos;s Arm 1"/>
+  </imgdir>
+  <imgdir name="8800104">
+    <string name="name" value="Chaos Zakum&apos;s Arm 2"/>
+  </imgdir>
+  <imgdir name="8800105">
+    <string name="name" value="Chaos Zakum&apos;s Arm 3"/>
+  </imgdir>
+  <imgdir name="8800106">
+    <string name="name" value="Chaos Zakum&apos;s Arm 4"/>
+  </imgdir>
+  <imgdir name="8800107">
+    <string name="name" value="Chaos Zakum&apos;s Arm 5"/>
+  </imgdir>
+  <imgdir name="8800108">
+    <string name="name" value="Chaos Zakum&apos;s Arm 6"/>
+  </imgdir>
+  <imgdir name="8800109">
+    <string name="name" value="Chaos Zakum&apos;s Arm 7"/>
+  </imgdir>
+  <imgdir name="8800110">
+    <string name="name" value="Chaos Zakum&apos;s Arm 8"/>
+  </imgdir>
   <imgdir name="8810000">
     <string name="name" value="Horntail&apos;s Left Head"/>
   </imgdir>

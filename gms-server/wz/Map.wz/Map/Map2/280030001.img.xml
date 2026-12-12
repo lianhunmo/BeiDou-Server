@@ -9,12 +9,17 @@
     <int name="returnMap" value="211000000"/>
     <float name="mobRate" value="1.5"/>
     <int name="hideMinimap" value="0"/>
-    <int name="fieldLimit" value="0"/>
-    <int name="forcedReturn" value="999999999"/>
+    <int name="fieldLimit" value="2564732"/>
+    <int name="forcedReturn" value="211041900"/>
     <int name="VRTop" value="-695"/>
     <int name="VRLeft" value="-570"/>
     <int name="VRBottom" value="-95"/>
     <int name="VRRight" value="660"/>
+    <int name="swim" value="0"/>
+    <int name="fieldType" value="12"/>
+    <int name="fly" value="0"/>
+    <string name="onFirstUserEnter" value=""/>
+    <string name="onUserEnter" value=""/>
   </imgdir>
   <imgdir name="back">
     <imgdir name="0">

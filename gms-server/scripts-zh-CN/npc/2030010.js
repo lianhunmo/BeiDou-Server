@@ -31,7 +31,7 @@
  */
 
 function start() {
-    if (cm.getMapId() == 280030000) {
+    if (cm.getMapId() == 280030000 || cm.getMapId() == 280030001) {
         if (!cm.getEventInstance().isEventCleared()) {
             cm.sendYesNo("如果你现在离开，你将不得不重新开始。你确定要离开吗？");
         } else {
