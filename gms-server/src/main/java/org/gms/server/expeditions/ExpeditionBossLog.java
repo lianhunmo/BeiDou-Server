@@ -40,7 +40,7 @@ public class ExpeditionBossLog {
 
     public enum BossLogEntry {
         ZAKUM(2, 1, false),
-        CHAOS_ZAKUM(2, 1, false),
+        CHAOS_ZAKUM(1, 1, false),
         HORNTAIL(2, 1, false),
         PINKBEAN(1, 1, false),
         SCARGA(1, 1, false),
