@@ -28,6 +28,8 @@ var mogu = "#fUI/UIWindow.img/Minigame/Omok/stone/0/black/0#";
 var ui = "#fUI/Basic.img/BtCoin/normal/0#";
 var OldTitle ="\t\t\t\t\t"+mogu+"#e欢迎来到#r小时候#k帮助中心"+mogu+"#n\t\t\t\t\r\n\r\n";
 var status = -1;
+// 是否处于便捷仓库子菜单
+var inWarehouseMenu = false;
 
 // 维护补偿入口显示时间：开始时间起 3 天内（月份从 0 开始，10 表示 11 月）
 var COMPENSATION_START_TIME = new Date(2026, 12, 3, 0, 0, 0).getTime();
@@ -35,6 +37,7 @@ var COMPENSATION_DURATION_DAYS = 3;
 var COMPENSATION_END_TIME = COMPENSATION_START_TIME + COMPENSATION_DURATION_DAYS * 24 * 60 * 60 * 1000 - 1;
 
 function start() {
+    inWarehouseMenu = false;
     action(1, 0, 0);
 }
 
@@ -49,9 +52,17 @@ function action(mode, type, selection) {
     }
 
     if (status === 0) {
-        cm.sendSimple(buildMenuText());
+        if (inWarehouseMenu) {
+            cm.sendSimple(buildWarehouseMenuText());
+        } else {
+            cm.sendSimple(buildMenuText());
+        }
     } else if (status === 1) {
-        doSelect(selection);
+        if (inWarehouseMenu) {
+            doWarehouseSelect(selection);
+        } else {
+            doSelect(selection);
+        }
     } else {
         cm.dispose();
     }
@@ -95,11 +106,11 @@ function buildMenuText() {
     text += "  #L8##b副本戒指#l  #L9#矿石戒指#l  #L6#枫叶戒指#l  #L19#怪物卡戒#l\r\n";
     text += "  #L20#血衣合成#l  #L30#装备合成#l  #L27#金猪腰带#l  #L14#肝王勋章#l\r\n\r\n";
 
-    // ---------- 仓库管理 ----------
-    text += "  #L17##b矿石仓库#l  #L18#卷轴仓库#l  #L24#怪卡仓库#l  #L29#卷轴兑换#l\r\n";
-
     // ---------- 外观时尚 ----------
     text += "  #L21##b皇家发型#l  #L22#皇家整容#l  #L23#时尚点装#l  #L28#动漫点装#l\r\n\r\n";
+
+    // ---------- 仓库管理 ----------
+    text += "  #L74##b便捷仓库#l  #L29#卷轴兑换#l\r\n\r\n";
 
     // ---------- 拍卖行 ----------
     text += "  #L71##b#e=============  #k冒 险 股 神  #b=============#l\r\n\r\n";
@@ -179,6 +190,11 @@ function doSelect(selection) {
             break;
 
         // ---------- 仓库管理 ----------
+        case 74:
+            inWarehouseMenu = true;
+            status = 0;
+            cm.sendSimple(buildWarehouseMenuText());
+            break;
         case 17:
             openNpc("矿石仓库");
             break;
@@ -284,7 +300,50 @@ function doSelect(selection) {
     }
 }
 
+/**
+ * 构建便捷仓库子菜单文本
+ * #L0# 矿石仓库   #L1# 怪卡仓库
+ * #L2# 卷轴仓库   #L3# 能手册仓库
+ */
+function buildWarehouseMenuText() {
+    var text = OldTitle;
+    text += "\r\n#e#b【便捷仓库】#k#n\r\n\r\n";
+    text += "  #L0#" + mogu + "#e#b矿石仓库#k#l  #L1#" + mogu + "#e#b怪卡仓库#k#l\r\n\r\n";
+    text += "  #L2#" + mogu + "#e#b卷轴仓库#k#l  #L3#" + mogu + "#e#b能手册仓库#k#l\r\n\r\n";
+    text += "  #L99##b返回#k#l\r\n\r\n";
+    return text;
+}
+
+/**
+ * 便捷仓库选项分发
+ */
+function doWarehouseSelect(selection) {
+    switch (selection) {
+        case 0:
+            openNpc("矿石仓库");
+            break;
+        case 1:
+            openNpc("怪卡仓库");
+            break;
+        case 2:
+            openNpc("卷轴仓库");
+            break;
+        case 3:
+            openNpc("能手册仓库");
+            break;
+        case 99:
+            inWarehouseMenu = false;
+            status = 0;
+            cm.sendSimple(buildMenuText());
+            break;
+        default:
+            cm.sendOk("该功能暂不支持，敬请期待！");
+            cm.dispose();
+    }
+}
+
 function openNpc(scriptName) {
+    inWarehouseMenu = false;
     cm.dispose();
     cm.openNpc(1002006, scriptName);
 }
