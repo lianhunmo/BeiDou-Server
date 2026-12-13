@@ -2176,6 +2176,10 @@
       <string name="name" value="Piece of Scroll"/>
       <string name="desc" value="A piece of a scroll.  I should collect the pieces and take it to Cassandra before September 19th, 2008."/>
     </imgdir>
+    <imgdir name="4001138">
+      <string name="name" value="Chaos Zakum Certificate"/>
+      <string name="desc" value="A mystic piece of rock dropped by Chaos Zakum. The ultimate proof that you have slain Chaos Zakum."/>
+    </imgdir>
     <imgdir name="4001141">
       <string name="name" value="Snowman Branch"/>
       <string name="desc" value="A tree branch used to make a Kid Snowman arm. Represents a pure innocence of the kids that made the Snowman."/>

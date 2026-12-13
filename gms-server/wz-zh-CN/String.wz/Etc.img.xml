@@ -2721,6 +2721,10 @@
             <string name="desc" value="参加英语村活动获得的奖章"/>
             <string name="name" value="优秀奖章"/>
         </imgdir>
+        <imgdir name="4001138">
+            <string name="desc" value="由进阶扎昆掉出的石块，可作为打倒\n进阶扎昆的证明"/>
+            <string name="name" value="进阶扎昆的象征"/>
+        </imgdir>
         <imgdir name="4001141">
             <string name="desc" value="是雪人的树枝。"/>
             <string name="name" value="雪人的树枝"/>

@@ -358,6 +358,10 @@ public class ItemId {
                 CLAW_30_SCROLL, WHITE_SCROLL, HELMET_60_ACC_SCROLL, MAPLE_SHIELD, GLOVES_ATT_60_SCROLL};
     }
 
+    // Boss certificates
+    public static final int ZAKUM_CERTIFICATE = 4001083;
+    public static final int CHAOS_ZAKUM_CERTIFICATE = 4001138;
+
     // Henesys PQ
     public static final int GREEN_PRIMROSE_SEED = 4001095;
     public static final int PURPLE_PRIMROSE_SEED = 4001096;
