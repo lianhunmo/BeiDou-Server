@@ -29,6 +29,11 @@
  * Custom Quest 100201 = Whether you have done the trials
 */
 const ZAKUM_CERTIFICATE = 4001083;
+const CHAOS_ZAKUM_CERTIFICATE = 4001138;
+const CHAOS_ZAKUM_CAPE_BY_JOB = [0, 1102481, 1102482, 1102483, 1102484, 1102485];
+const CHAOS_ZAKUM_CAPE_COST = 20;
+const POSITIVE_CHAOS_SCROLL = 2049115;
+const POSITIVE_CHAOS_SCROLL_COST = 5;
 const SKILL_BOOK_LIST = [2290001,
     2290003,
     2290005,
@@ -95,9 +100,11 @@ var status;
 var em;
 var selectedType;
 var gotAllDocs;
+var pendingScrollQuantity;
 
 function start() {
     status = -1;
+    pendingScrollQuantity = false;
     action(1, 0, 0);
 }
 
@@ -140,7 +147,7 @@ function action(mode, type, selection) {
         }
 
         if (status == 0) {
-            cm.sendSimple("#e#b<组队任务：扎昆战役>\r\n#k#n" + em.getProperty("party") + "\r\n\r\n小心，古老的力量并未被遗忘...\r\n\r\n可以使用 3个 #b#t" + ZAKUM_CERTIFICATE + "##k#i" + ZAKUM_CERTIFICATE + "#随机抽取一本30级技能上限的能手册。\r\n\r\n #b\r\n#L0#进入未知的死亡矿井（第1阶段）#l\r\n#L1#面对熔岩之息（第2阶段）#l\r\n#L2#锻造火眼（第3阶段）#l\r\n#L4#抽取能手册#l");
+            cm.sendSimple("#e#b<组队任务：扎昆战役>\r\n#k#n" + em.getProperty("party") + "\r\n\r\n小心，古老的力量并未被遗忘...\r\n\r\n可以使用 3个 #b#t" + ZAKUM_CERTIFICATE + "##k#i" + ZAKUM_CERTIFICATE + "#随机抽取一本30级技能上限的能手册。\r\n\r\n可以使用 #b" + CHAOS_ZAKUM_CAPE_COST + "个 #t" + CHAOS_ZAKUM_CERTIFICATE + "##k#i" + CHAOS_ZAKUM_CERTIFICATE + "#兑换一件与你职业相符的#b进阶扎昆披风#k，或每 #b" + POSITIVE_CHAOS_SCROLL_COST + "个 #t" + CHAOS_ZAKUM_CERTIFICATE + "##k#i" + CHAOS_ZAKUM_CERTIFICATE + "#兑换一张#b#t" + POSITIVE_CHAOS_SCROLL + "#（可自选数量）。\r\n\r\n #b\r\n#L0#进入未知的死亡矿井（第1阶段）#l\r\n#L1#面对熔岩之息（第2阶段）#l\r\n#L2#锻造火眼（第3阶段）#l\r\n#L4#抽取能手册#l\r\n#L5#兑换进阶扎昆披风#l\r\n#L6#兑换正向混沌卷轴#l");
         } else if (status == 1) {
             if (selection == 0) {
                 if (cm.getParty() == null) {
@@ -189,6 +196,10 @@ function action(mode, type, selection) {
                     cm.sendOk("你缺少一些必要的物品\r\n#b#v4031061##t4031061# * 1#k\r\n#b#v4031062##t4031062# * 1#k\r\n来锻造#b#v4001017##t4001017##k。");
                     cm.dispose();
                 }
+            } else if (selection == 5) {
+                exchangeChaosZakumCape();
+            } else if (selection == 6) {
+                requestPositiveChaosScrollQuantity();
             } else {
                 let itemQuantity = cm.getItemQuantity(ZAKUM_CERTIFICATE);
                 if (itemQuantity < 3) {
@@ -203,10 +214,77 @@ function action(mode, type, selection) {
                 }
             }
         } else if (status == 2) {
-            cm.warp(280020000, 0);
-            cm.dispose();
+            if (pendingScrollQuantity) {
+                pendingScrollQuantity = false;
+                exchangePositiveChaosScroll(selection);
+            } else {
+                cm.warp(280020000, 0);
+                cm.dispose();
+            }
         }
     }
+}
+
+function exchangeChaosZakumCape() {
+    let jobNiche = cm.getPlayer().getJob().getJobNiche();
+    let capeId = CHAOS_ZAKUM_CAPE_BY_JOB[jobNiche];
+    if (!capeId) {
+        cm.sendOk("只有完成一转的冒险者才能兑换进阶扎昆披风。");
+        cm.dispose();
+        return;
+    }
+
+    let itemQuantity = cm.getItemQuantity(CHAOS_ZAKUM_CERTIFICATE);
+    if (itemQuantity < CHAOS_ZAKUM_CAPE_COST) {
+        cm.sendOk("兑换#b#t" + capeId + "##k需要 #r" + CHAOS_ZAKUM_CAPE_COST + "个 #t" + CHAOS_ZAKUM_CERTIFICATE + "##k#i" + CHAOS_ZAKUM_CERTIFICATE + "#，你目前只有 #r" + itemQuantity + "#k 个。");
+        cm.dispose();
+        return;
+    }
+
+    if (!cm.canHold(capeId, 1)) {
+        cm.sendOk("背包装备栏空间不足。");
+        cm.dispose();
+        return;
+    }
+
+    cm.gainItem(CHAOS_ZAKUM_CERTIFICATE, -CHAOS_ZAKUM_CAPE_COST);
+    cm.gainItem(capeId, 1);
+    cm.sendOk("恭喜你获得了#b#t" + capeId + "##k#i" + capeId + "#。");
+    cm.dispose();
+}
+
+function requestPositiveChaosScrollQuantity() {
+    let itemQuantity = cm.getItemQuantity(CHAOS_ZAKUM_CERTIFICATE);
+    let maxScroll = Math.floor(itemQuantity / POSITIVE_CHAOS_SCROLL_COST);
+    if (maxScroll < 1) {
+        cm.sendOk("兑换#b#t" + POSITIVE_CHAOS_SCROLL + "##k需要 #r" + POSITIVE_CHAOS_SCROLL_COST + "个 #t" + CHAOS_ZAKUM_CERTIFICATE + "##k#i" + CHAOS_ZAKUM_CERTIFICATE + "#，你目前只有 #r" + itemQuantity + "#k 个。");
+        cm.dispose();
+        return;
+    }
+
+    pendingScrollQuantity = true;
+    cm.sendGetNumber("每 #b" + POSITIVE_CHAOS_SCROLL_COST + "个 #t" + CHAOS_ZAKUM_CERTIFICATE + "# 可兑换 #b1张 #t" + POSITIVE_CHAOS_SCROLL + "#。\r\n你目前有 #r" + itemQuantity + "#k 个#t" + CHAOS_ZAKUM_CERTIFICATE + "#，最多可兑换 #r" + maxScroll + "#k 张。\r\n请输入要兑换的数量：", 1, 1, maxScroll);
+}
+
+function exchangePositiveChaosScroll(quantity) {
+    let cost = POSITIVE_CHAOS_SCROLL_COST * quantity;
+    let itemQuantity = cm.getItemQuantity(CHAOS_ZAKUM_CERTIFICATE);
+    if (quantity < 1 || itemQuantity < cost) {
+        cm.sendOk("兑换#b" + quantity + "张#t" + POSITIVE_CHAOS_SCROLL + "##k需要 #r" + cost + "个 #t" + CHAOS_ZAKUM_CERTIFICATE + "##k#i" + CHAOS_ZAKUM_CERTIFICATE + "#，你目前只有 #r" + itemQuantity + "#k 个。");
+        cm.dispose();
+        return;
+    }
+
+    if (!cm.canHold(POSITIVE_CHAOS_SCROLL, quantity)) {
+        cm.sendOk("背包消耗栏空间不足，无法放入 #r" + quantity + "#k 张#b#t" + POSITIVE_CHAOS_SCROLL + "##k。");
+        cm.dispose();
+        return;
+    }
+
+    cm.gainItem(CHAOS_ZAKUM_CERTIFICATE, -cost);
+    cm.gainItem(POSITIVE_CHAOS_SCROLL, quantity);
+    cm.sendOk("恭喜你获得了 #b" + quantity + "张#t" + POSITIVE_CHAOS_SCROLL + "##k#i" + POSITIVE_CHAOS_SCROLL + "#。");
+    cm.dispose();
 }
 
 function successGain() {
