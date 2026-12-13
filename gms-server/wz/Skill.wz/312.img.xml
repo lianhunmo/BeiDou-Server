@@ -989,7 +989,7 @@
                     <string name="hs" value="h31"/>
                     <int name="mpCon" value="9"/>
                     <int name="damage" value="110"/>
-                    <int name="attackCount" value="2"/>
+                    <int name="bulletCount" value="2"/>
                 </imgdir>
             </imgdir>
             <imgdir name="prepare">

@@ -1583,7 +1583,7 @@ public class ItemInformationProvider {
             if (curskill == 0) {
                 break;
             }
-            if (curskill / 10000 == playerJob) {
+            if (curskill / 10000 == playerJob || Job.getById((int) playerJob).isA(Job.getById(curskill / 10000))) {
                 ret.put("skillid", curskill);
                 break;
             }

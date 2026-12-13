@@ -30,6 +30,7 @@ import org.gms.client.Disease;
 import org.gms.client.Family;
 import org.gms.client.FamilyEntry;
 import org.gms.client.Mount;
+import org.gms.client.Skill;
 import org.gms.client.SkillFactory;
 import org.gms.client.inventory.Equip;
 import org.gms.client.inventory.Inventory;
@@ -40,6 +41,7 @@ import org.gms.client.keybind.KeyBinding;
 import org.gms.config.GameConfig;
 import org.gms.constants.game.GameConstants;
 import org.gms.manager.ServerManager;
+import org.gms.model.pojo.SkillEntry;
 import org.gms.net.AbstractPacketHandler;
 import org.gms.net.packet.InPacket;
 import org.gms.net.server.PlayerBuffValueHolder;
@@ -378,6 +380,14 @@ public final class PlayerLoggedinHandler extends AbstractPacketHandler {
             player.checkMessenger();
             c.sendPacket(PacketCreator.enableReport());
             player.changeSkillLevel(SkillFactory.getSkill(10000000 * player.getJobType() + 12), (byte) (player.getLinkedLevel() / 10), 20, -1);
+            for (Entry<Skill, SkillEntry> skillEntry : player.getSkills().entrySet()) {
+                Skill skill = skillEntry.getKey();
+                SkillEntry entry = skillEntry.getValue();
+                int masterLevel = Math.max(entry.masterLevel, skill.getMasterLevel());
+                if (!skill.isFourthJob() && !GameConstants.isHiddenSkills(skill.getId()) && masterLevel > 0) {
+                    player.sendPacket(PacketCreator.updateSkill(skill.getId(), entry.skillLevel, masterLevel, entry.expiration));
+                }
+            }
             player.checkBerserk(player.isHidden());
 
             if (newcomer) {

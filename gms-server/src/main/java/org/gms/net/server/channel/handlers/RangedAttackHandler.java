@@ -37,6 +37,7 @@ import org.gms.constants.id.MapId;
 import org.gms.constants.inventory.ItemConstants;
 import org.gms.constants.skills.Aran;
 import org.gms.constants.skills.Buccaneer;
+import org.gms.constants.skills.Corsair;
 import org.gms.constants.skills.NightLord;
 import org.gms.constants.skills.NightWalker;
 import org.gms.constants.skills.Shadower;
@@ -182,7 +183,7 @@ public final class RangedAttackHandler extends AbstractDealDamageHandler {
             boolean soulArrow = chr.getBuffedValue(BuffStat.SOULARROW) != null;
             boolean shadowClaw = chr.getBuffedValue(BuffStat.SHADOW_CLAW) != null;
             if (projectile != 0) {
-                if (!soulArrow && !shadowClaw && attack.skill != 11101004 && attack.skill != 15111007 && attack.skill != 14101006) {
+                if (!soulArrow && !shadowClaw && attack.skill != 11101004 && attack.skill != 15111007 && attack.skill != 14101006 && attack.skill != Corsair.BATTLESHIP_CANNON) {
                     short bulletConsume = bulletCount;
 
                     if (effect != null && effect.getBulletConsume() != 0) {
