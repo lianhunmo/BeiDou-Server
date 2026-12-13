@@ -9192,8 +9192,8 @@
         <string name="desc" value="用白金制作而成的飞镖。装有很\n多个，全部用完后，必须重新补\n充。\n攻击力+28"/>
     </imgdir>
     <imgdir name="2049115">
-        <string name="desc" value="随机变换装备的属性，不可用于\n现金道具\n成功率：100%"/>
-        <string name="name" value="正向混沌卷轴100%"/>
+        <string name="desc" value="随机变换装备的属性，不可用于\n现金道具\n成功率：90%"/>
+        <string name="name" value="正向混沌卷轴90%"/>
     </imgdir>
     <imgdir name="2050007">
         <string name="name" value="Zakum All Cure Potion"/>

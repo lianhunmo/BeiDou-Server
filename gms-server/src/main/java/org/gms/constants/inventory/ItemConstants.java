@@ -159,7 +159,7 @@ public final class ItemConstants {
     }
 
     public static boolean isChaosScroll(int scrollId) {
-        return (scrollId >= 2049100 && scrollId <= 2049103) || scrollId == ItemId.POSITIVE_CHAOS_SCROLL_100;
+        return (scrollId >= 2049100 && scrollId <= 2049103) || scrollId == ItemId.POSITIVE_CHAOS_SCROLL_90;
     }
 
     public static boolean isRateCoupon(int itemId) {

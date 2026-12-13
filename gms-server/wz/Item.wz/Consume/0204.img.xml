@@ -7900,7 +7900,7 @@
       <uol name="iconRaw" value="../../02049100/info/iconRaw"/>
       <int name="price" value="1"/>
       <int name="randstat" value="1"/>
-      <int name="success" value="100"/>
+      <int name="success" value="90"/>
     </imgdir>
   </imgdir>
   <imgdir name="02044908">
