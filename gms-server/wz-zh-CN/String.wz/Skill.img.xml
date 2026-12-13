@@ -10467,37 +10467,38 @@
     </imgdir>
     <imgdir name="4121007">
         <string name="name" value="三连环光击破" />
-        <string name="h1" value="消耗MP 11，伤害 102%" />
-        <string name="h10" value="消耗MP 14，伤害 120%" />
-        <string name="h11" value="消耗MP 14，伤害 121%" />
-        <string name="h12" value="消耗MP 14，伤害 122%" />
-        <string name="h13" value="消耗MP 15，伤害 123%" />
-        <string name="h14" value="消耗MP 15，伤害 124%" />
-        <string name="h15" value="消耗MP 15，伤害 125%" />
-        <string name="h16" value="消耗MP 16，伤害 126%" />
-        <string name="h17" value="消耗MP 16，伤害 127%" />
-        <string name="h18" value="消耗MP 16，伤害 128%" />
-        <string name="h19" value="消耗MP 17，伤害 129%" />
-        <string name="h2" value="消耗MP 11，伤害 104%" />
-        <string name="h20" value="消耗MP 17，伤害 130%" />
-        <string name="h21" value="消耗MP 17，伤害 131%" />
-        <string name="h22" value="消耗MP 18，伤害 132%" />
-        <string name="h23" value="消耗MP 18，伤害 133%" />
-        <string name="h24" value="消耗MP 18，伤害 134%" />
-        <string name="h25" value="消耗MP 19，伤害 135%" />
-        <string name="h26" value="消耗MP 19，伤害 136%" />
-        <string name="h27" value="消耗MP 19，伤害 137%" />
-        <string name="h28" value="消耗MP 20，伤害 138%" />
-        <string name="h29" value="消耗MP 20，伤害 280%" />
-        <string name="h3" value="消耗MP 11，伤害 106%" />
-        <string name="h30" value="消耗MP 20，伤害 140%" />
-        <string name="h4" value="消耗MP 12，伤害 108%" />
-        <string name="h5" value="消耗MP 12，伤害 110%" />
-        <string name="h6" value="消耗MP 12，伤害 112%" />
-        <string name="h7" value="消耗MP 13，伤害 114%" />
-        <string name="h8" value="消耗MP 13，伤害 116%" />
-        <string name="h9" value="消耗MP 13，伤害 118%" />
-        <string name="desc" value="一下子扔3个飞镖攻击" />
+        <string name="h1" value="消耗MP 11，伤害 102%，射出3个飞镖" />
+        <string name="h10" value="消耗MP 14，伤害 120%，射出3个飞镖" />
+        <string name="h11" value="消耗MP 14，伤害 122%，射出3个飞镖" />
+        <string name="h12" value="消耗MP 14，伤害 124%，射出3个飞镖" />
+        <string name="h13" value="消耗MP 15，伤害 126%，射出3个飞镖" />
+        <string name="h14" value="消耗MP 15，伤害 128%，射出3个飞镖" />
+        <string name="h15" value="消耗MP 15，伤害 130%，射出3个飞镖" />
+        <string name="h16" value="消耗MP 16，伤害 132%，射出3个飞镖" />
+        <string name="h17" value="消耗MP 16，伤害 134%，射出3个飞镖" />
+        <string name="h18" value="消耗MP 16，伤害 136%，射出3个飞镖" />
+        <string name="h19" value="消耗MP 17，伤害 138%，射出3个飞镖" />
+        <string name="h2" value="消耗MP 11，伤害 104%，射出3个飞镖" />
+        <string name="h20" value="消耗MP 17，伤害 140%，射出3个飞镖" />
+        <string name="h21" value="消耗MP 17，伤害 141%，射出3个飞镖" />
+        <string name="h22" value="消耗MP 18，伤害 142%，射出3个飞镖" />
+        <string name="h23" value="消耗MP 18，伤害 143%，射出3个飞镖" />
+        <string name="h24" value="消耗MP 18，伤害 144%，射出3个飞镖" />
+        <string name="h25" value="消耗MP 19，伤害 145%，射出3个飞镖" />
+        <string name="h26" value="消耗MP 19，伤害 146%，射出3个飞镖" />
+        <string name="h27" value="消耗MP 19，伤害 147%，射出3个飞镖" />
+        <string name="h28" value="消耗MP 20，伤害 148%，射出3个飞镖" />
+        <string name="h29" value="消耗MP 20，伤害 149%，射出3个飞镖" />
+        <string name="h3" value="消耗MP 11，伤害 106%，射出3个飞镖" />
+        <string name="h30" value="消耗MP 20，伤害 260%，射出3个飞镖" />
+        <string name="h31" value="消耗MP 20，伤害 220%，射出4个飞镖" />
+        <string name="h4" value="消耗MP 12，伤害 108%，射出3个飞镖" />
+        <string name="h5" value="消耗MP 12，伤害 110%，射出3个飞镖" />
+        <string name="h6" value="消耗MP 12，伤害 112%，射出3个飞镖" />
+        <string name="h7" value="消耗MP 13，伤害 114%，射出3个飞镖" />
+        <string name="h8" value="消耗MP 13，伤害 116%，射出3个飞镖" />
+        <string name="h9" value="消耗MP 13，伤害 118%，射出3个飞镖" />
+        <string name="desc" value="一下子扔3个飞镖攻击单个敌人。&#xA;31级时伤害220%，一下子扔4个飞镖。" />
     </imgdir>
     <imgdir name="4121008">
         <string name="name" value="忍者冲击" />

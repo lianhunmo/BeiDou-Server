@@ -8147,6 +8147,10 @@
         <string name="name" value="[Mastery Book] Demolition" />
         <string name="desc" value="This increases the master level of #cDemolition# to 31 with a 50% chance of success.&#xA;Class: Buccaneer&#xA;Condition: At least level 30 in this skill" />
     </imgdir>
+    <imgdir name="2290165">
+        <string name="name" value="[Mastery Book] Triple Throw" />
+        <string name="desc" value="This increases the master level of #cTriple Throw# to 31 with a 50% chance of success.&#xA;Class: Night Lord&#xA;Condition: At least level 30 in this skill" />
+    </imgdir>
     <imgdir name="2380014">
         <string name="name" value="Dejected Green Mushroom Card" />
         <string name="desc" value="A card featuring the Dejected Green Mushroom." />

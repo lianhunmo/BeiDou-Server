@@ -8147,6 +8147,10 @@
         <string name="name" value="[能手册]金手指 31" />
         <string name="desc" value="以50%概率提高#c金手指#技能的能手&#xA;级别到31&#xA;职业：冲锋队长&#xA;条件：#c技能级别30以上#" />
     </imgdir>
+    <imgdir name="2290165">
+        <string name="name" value="[能手册]三连环光击破 31" />
+        <string name="desc" value="以50%概率提高#c三连环光击破#技能的能手&#xA;级别到31&#xA;职业：隐士&#xA;条件：#c技能级别30以上#" />
+    </imgdir>
     <imgdir name="2380014">
         <string name="name" value="绝望的绿蘑菇卡片" />
         <string name="desc" value="画着绝望的绿蘑菇的卡片" />

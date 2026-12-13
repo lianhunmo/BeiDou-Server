@@ -7417,7 +7417,7 @@
   </imgdir>
   <imgdir name="4121007">
     <string name="name" value="Triple Throw" />
-    <string name="desc" value="Attacks one enemy by simultaneously throwing 3 stars." />
+    <string name="desc" value="Attacks one enemy by simultaneously throwing 3 stars.&#xA;At level 31: 220% damage, throws 4 stars." />
     <string name="h1" value="MP -11. Damage 102%, throws 3 stars." />
     <string name="h2" value="MP -11. Damage 104%, throws 3 stars." />
     <string name="h3" value="MP -11. Damage 106%, throws 3 stars." />
@@ -7447,7 +7447,8 @@
     <string name="h27" value="MP -19. Damage 147%, throws 3 stars." />
     <string name="h28" value="MP -20. Damage 148%, throws 3 stars." />
     <string name="h29" value="MP -20. Damage 149%, throws 3 stars." />
-    <string name="h30" value="MP -20. Damage 150%, throws 3 stars." />
+    <string name="h30" value="MP -20. Damage 260%, throws 3 stars." />
+    <string name="h31" value="MP -20. Damage 220%, throws 4 stars." />
   </imgdir>
   <imgdir name="4121008">
     <string name="name" value="Ninja Storm" />
