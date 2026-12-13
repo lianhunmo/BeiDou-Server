@@ -1776,6 +1776,14 @@
                     <int name="attackCount" value="2"/>
                     <int name="mobCount" value="6"/>
                 </imgdir>
+                <imgdir name="31">
+                    <string name="hs" value="h31"/>
+                    <int name="mpCon" value="25"/>
+                    <int name="mad" value="210"/>
+                    <int name="mastery" value="10"/>
+                    <int name="attackCount" value="8"/>
+                    <int name="mobCount" value="6"/>
+                </imgdir>
             </imgdir>
             <imgdir name="effect">
                 <canvas name="0" width="47" height="52">

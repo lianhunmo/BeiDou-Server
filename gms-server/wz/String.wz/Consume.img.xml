@@ -8099,6 +8099,54 @@
         <string name="name" value="[Mastery Book] Combo Barrier"/>
         <string name="desc" value="This increases the master level of #cCombo Barrier# to 30 with a 50% chance of success.\nJob: Aran\nCondition: At least level 15 in this skill"/>
     </imgdir>
+    <imgdir name="2290153">
+        <string name="name" value="[Mastery Book] Brandish"/>
+        <string name="desc" value="This increases the master level of #cBrandish# to 31 with a 100% chance of success.\nClass: Hero\nCondition: At least level 30 in this skill"/>
+    </imgdir>
+    <imgdir name="2290154">
+        <string name="name" value="[Mastery Book] Spear Crusher"/>
+        <string name="desc" value="This increases the master level of #cSpear Crusher# to 31 with a 100% chance of success.\nClass: Dragon Knight\nCondition: At least level 30 in this skill"/>
+    </imgdir>
+    <imgdir name="2290155">
+        <string name="name" value="[Mastery Book] Pole Arm Crusher"/>
+        <string name="desc" value="This increases the master level of #cPole Arm Crusher# to 31 with a 100% chance of success.\nClass: Dragon Knight\nCondition: At least level 30 in this skill"/>
+    </imgdir>
+    <imgdir name="2290156">
+        <string name="name" value="[Mastery Book] Blast"/>
+        <string name="desc" value="This increases the master level of #cBlast# to 31 with a 100% chance of success.\nClass: Paladin\nCondition: At least level 30 in this skill"/>
+    </imgdir>
+    <imgdir name="2290157">
+        <string name="name" value="[Mastery Book] Chain Lightning"/>
+        <string name="desc" value="This increases the master level of #cChain Lightning# to 31 with a 100% chance of success.\nClass: I/L Arch Mage\nCondition: At least level 30 in this skill"/>
+    </imgdir>
+    <imgdir name="2290158">
+        <string name="name" value="[Mastery Book] Paralyze"/>
+        <string name="desc" value="This increases the master level of #cParalyze# to 31 with a 100% chance of success.\nClass: F/P Arch Mage\nCondition: At least level 30 in this skill"/>
+    </imgdir>
+    <imgdir name="2290159">
+        <string name="name" value="[Mastery Book] Angel Ray"/>
+        <string name="desc" value="This increases the master level of #cAngel Ray# to 31 with a 100% chance of success.\nClass: Bishop\nCondition: At least level 30 in this skill"/>
+    </imgdir>
+    <imgdir name="2290160">
+        <string name="name" value="[Mastery Book] Boomerang Step"/>
+        <string name="desc" value="This increases the master level of #cBoomerang Step# to 31 with a 100% chance of success.\nClass: Shadower\nCondition: At least level 30 in this skill"/>
+    </imgdir>
+    <imgdir name="2290161">
+        <string name="name" value="[Mastery Book] Hurricane"/>
+        <string name="desc" value="This increases the master level of #cHurricane# to 31 with a 100% chance of success.\nClass: Bowmaster\nCondition: At least level 30 in this skill"/>
+    </imgdir>
+    <imgdir name="2290162">
+        <string name="name" value="[Mastery Book] Strafe"/>
+        <string name="desc" value="This increases the master level of #cStrafe# to 31 with a 100% chance of success.\nClass: Sniper\nCondition: At least level 30 in this skill"/>
+    </imgdir>
+    <imgdir name="2290163">
+        <string name="name" value="[Mastery Book] Battleship Cannon"/>
+        <string name="desc" value="This increases the master level of #cBattleship Cannon# to 31 with a 100% chance of success.\nClass: Corsair\nCondition: At least level 30 in this skill"/>
+    </imgdir>
+    <imgdir name="2290164">
+        <string name="name" value="[Mastery Book] Demolition"/>
+        <string name="desc" value="This increases the master level of #cDemolition# to 31 with a 100% chance of success.\nClass: Buccaneer\nCondition: At least level 30 in this skill"/>
+    </imgdir>
     <imgdir name="2380014">
         <string name="name" value="Dejected Green Mushroom Card"/>
         <string name="desc" value="A card featuring the Dejected Green Mushroom."/>

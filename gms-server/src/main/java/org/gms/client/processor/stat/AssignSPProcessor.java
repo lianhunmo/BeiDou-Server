@@ -79,7 +79,13 @@ public class AssignSPProcessor {
             }
             Skill skill = SkillFactory.getSkill(skillid);
             int curLevel = player.getSkillLevel(skill);
-            if ((remainingSp > 0 && curLevel + 1 <= (skill.isFourthJob() ? player.getMasterLevel(skill) : skill.getMaxLevel()))) {
+            int skillCap;
+            if (skill.isFourthJob() || skill.getMasterLevel() > 0) {
+                skillCap = Math.max(player.getMasterLevel(skill), skill.getMasterLevel());
+            } else {
+                skillCap = skill.getMaxLevel();
+            }
+            if ((remainingSp > 0 && curLevel + 1 <= skillCap)) {
                 if (!isBeginnerSkill) {
                     player.gainSp(-1, GameConstants.getSkillBook(skillid / 10000), false);
                 } else {

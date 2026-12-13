@@ -8099,6 +8099,54 @@
         <string name="name" value="[能手册]战神之盾 30"/>
         <string name="desc" value="以50%的概率提高#c战神之盾#技能\n的能手级别到30\n职业：战神\n条件：#c技能级别15以上#"/>
     </imgdir>
+    <imgdir name="2290153">
+        <string name="name" value="[能手册]轻舞飞扬 31"/>
+        <string name="desc" value="以100%的概率提高#c轻舞飞扬#技能\n的能手级别到31\n职业：英雄\n条件：#c技能级别30以上#"/>
+    </imgdir>
+    <imgdir name="2290154">
+        <string name="name" value="[能手册]枪连击 31"/>
+        <string name="desc" value="以100%的概率提高#c枪连击#技能\n的能手级别到31\n职业：龙骑士\n条件：#c技能级别30以上#"/>
+    </imgdir>
+    <imgdir name="2290155">
+        <string name="name" value="[能手册]矛连击 31"/>
+        <string name="desc" value="以100%的概率提高#c矛连击#技能\n的能手级别到31\n职业：龙骑士\n条件：#c技能级别30以上#"/>
+    </imgdir>
+    <imgdir name="2290156">
+        <string name="name" value="[能手册]连环环破 31"/>
+        <string name="desc" value="以100%的概率提高#c连环环破#技能\n的能手级别到31\n职业：圣骑士\n条件：#c技能级别30以上#"/>
+    </imgdir>
+    <imgdir name="2290157">
+        <string name="name" value="[能手册]链环闪电 31"/>
+        <string name="desc" value="以100%的概率提高#c链环闪电#技能\n的能手级别到31\n职业：魔导师（雷,冰）\n条件：#c技能级别30以上#"/>
+    </imgdir>
+    <imgdir name="2290158">
+        <string name="name" value="[能手册]连环爆破 31"/>
+        <string name="desc" value="以100%的概率提高#c连环爆破#技能\n的能手级别到31\n职业：魔导师（火,毒）\n条件：#c技能级别30以上#"/>
+    </imgdir>
+    <imgdir name="2290159">
+        <string name="name" value="[能手册]光芒飞箭 31"/>
+        <string name="desc" value="以100%的概率提高#c光芒飞箭#技能\n的能手级别到31\n职业：主教\n条件：#c技能级别30以上#"/>
+    </imgdir>
+    <imgdir name="2290160">
+        <string name="name" value="[能手册]一出双击 31"/>
+        <string name="desc" value="以100%的概率提高#c一出双击#技能\n的能手级别到31\n职业：侠盗\n条件：#c技能级别30以上#"/>
+    </imgdir>
+    <imgdir name="2290161">
+        <string name="name" value="[能手册]暴风箭雨 31"/>
+        <string name="desc" value="以100%的概率提高#c暴风箭雨#技能\n的能手级别到31\n职业：神射手\n条件：#c技能级别30以上#"/>
+    </imgdir>
+    <imgdir name="2290162">
+        <string name="name" value="[能手册]箭扫射 31"/>
+        <string name="desc" value="以100%的概率提高#c箭扫射#技能\n的能手级别到31\n职业：狙击手\n条件：#c技能级别30以上#"/>
+    </imgdir>
+    <imgdir name="2290163">
+        <string name="name" value="[能手册]急速射 31"/>
+        <string name="desc" value="以100%的概率提高#c急速射#技能\n的能手级别到31\n职业：船长\n条件：#c技能级别30以上#"/>
+    </imgdir>
+    <imgdir name="2290164">
+        <string name="name" value="[能手册]金手指 31"/>
+        <string name="desc" value="以100%的概率提高#c金手指#技能\n的能手级别到31\n职业：冲锋队长\n条件：#c技能级别30以上#"/>
+    </imgdir>
     <imgdir name="2380014">
         <string name="name" value="绝望的绿蘑菇卡片"/>
         <string name="desc" value="画着绝望的绿蘑菇的卡片"/>

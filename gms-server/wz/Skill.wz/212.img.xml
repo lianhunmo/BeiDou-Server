@@ -2815,7 +2815,17 @@
                     <int name="prop" value="100"/>
                     <int name="time" value="15"/>
                     <int name="attackCount" value="3"/>
-                    <int name="mobCount" value="6"/>
+                    <vector name="lt" x="-250" y="-100"/>
+                    <vector name="rb" x="0" y="100"/>
+                </imgdir>
+                <imgdir name="31">
+                    <string name="hs" value="h31"/>
+                    <int name="mpCon" value="25"/>
+                    <int name="mad" value="360"/>
+                    <int name="mastery" value="10"/>
+                    <int name="prop" value="100"/>
+                    <int name="time" value="15"/>
+                    <int name="attackCount" value="5"/>
                     <vector name="lt" x="-250" y="-100"/>
                     <vector name="rb" x="0" y="100"/>
                 </imgdir>

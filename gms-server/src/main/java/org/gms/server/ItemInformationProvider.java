@@ -2349,7 +2349,7 @@ public class ItemInformationProvider {
 
     public List<Integer> usableMasteryBooks(Character player) {
         List<Integer> masterybook = new LinkedList<>();
-        for (Integer i = 2290000; i <= 2290139; i++) {
+        for (Integer i = 2290000; i <= 2290164; i++) {
             if (canUseSkillBook(player, i)) {
                 masterybook.add(i);
             }

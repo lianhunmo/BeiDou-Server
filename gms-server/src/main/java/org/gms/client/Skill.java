@@ -34,6 +34,7 @@ public class Skill {
     private int animationTime;
     private final int job;
     private boolean action;
+    private int masterLevel;
 
     public Skill(int id) {
         this.id = id;
@@ -42,6 +43,14 @@ public class Skill {
 
     public int getId() {
         return id;
+    }
+
+    public int getMasterLevel() {
+        return masterLevel;
+    }
+
+    public void setMasterLevel(int masterLevel) {
+        this.masterLevel = masterLevel;
     }
 
     public StatEffect getEffect(int level) {
