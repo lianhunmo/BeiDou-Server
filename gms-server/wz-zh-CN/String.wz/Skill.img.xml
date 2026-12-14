@@ -1677,8 +1677,8 @@
         <string name="h28" value="消耗MP 27，伤害 252%，2次攻击，3名攻击" />
         <string name="h29" value="消耗MP 26，伤害 256%，2次攻击，3名攻击" />
         <string name="h30" value="消耗MP 25，伤害 220%，4次攻击，2名攻击" />
-        <string name="h31" value="消耗MP 25，伤害 220%，5次攻击，3名攻击" />
-        <string name="desc" value="连续攻击前方的敌人，最多可同时攻击3名敌人。\n31级时伤害220%，攻击5次。" />
+        <string name="h31" value="消耗MP 25，伤害 240%，5次攻击，3名攻击" />
+        <string name="desc" value="连续攻击前方的敌人，最多可同时攻击3名敌人。\n31级时伤害240%，攻击5次。" />
     </imgdir>
     <imgdir name="1121010">
         <string name="name" value="葵花宝典" />
@@ -3020,8 +3020,8 @@
         <string name="h28" value="消耗MP 26，伤害 530%" />
         <string name="h29" value="消耗MP 25，伤害 540%" />
         <string name="h30" value="消耗MP 24，伤害 366%，攻击3个目标3次" />
-        <string name="h31" value="消耗MP 24，伤害 366%，攻击3个目标5次" />
-        <string name="desc" value="以强力一击攻击前方的敌人，最多可同时攻击3名敌人。\n31级时伤害366%，攻击5次。" />
+        <string name="h31" value="消耗MP 24，伤害 420%，攻击3个目标5次" />
+        <string name="desc" value="以强力一击攻击前方的敌人，最多可同时攻击3名敌人。\n31级时伤害420%，攻击5次。" />
     </imgdir>
     <imgdir name="1221011">
         <string name="name" value="圣域" />
@@ -6913,8 +6913,8 @@
         <string name="h28" value="消耗MP 27，基本攻击力 206，熟练度 10%，石化持续时间 15秒" />
         <string name="h29" value="消耗MP 26，基本攻击力 208，熟练度 10%，石化持续时间 15秒" />
         <string name="h30" value="消耗MP 25，基本攻击力 360，熟练度 10%，3段伤害，石化持续时间 15秒" />
-        <string name="h31" value="消耗MP 25，基本攻击力 360，熟练度 10%，5段伤害，石化持续时间 15秒" />
-        <string name="desc" value="攻击单个敌人并使其在一定时间内麻痹。\n31级时基本攻击力360，5段伤害，石化15秒。" />
+        <string name="h31" value="消耗MP 25，基本攻击力 320，熟练度 10%，5段伤害，石化持续时间 15秒" />
+        <string name="desc" value="攻击单个敌人并使其在一定时间内麻痹。\n31级时基本攻击力320，5段伤害，石化15秒。" />
     </imgdir>
     <imgdir name="2121007">
         <string name="name" value="天降落星" />
@@ -8978,8 +8978,8 @@
         <string name="h28" value="消耗MP 9，伤害 98%" />
         <string name="h29" value="消耗MP 9，伤害 99%" />
         <string name="h30" value="消耗MP 9，伤害 190%" />
-        <string name="h31" value="消耗MP 9，伤害 110%，同时射出2支箭" />
-        <string name="desc" value="按住技能键可持续快速射出箭矢。\n31级时每箭伤害110%，每次射出2支箭。" />
+        <string name="h31" value="消耗MP 9，伤害 100%，同时射出2支箭" />
+        <string name="desc" value="按住技能键可持续快速射出箭矢。\n31级时每箭伤害100%，每次射出2支箭。" />
     </imgdir>
     <imgdir name="3121006">
         <string name="name" value="火凤凰" />
@@ -9468,8 +9468,8 @@
         <string name="h28" value="消费MP32，造成伤害98%，4次攻击" />
         <string name="h29" value="消费MP32，造成伤害99%，4次攻击" />
         <string name="h30" value="消费MP32，造成伤害150%，6次攻击" />
-        <string name="h31" value="消费MP32，造成伤害210%，8次攻击" />
-        <string name="desc" value="[最高等级:31]\n向单个敌人连续射出多支箭。\n31级时每箭伤害210%，射出8支箭。" />
+        <string name="h31" value="消费MP32，造成伤害160%，8次攻击" />
+        <string name="desc" value="[最高等级:31]\n向单个敌人连续射出多支箭。\n31级时每箭伤害160%，射出8支箭。" />
     </imgdir>
     <imgdir name="322">
         <string name="bookName" value="弩箭神" />
@@ -11194,8 +11194,8 @@
         <string name="h28" value="消耗MP 26，给4个敌人伤害 490%，2段攻击，86%几率击晕敌人" />
         <string name="h29" value="消耗MP 26，给4个敌人伤害 495%，2段攻击，88%几率击晕敌人" />
         <string name="h30" value="消耗MP 26，给3个敌人伤害 420%，4段攻击，90%几率击晕敌人" />
-        <string name="h31" value="消耗MP 26，给3个敌人伤害 420%，5段攻击，90%几率击晕敌人" />
-        <string name="desc" value="以极快的速度多次攻击多个敌人，并有一定几率使其眩晕。\n31级时对3名敌人造成420%伤害，攻击5次，90%几率眩晕。" />
+        <string name="h31" value="消耗MP 26，给3个敌人伤害 450%，5段攻击，90%几率击晕敌人" />
+        <string name="desc" value="以极快的速度多次攻击多个敌人，并有一定几率使其眩晕。\n31级时对3名敌人造成450%伤害，攻击5次，90%几率眩晕。" />
     </imgdir>
     <imgdir name="4221008">
         <string name="name" value="勇士的意志" />
@@ -11831,8 +11831,8 @@
 		<string name="h28" value="消耗MP 50，以伤害 380% 攻击1个敌人8次，眩晕1秒" />
 		<string name="h29" value="消耗MP 50，以伤害 390% 攻击1个敌人8次，眩晕1秒" />
 		<string name="h30" value="消耗MP 50，以伤害 640% 攻击2个敌人8次，眩晕1秒" />
-		<string name="h31" value="消耗MP 50，以伤害 700% 攻击3个敌人8次，眩晕1秒" />
-        <string name="desc" value="超越极限的快速攻击，只能在超级变身状态下使用，具有眩晕效果。\n31级时以700%伤害攻击3名敌人8次。\n必要技能 : #c超级变身 1级以上#" />
+		<string name="h31" value="消耗MP 50，以伤害 1000% 攻击3个敌人8次，眩晕1秒" />
+        <string name="desc" value="超越极限的快速攻击，只能在超级变身状态下使用，具有眩晕效果。\n31级时以1000%伤害攻击3名敌人8次。\n必要技能 : #c超级变身 1级以上#" />
     </imgdir>
     <imgdir name="5121005">
         <string name="name" value="索命" />

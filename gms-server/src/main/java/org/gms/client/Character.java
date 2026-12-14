@@ -5743,8 +5743,13 @@ public class Character extends AbstractCharacterObject {
 
     public void handleEnergyChargeGain() { // to get here energychargelevel has to be > 0
         Skill energycharge = isCygnus() ? SkillFactory.getSkill(ThunderBreaker.ENERGY_CHARGE) : SkillFactory.getSkill(Marauder.ENERGY_CHARGE);
+        int energychargeLevel = getSkillLevel(energycharge);
+        if (energychargeLevel <= 0 || energychargeLevel > energycharge.getMaxLevel()) {
+            energyBar = 0;
+            return;
+        }
         StatEffect ceffect;
-        ceffect = energycharge.getEffect(getSkillLevel(energycharge));
+        ceffect = energycharge.getEffect(energychargeLevel);
         TimerManager tMan = TimerManager.getInstance();
         if (energyBar < 10000) {
             energyBar += 5000;
@@ -7187,8 +7192,12 @@ public class Character extends AbstractCharacterObject {
 
             if (energyBar == 15000) {
                 Skill energycharge = isCygnus() ? SkillFactory.getSkill(ThunderBreaker.ENERGY_CHARGE) : SkillFactory.getSkill(Marauder.ENERGY_CHARGE);
-                StatEffect ceffect = energycharge.getEffect(getSkillLevel(energycharge));
-                localwatk += ceffect.getWatk();
+                int energychargeLevel = getSkillLevel(energycharge);
+                if (energychargeLevel > 0 && energychargeLevel <= energycharge.getMaxLevel()) {
+                    localwatk += energycharge.getEffect(energychargeLevel).getWatk();
+                } else {
+                    energyBar = 0;
+                }
             }
 
             Integer mwarr = getBuffedValue(BuffStat.MAPLE_WARRIOR);

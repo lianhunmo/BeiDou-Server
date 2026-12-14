@@ -4310,7 +4310,7 @@
   </imgdir>
   <imgdir name="3211006">
     <string name="name" value="Strafe" />
-    <string name="desc" value="[Master Level: 31]\nRapidly fires multiple arrows at a single enemy.\nAt level 31: 210% damage per arrow, 8 arrows." />
+    <string name="desc" value="[Master Level: 31]\nRapidly fires multiple arrows at a single enemy.\nAt level 31: 160% damage per arrow, 8 arrows." />
     <string name="h1" value="MP -26; Damage 71% per arrow, 4 hits" />
     <string name="h2" value="MP -26; Damage 72% per arrow, 4 hits" />
     <string name="h3" value="MP -26; Damage 73% per arrow, 4 hits" />
@@ -4341,7 +4341,7 @@
     <string name="h28" value="MP -32; Damage 98% per arrow, 4 hits" />
     <string name="h29" value="MP -32; Damage 99% per arrow, 4 hits" />
     <string name="h30" value="MP -32; Damage 150% per arrow, 6 hits" />
-    <string name="h31" value="MP -32; Damage 210% per arrow, 8 hits" />
+    <string name="h31" value="MP -32; Damage 160% per arrow, 8 hits" />
   </imgdir>
   <imgdir name="411">
     <string name="bookName" value="The Way of Hermit" />
@@ -5059,7 +5059,7 @@
   </imgdir>
   <imgdir name="1121008">
     <string name="name" value="Brandish" />
-    <string name="desc" value="Attacks monsters in front with consecutive strikes, hitting up to 3 enemies.\nAt level 31: 220% damage, 5 attacks." />
+    <string name="desc" value="Attacks monsters in front with consecutive strikes, hitting up to 3 enemies.\nAt level 31: 240% damage, 5 attacks." />
     <string name="h1" value="MP -16; Damage 135%; attacks 2 times; up to 1 enemy" />
     <string name="h2" value="MP -16; Damage 140%; attacks 2 times; up to 1 enemy" />
     <string name="h3" value="MP -16; Damage 145%; attacks 2 times; up to 1 enemy" />
@@ -5090,7 +5090,7 @@
     <string name="h28" value="MP -27; Damage 252%; attacks 2 times; up to 3 enemies" />
     <string name="h29" value="MP -26; Damage 256%; attacks 2 times; up to 3 enemies" />
     <string name="h30" value="MP -25; Damage 220%; attacks 4 times; up to 2 enemies" />
-    <string name="h31" value="MP -25; Damage 220%; attacks 5 times; up to 3 enemies" />
+    <string name="h31" value="MP -25; Damage 240%; attacks 5 times; up to 3 enemies" />
   </imgdir>
   <imgdir name="1121010">
     <string name="name" value="Enrage" />
@@ -5392,7 +5392,7 @@
   </imgdir>
   <imgdir name="1221009">
     <string name="name" value="Blast" />
-    <string name="desc" value="Strikes enemies in front with a powerful blow, hitting up to 3 enemies.\nAt level 31: 366% damage, 5 attacks." />
+    <string name="desc" value="Strikes enemies in front with a powerful blow, hitting up to 3 enemies.\nAt level 31: 420% damage, 5 attacks." />
     <string name="h1" value="MP -17; Damage 170%" />
     <string name="h2" value="MP -17; Damage 190%" />
     <string name="h3" value="MP -17; Damage 210%" />
@@ -5423,7 +5423,7 @@
     <string name="h28" value="MP -26; Damage 530%" />
     <string name="h29" value="MP -25; Damage 540%" />
     <string name="h30" value="MP -24; Damage 366%; attacks 3 times; up to 3 enemies" />
-    <string name="h31" value="MP -24; Damage 366%; attacks 5 times; up to 3 enemies" />
+    <string name="h31" value="MP -24; Damage 420%; attacks 5 times; up to 3 enemies" />
   </imgdir>
   <imgdir name="1220010">
     <string name="name" value="Advanced Charge" />
@@ -5979,7 +5979,7 @@
   </imgdir>
   <imgdir name="2121006">
     <string name="name" value="Paralyze" />
-    <string name="desc" value="Attacks a single monster and paralyzes it for a time.\nAt level 31: magic attack 360, 5 attacks, paralyze for 15 sec." />
+    <string name="desc" value="Attacks a single monster and paralyzes it for a time.\nAt level 31: magic attack 320, 5 attacks, paralyze for 15 sec." />
     <string name="h1" value="MP -16; magic attack 133, mastery 1%, paralyze for 5 sec" />
     <string name="h2" value="MP -16; magic attack 136, mastery 1%, paralyze for 5 sec" />
     <string name="h3" value="MP -16; magic attack 139, mastery 1%, paralyze for 5 sec" />
@@ -6010,7 +6010,7 @@
     <string name="h28" value="MP -27; magic attack 206, mastery 10%, paralyze for 15 sec" />
     <string name="h29" value="MP -26; magic attack 208, mastery 10%, paralyze for 15 sec" />
     <string name="h30" value="MP -25; magic attack 360, mastery 10%, attacks 3 times, paralyze for 15 sec" />
-    <string name="h31" value="MP -25; magic attack 360, mastery 10%, attacks 5 times, paralyze for 15 sec" />
+    <string name="h31" value="MP -25; magic attack 320, mastery 10%, attacks 5 times, paralyze for 15 sec" />
   </imgdir>
   <imgdir name="2121007">
     <string name="name" value="Meteor Shower" />
@@ -6746,7 +6746,7 @@
   </imgdir>
   <imgdir name="3121004">
     <string name="name" value="Hurricane" />
-    <string name="desc" value="Fires arrows continuously at great speed while the skill key is held down.\nAt level 31: 110% damage per arrow, 2 arrows per shot." />
+    <string name="desc" value="Fires arrows continuously at great speed while the skill key is held down.\nAt level 31: 100% damage per arrow, 2 arrows per shot." />
     <string name="h1" value="MP -6; Damage 51% per arrow" />
     <string name="h2" value="MP -6; Damage 52% per arrow" />
     <string name="h3" value="MP -6; Damage 53% per arrow" />
@@ -6777,7 +6777,7 @@
     <string name="h28" value="MP -9; Damage 98% per arrow" />
     <string name="h29" value="MP -9; Damage 99% per arrow" />
     <string name="h30" value="MP -9; Damage 190% per arrow" />
-    <string name="h31" value="MP -9; Damage 110% per arrow, fires 2 arrows" />
+    <string name="h31" value="MP -9; Damage 100% per arrow, fires 2 arrows" />
   </imgdir>
   <imgdir name="3120005">
     <string name="name" value="Bow Expert" />
@@ -7736,7 +7736,7 @@
   </imgdir>
   <imgdir name="4221007">
     <string name="name" value="Boomerang Step" />
-    <string name="desc" value="Attacks multiple monsters several times with great speed, with a chance to stun them.\nAt level 31: 420% damage to 3 enemies, 5 attacks, 90% stun chance." />
+    <string name="desc" value="Attacks multiple monsters several times with great speed, with a chance to stun them.\nAt level 31: 450% damage to 3 enemies, 5 attacks, 90% stun chance." />
     <string name="h1" value="MP -16; attacks 2 enemies, Damage 260%, 2 hits, stun success rate 32%" />
     <string name="h2" value="MP -16; attacks 2 enemies, Damage 270%, 2 hits, stun success rate 34%" />
     <string name="h3" value="MP -16; attacks 2 enemies, Damage 280%, 2 hits, stun success rate 36%" />
@@ -7767,7 +7767,7 @@
     <string name="h28" value="MP -26; attacks 4 enemies, Damage 490%, 2 hits, stun success rate 86%" />
     <string name="h29" value="MP -26; attacks 4 enemies, Damage 495%, 2 hits, stun success rate 88%" />
     <string name="h30" value="MP -26; attacks 3 enemies, Damage 420%, 4 hits, stun success rate 90%" />
-    <string name="h31" value="MP -26; attacks 3 enemies, Damage 420%, 5 hits, stun success rate 90%" />
+    <string name="h31" value="MP -26; attacks 3 enemies, Damage 450%, 5 hits, stun success rate 90%" />
   </imgdir>
   <imgdir name="4221008">
     <string name="name" value="Hero's Will" />
@@ -8737,7 +8737,7 @@
   </imgdir>
   <imgdir name="5121004">
     <string name="name" value="Demolition" />
-    <string name="desc" value="A rapid attack beyond normal limits, usable only during Super Transformation, with a stun effect.\nAt level 31: 700% damage, 8 attacks, up to 3 enemies.\nRequired skill: #cSuper Transformation# Lv. 1 or above" />
+    <string name="desc" value="A rapid attack beyond normal limits, usable only during Super Transformation, with a stun effect.\nAt level 31: 1200% damage, 8 attacks, up to 3 enemies.\nRequired skill: #cSuper Transformation# Lv. 1 or above" />
     <string name="h1" value="MP -20; damage 90% x 8 hits, attacks 1 enemy, stuns for 1 sec" />
     <string name="h2" value="MP -20; damage 100% x 8 hits, attacks 1 enemy, stuns for 1 sec" />
     <string name="h3" value="MP -20; damage 110% x 8 hits, attacks 1 enemy, stuns for 1 sec" />
@@ -8768,7 +8768,7 @@
     <string name="h28" value="MP -50; damage 380% x 8 hits, attacks 1 enemy, stuns for 1 sec" />
     <string name="h29" value="MP -50; damage 390% x 8 hits, attacks 1 enemy, stuns for 1 sec" />
     <string name="h30" value="MP -50; damage 640% x 8 hits, attacks 2 enemies, stuns for 1 sec" />
-    <string name="h31" value="MP -50; damage 700% x 8 hits, attacks 3 enemies, stuns for 1 sec" />
+    <string name="h31" value="MP -50; damage 1200% x 8 hits, attacks 3 enemies, stuns for 1 sec" />
   </imgdir>
   <imgdir name="5121005">
     <string name="name" value="Snatch" />

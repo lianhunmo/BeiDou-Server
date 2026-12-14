@@ -1911,7 +1911,7 @@
                 <imgdir name="31">
                     <string name="hs" value="h31"/>
                     <int name="mpCon" value="24"/>
-                    <int name="damage" value="366"/>
+                    <int name="damage" value="420"/>
                     <vector name="lt" x="-180" y="-110"/>
                     <vector name="rb" x="0" y="20"/>
                     <int name="mobCount" value="3"/>

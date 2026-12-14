@@ -907,8 +907,14 @@ public abstract class AbstractDealDamageHandler extends AbstractPacketHandler {
 
         if (chr.getEnergyBar() == 15000) {
             int energycharge = chr.isCygnus() ? ThunderBreaker.ENERGY_CHARGE : Marauder.ENERGY_CHARGE;
-            StatEffect ceffect = SkillFactory.getSkill(energycharge).getEffect(chr.getSkillLevel(energycharge));
-            calcDmgMax *= (100 + ceffect.getDamage()) / 100;
+            Skill energychargeSkill = SkillFactory.getSkill(energycharge);
+            int energychargeLevel = chr.getSkillLevel(energycharge);
+            if (energychargeLevel > 0 && energychargeLevel <= energychargeSkill.getMaxLevel()) {
+                StatEffect ceffect = energychargeSkill.getEffect(energychargeLevel);
+                calcDmgMax *= (100 + ceffect.getDamage()) / 100;
+            } else {
+                chr.setEnergyBar(0);
+            }
         }
 
         int bonusDmgBuff = 100;

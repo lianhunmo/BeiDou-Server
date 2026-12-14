@@ -2550,7 +2550,7 @@
                     <vector name="rb" x="0" y="0"/>
                     <int name="mobCount" value="3"/>
                     <int name="mpCon" value="26"/>
-                    <int name="damage" value="420"/>
+                    <int name="damage" value="450"/>
                     <int name="prop" value="90"/>
                     <int name="time" value="4"/>
                     <int name="attackCount" value="5"/>

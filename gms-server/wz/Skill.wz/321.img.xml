@@ -1881,7 +1881,7 @@
                 <imgdir name="31">
                     <string name="hs" value="h31"/>
                     <int name="mpCon" value="32"/>
-                    <int name="damage" value="210"/>
+                    <int name="damage" value="160"/>
                     <int name="bulletCount" value="8"/>
                 </imgdir>
             </imgdir>
