@@ -26,7 +26,7 @@
 
 var isPq = true;
 var minPlayers = 6, maxPlayers = 30;
-var minLevel = 120, maxLevel = 255;
+var minLevel = 150, maxLevel = 255;
 var entryMap = 280030001;
 var exitMap = 211042400;
 var recruitMap = 211042400;
@@ -41,9 +41,7 @@ const maxLobbies = 1;
 
 const GameConfig = Java.type('org.gms.config.GameConfig');
 minPlayers = GameConfig.getServerBoolean("use_enable_solo_expeditions") ? 1 : minPlayers;  //如果解除远征队人数限制，则最低人数改为1人
-if(GameConfig.getServerBoolean("use_enable_party_level_limit_lift")) {  //如果解除远征队等级限制，则最低1级，最高999级。
-    minLevel = 1 , maxLevel = 999;
-}
+// 进阶扎昆固定要求 150 级起，不随 use_enable_party_level_limit_lift 放宽，避免绕过等级门槛
 
 
 function init() {
@@ -126,6 +124,13 @@ function playerEntry(eim, player) {
     if (!GameConfig.getServerBoolean("use_rebirth_system") || player.getReborns() < 1) {
         eim.unregisterPlayer(player);
         player.dropMessage(5, "[远征队] 进阶扎昆只对经历过重生的冒险者开放，你已被移出远征队。");
+        return;
+    }
+
+    // 等级不足 150 级的角色无法进入进阶扎昆副本
+    if (player.getLevel() < 150) {
+        eim.unregisterPlayer(player);
+        player.dropMessage(5, "[远征队] 进阶扎昆只对 150 级及以上的冒险者开放，你已被移出远征队。");
         return;
     }
 

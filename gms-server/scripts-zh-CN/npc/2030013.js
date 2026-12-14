@@ -32,6 +32,7 @@ var em;
 const ExpeditionType = Java.type('org.gms.server.expeditions.ExpeditionType');
 const ZAKUM = ExpeditionType.ZAKUM;
 const CHAOS_ZAKUM = ExpeditionType.CHAOS_ZAKUM;
+const CHAOS_ZAKUM_MIN_LEVEL = 150;
 var exped = ZAKUM;
 var expedName = "Zakum";
 var expedBoss = "扎昆";
@@ -57,10 +58,23 @@ function notifyChaosZakumRequirement() {
     cm.dispose();
 }
 
+function notifyChaosZakumLevelRequirement() {
+    cm.sendOk("进阶扎昆只对#r" + CHAOS_ZAKUM_MIN_LEVEL + " 级#k及以上的冒险者开放。\r\n请提升等级后再来挑战进阶扎昆。");
+    cm.dispose();
+}
+
+function getExpedMinLevel() {
+    return exped == CHAOS_ZAKUM ? CHAOS_ZAKUM_MIN_LEVEL : exped.getMinLevel();
+}
+
 function useExpedition(isChaos) {
     if (isChaos) {
         if (!hasRebirthRequirement()) {
             notifyChaosZakumRequirement();
+            return false;
+        }
+        if (cm.getPlayer().getLevel() < CHAOS_ZAKUM_MIN_LEVEL) {
+            notifyChaosZakumLevelRequirement();
             return false;
         }
         exped = CHAOS_ZAKUM;
@@ -94,6 +108,9 @@ function showExpeditionChoice(joinMode) {
     if (!hasRebirthRequirement()) {
         msg += "#r（需要重生后才能挑战）#k\r\n";
     }
+    if (cm.getPlayer().getLevel() < CHAOS_ZAKUM_MIN_LEVEL) {
+        msg += "#r（需要达到 " + CHAOS_ZAKUM_MIN_LEVEL + " 级才能挑战）#k\r\n";
+    }
     msg += (joinMode ? "#b#L2#加入进阶扎昆远征队#l" : "#b#L2#挑战进阶扎昆#l");
 
     cm.sendSimple(msg);
@@ -108,7 +125,7 @@ function handleExpedition(ex) {
         return;
     }
 
-    if (player.getLevel() < exped.getMinLevel() || player.getLevel() > exped.getMaxLevel()) { //Don't fit requirement, thanks Conrad
+    if (player.getLevel() < getExpedMinLevel() || player.getLevel() > exped.getMaxLevel()) { //Don't fit requirement, thanks Conrad
         cm.sendOk("您不符合与" + expedBoss + "战斗的条件！");
         cm.dispose();
     } else if (expedition.isLeader(player)) { //If you're the leader, manage the exped
@@ -216,7 +233,7 @@ function action(mode, type, selection) {
                 return;
             }
 
-            if (player.getLevel() < exped.getMinLevel() || player.getLevel() > exped.getMaxLevel()) {
+            if (player.getLevel() < getExpedMinLevel() || player.getLevel() > exped.getMaxLevel()) {
                 cm.sendOk("您不符合与" + expedBoss + "战斗的条件！");
                 cm.dispose();
                 return;
@@ -246,6 +263,17 @@ function action(mode, type, selection) {
             handleExpedition(chosenExped);
         } else if (status == 1) {
             if (selection == 1) {
+                if (exped == CHAOS_ZAKUM) {
+                    if (!hasRebirthRequirement()) {
+                        notifyChaosZakumRequirement();
+                        return;
+                    }
+                    if (player.getLevel() < CHAOS_ZAKUM_MIN_LEVEL) {
+                        notifyChaosZakumLevelRequirement();
+                        return;
+                    }
+                }
+
                 if (!cm.haveItem(expedItem)) {
                     cm.sendOk("作为远征队领袖，你必须携带#b#t" + expedItem + "##k在你的物品栏中，与" + expedBoss + "进行战斗！");
                     cm.dispose();
