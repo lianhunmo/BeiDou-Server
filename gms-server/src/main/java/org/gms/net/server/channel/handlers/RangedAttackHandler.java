@@ -38,6 +38,7 @@ import org.gms.constants.inventory.ItemConstants;
 import org.gms.constants.skills.Aran;
 import org.gms.constants.skills.Buccaneer;
 import org.gms.constants.skills.Corsair;
+import org.gms.constants.skills.Marksman;
 import org.gms.constants.skills.NightLord;
 import org.gms.constants.skills.NightWalker;
 import org.gms.constants.skills.Shadower;
@@ -119,8 +120,9 @@ public final class RangedAttackHandler extends AbstractDealDamageHandler {
             if (attack.skill != 0) {
                 effect = attack.getAttackEffect(chr, null);
                 bulletCount = effect.getBulletCount();
-                if (effect.getCooldown() > 0) {
-                    c.sendPacket(PacketCreator.skillCooldown(attack.skill, effect.getCooldown()));
+                int cooldownTime = getSkillCooldown(chr, attack.skill, effect);
+                if (cooldownTime > 0) {
+                    c.sendPacket(PacketCreator.skillCooldown(attack.skill, cooldownTime));
                 }
 
                 if (attack.skill == 4111004) {   // shadow meso
@@ -234,12 +236,13 @@ public final class RangedAttackHandler extends AbstractDealDamageHandler {
                 if (attack.skill != 0) {
                     Skill skill = SkillFactory.getSkill(attack.skill);
                     StatEffect effect_ = skill.getEffect(chr.getSkillLevel(skill));
-                    if (effect_.getCooldown() > 0) {
+                    int cooldownTime = getSkillCooldown(chr, attack.skill, effect_);
+                    if (cooldownTime > 0) {
                         if (chr.skillIsCooling(attack.skill)) {
                             return;
                         } else {
-                            c.sendPacket(PacketCreator.skillCooldown(attack.skill, effect_.getCooldown()));
-                            chr.addCooldown(attack.skill, currentServerTime(), SECONDS.toMillis(effect_.getCooldown()));
+                            c.sendPacket(PacketCreator.skillCooldown(attack.skill, cooldownTime));
+                            chr.addCooldown(attack.skill, currentServerTime(), SECONDS.toMillis(cooldownTime));
                         }
                     }
                 }
@@ -255,5 +258,28 @@ public final class RangedAttackHandler extends AbstractDealDamageHandler {
                 applyAttack(attack, chr, bulletCount);
             }
         }
+    }
+
+    private static final int SNIPE_MAX_COOLDOWN = 600;
+    private static final long SNIPE_COOLDOWN_DAMAGE_DIVISOR = 250000L;
+
+    /**
+     * 一击要害箭满级(30级)的冷却时间不再使用WZ固定值，而是按物理伤害面板上限反比计算：
+     * 面板上限10000时冷却25秒，20000时冷却12.5秒，以此类推，最低1秒，最高600秒。
+     */
+    private static int getSkillCooldown(Character chr, int skillId, StatEffect effect) {
+        if (skillId == Marksman.SNIPE && chr.getSkillLevel(skillId) >= 30) {
+            return getSnipeCooldown(chr);
+        }
+        return effect.getCooldown();
+    }
+
+    private static int getSnipeCooldown(Character chr) {
+        int maxDamage = chr.calculateMaxBaseDamage(chr.getTotalWatk());
+        if (maxDamage <= 0) {
+            return SNIPE_MAX_COOLDOWN;
+        }
+        long cooldown = Math.round((double) SNIPE_COOLDOWN_DAMAGE_DIVISOR / maxDamage);
+        return (int) Math.max(1, Math.min(SNIPE_MAX_COOLDOWN, cooldown));
     }
 }

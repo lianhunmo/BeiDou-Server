@@ -1026,6 +1026,8 @@ public abstract class AbstractDealDamageHandler extends AbstractPacketHandler {
                 }
             }
 
+            boolean skipDamageAlert = ret.skill == Marksman.SNIPE;
+
             for (int j = 0; j < ret.numDamage; j++) {
                 int damage = p.readInt();
                 long hitDmgMax = calcDmgMax;
@@ -1042,7 +1044,7 @@ public abstract class AbstractDealDamageHandler extends AbstractPacketHandler {
                     }
                 }
 
-                if (ret.skill == Marksman.SNIPE) {
+                if (ret.skill == Marksman.SNIPE && ret.skilllevel >= 1 && ret.skilllevel <= 29) {
                     damage = 195000 + Randomizer.nextInt(5000);
                     hitDmgMax = 200000;
                 } else if (ret.skill == Beginner.BAMBOO_RAIN || ret.skill == Noblesse.BAMBOO_RAIN || ret.skill == Evan.BAMBOO_THRUST || ret.skill == Legend.BAMBOO_THRUST) {
@@ -1056,12 +1058,12 @@ public abstract class AbstractDealDamageHandler extends AbstractPacketHandler {
                 }
 
                 // Warn if the damage is over 1.5x what we calculated above.
-                if (damage > maxWithCrit * 1.5) {
+                if (!skipDamageAlert && damage > maxWithCrit * 1.5) {
                     AutobanFactory.DAMAGE_HACK.alert(chr, "DMG: " + damage + " MaxDMG: " + maxWithCrit + " SID: " + ret.skill + " MobID: " + (monster != null ? monster.getId() : "null") + " Map: " + chr.getMap().getMapName() + " (" + chr.getMapId() + ")");
                 }
 
                 // Add a ab point if its over 5x what we calculated.
-                if (damage > maxWithCrit * 5) {
+                if (!skipDamageAlert && damage > maxWithCrit * 5) {
                     AutobanFactory.DAMAGE_HACK.addPoint(chr.getAutoBanManager(), "DMG: " + damage + " MaxDMG: " + maxWithCrit + " SID: " + ret.skill + " MobID: " + (monster != null ? monster.getId() : "null") + " Map: " + chr.getMap().getMapName() + " (" + chr.getMapId() + ")");
                 }
 

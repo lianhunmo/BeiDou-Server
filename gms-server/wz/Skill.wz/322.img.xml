@@ -2734,7 +2734,7 @@
                 <imgdir name="30">
                     <string name="hs" value="h30"/>
                     <int name="mpCon" value="11"/>
-                    <int name="cooltime" value="4"/>
+                    <int name="cooltime" value="600"/>
                 </imgdir>
             </imgdir>
         </imgdir>

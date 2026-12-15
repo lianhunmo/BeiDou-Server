@@ -9743,7 +9743,7 @@
         <string name="h27" value="消耗MP 14 , 冷却时间 20秒" />
         <string name="h28" value="消耗MP 13 , 冷却时间 15秒" />
         <string name="h29" value="消耗MP 12 , 冷却时间 10秒" />
-        <string name="h30" value="消耗MP 11 , 冷却时间 5秒" />
+        <string name="h30" value="消耗MP 11 , 冷却时间随面板上限变化（最高600秒）" />
         <string name="desc" value="瞄准敌人的要害,一击打倒敌人" />
     </imgdir>
     <imgdir name="3221008">
