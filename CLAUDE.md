@@ -104,6 +104,32 @@ BeiDou-Server 是一个冒险岛（MapleStory v83，GMS 协议）私服服务端
 
 **坑（patch 语义）**：`patch` 的 ADD 是**合并/追加**到目标 .img，不是覆盖。若客户端 .img 已存在同名子树（典型：服务端新增的中文文件对应客户端已有的 mob img），ADD 会产生重复节点（脏数据）。只有 MODIFY 语义的 diff（服务端修改已有文件）能安全打到已存在 .img。打补丁前先用 `--dry-run` 看变更类型，ADD 整个子树的要确认客户端确实缺该子树。
 
+### 备选方案：用 HaRepacker 的 MapleLib 直接改 .img
+
+当补丁工具不适用（典型：服务端 XML 的 `canvas` 节点只有 `origin` 没有 base64 图片数据，`patch` 打不出图标），可直接调用 `D:\Projects\BeiDou-Server\HaRepacker\MapleLib.dll`（HaRepacker 的核心库，PowerShell 里 `[System.Reflection.Assembly]::LoadFrom(...)` 即可用，无需编译）。适用场景：**只改 `info` 里的数值属性（incXXX/cash/tradeBlock 等），保留客户端原有图标**。
+
+**为什么不能直接反序列化 XML**：`WzXmlDeserializer.ParseXML` 遇到无 base64 数据的 `<canvas>` 会抛 `NoBase64DataException`。正确做法是**以客户端现有 .img 为基底**，从中取出原 canvas 节点（连同 PNG 压缩字节）复用，只用 XML 重建 int/string 属性。
+
+**通用流程**（10 个戒指 01112880~01112889 已按此验证通过）：
+
+1. **确认客户端加密 IV**：客户端 v8.2 童年版用 GMS。先做**往返自检**——读入 .img 再原样序列化，输出应与原文件**字节完全一致**（0 差异）。不一致说明 IV 猜错，绝不能继续回写。
+   - `WzImgDeserializer.WzImageFromIMGBytes(bytes, WzMapleVersion.GMS, name, false)` 是可用入口；同类的 `WzImageFromIMGFile` 传 null iv 会抛 `ArgumentNullException`（该重载有 bug）。
+   - 命名空间是 `MapleLib.WzLib.Serialization`（不是 `Serializer`）。
+2. **解析 XML 并取 `info` 节点**，遍历其子元素，按 `int`/`string`/`canvas` 分别建 `WzIntProperty`/`WzStringProperty`，canvas 则从原 img 的 `info` 里按同名取现成节点（`oldInfo.RemoveProperty($c)` 后 `$newInfo.AddProperty($c)` 复用）。
+3. **整体替换 `info`**：`img.RemoveProperty($oldInfo)` + `img.AddProperty($newInfo)`。
+4. **关键开关是 `img.Changed = $true`**：此版 `WzImgSerializer` 只有 `Changed==true` 才按内存属性重新写出。**不要调用 `UnparseImage()`**——它只是把 `parsed=false` 并清空 `properties`（并不重建数据块），会导致序列化时 `NullReferenceException`。
+5. **挂到 WzFile 上再序列化**：`New-Object MapleLib.WzLib.WzFile([Int16]83, [MapleLib.WzLib.WzMapleVersion]::GMS)` 然后 `$file.WzDirectory.AddImage($img)`，否则 `WzFileParent` 为 null、取不到输出 IV。`Parent` 是只读属性，不能手动赋值。
+6. **先写临时文件再校验再覆盖**：序列化到 `_sync_<id>.img` → 重新解析该临时文件 → 校验（顶层结构、属性数量、属性顺序与名称、int/string 数值、canvas 尺寸、`origin` 坐标、PNG 压缩字节与原文件是否逐字节相同）→ 全部通过才 `Copy-Item -Force` 覆盖客户端目标文件，任一失败即抛异常中止，绝不写半成品。
+7. **保留 `origin` 坐标**（如 icon `-1,33`），它决定图标在客户端里的显示位置，不能动。
+
+**复用方式**：换目录只需改 `$srcDir`/`$dstDir`（`gms-server\wz\Character.wz\<分类>` → `BeiDou-Client-v8.2_childhood\Data\Character\<分类>`）和 ID 列表，其余逻辑不变。注意 `Character.wz` 下各分类目录名与客户端 `Data\Character\` 下必须一一对应。
+
+**坑汇总**：
+- XML 里 `<canvas>` 无 base64 → 不能走 XML 反序列化，必须以客户端 .img 为基底复用图标。
+- `UnparseImage()` 会清空内存属性 → 用 `Changed = $true` 代替。
+- 不挂 `WzFile` → `WzFileParent` 为 null → 序列化 `NullReferenceException`。
+- PowerShell 里 `01112880` 这类前导 0 字面量会被当**八进制/数字**解析，文件名必须用**字符串**（`'01112880'`），否则拼出的路径会变成 `1112880.img`（少一位 0）。
+
 ## 常用命令速查
 
 ```bash
