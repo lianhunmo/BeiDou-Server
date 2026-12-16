@@ -63,6 +63,11 @@ function end(mode, type, selection) {
             qm.gainItem(2280003, 1);
             qm.changeJobById(2112);
 
+            const GameConfig = Java.type('org.gms.config.GameConfig');
+            if (GameConfig.getServerBoolean("use_full_aran_skill_set")) {
+                qm.teachSkill(21120002, 0, 10, -1);   //over swing
+            }
+
             qm.completeQuest();
         }
         qm.sendNext("Your skills have been restored. Those skills have been dormant for so long that you'll have to re-train yourself, but you'll be as good as new once you complete your training.");

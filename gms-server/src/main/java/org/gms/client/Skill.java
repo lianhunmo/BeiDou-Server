@@ -54,7 +54,16 @@ public class Skill {
     }
 
     public StatEffect getEffect(int level) {
-        return effects.get(level - 1);
+        if (effects.isEmpty()) {
+            return null;
+        }
+        int idx = level - 1;
+        if (idx < 0) {
+            idx = 0;
+        } else if (idx >= effects.size()) {
+            idx = effects.size() - 1;
+        }
+        return effects.get(idx);
     }
 
     public int getMaxLevel() {

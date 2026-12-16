@@ -62,7 +62,12 @@ function end(mode, type, selection) {
 			qm.gainItem(1142132, true);
                         qm.gainItem(2280003, 1);
 			qm.changeJobById(2112);
-			
+
+			const GameConfig = Java.type('org.gms.config.GameConfig');
+			if (GameConfig.getServerBoolean("use_full_aran_skill_set")) {
+				qm.teachSkill(21120002, 0, 10, -1);   //over swing
+			}
+
 			qm.completeQuest();
 		}
 		qm.sendNext("你的技能已经恢复。这些技能已经沉睡了很长时间，你必须重新训练自己，但一旦你完成训练，你就会和以前一样.");

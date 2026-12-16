@@ -33,6 +33,8 @@ var maxMapId = 914020000;
 
 var eventTime = 10;     // 10 minutes
 
+var minPlayers = 1, maxPlayers = 1;
+
 const maxLobbies = 7;
 
 function init() {}
@@ -152,4 +154,3 @@ function allMonstersDead(eim) {}
 function cancelSchedule() {}
 
 function dispose(eim) {}
-
