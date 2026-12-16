@@ -6,6 +6,7 @@ import org.gms.service.UserDetailsServiceImpl;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;
+import org.springframework.http.HttpMethod;
 import org.springframework.security.authentication.AuthenticationManager;
 import org.springframework.security.authentication.dao.DaoAuthenticationProvider;
 import org.springframework.security.config.Customizer;
@@ -71,6 +72,9 @@ public class SpringSecurityConfig {
                         .requestMatchers("/v3/api-docs/**").permitAll()
                         // 允许访问前端web
                         .requestMatchers("/", "/static/**", "/index.html", "/assets/**").permitAll()
+                        // 允许直接访问前端页面路由（history 模式刷新时浏览器会真实请求这些路径）
+                        .requestMatchers(HttpMethod.GET, "/login", "/dashboard/**", "/account/list", "/account/player",
+                                "/game/**", "/redirect/**").permitAll()
                         .anyRequest().authenticated())
                 .authenticationProvider(authenticationProvider())
                 .addFilterBefore(authenticationJwtTokenFilter(), UsernamePasswordAuthenticationFilter.class);
