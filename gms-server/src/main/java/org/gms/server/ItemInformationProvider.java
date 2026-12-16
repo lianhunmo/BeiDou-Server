@@ -358,8 +358,8 @@ public class ItemInformationProvider {
         Data item = getItemData(itemId);
         if (item != null) {
             Data smEntry = item.getChildByPath("info/slotMax");
-            short itemSlotMax = GameConfig.getServerShort("item_slot_max");
             InventoryType inventoryType = ItemConstants.getInventoryType(itemId);
+            short itemSlotMax = getConfiguredSlotMax(itemId, inventoryType);
             if (smEntry == null) {
                 if (inventoryType.getType() == InventoryType.EQUIP.getType()) {
                     ret = 1;
@@ -375,6 +375,20 @@ public class ItemInformationProvider {
 
         slotMaxCache.put(itemId, ret);
         return (short) (ret + getExtraSlotMaxFromPlayer(c, itemId));
+    }
+
+    private static short getConfiguredSlotMax(int itemId, InventoryType inventoryType) {
+        short slotMax;
+        if (inventoryType == InventoryType.USE) {
+            slotMax = ItemConstants.isRechargeable(itemId)
+                    ? GameConfig.getServerShort("item_slot_max_rechargeable")
+                    : GameConfig.getServerShort("item_slot_max_consume");
+        } else if (inventoryType == InventoryType.ETC) {
+            slotMax = GameConfig.getServerShort("item_slot_max_etc");
+        } else {
+            slotMax = 0;
+        }
+        return slotMax > 0 ? slotMax : GameConfig.getServerShort("item_slot_max");
     }
 
     public int getMeso(int itemId) {
