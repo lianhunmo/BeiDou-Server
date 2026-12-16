@@ -17,7 +17,13 @@ let mats;
 let matQty;
 let cost;
 let add;
-
+let PAGE_SIZE = 90;
+let pageIndex = 0;
+let pageCount = 1;
+let pageItemCount = 0;
+let navPrev = -1;
+let navNext = -1;
+let navBack = -1;
 let wq = Array(//武器（物品代码，价格）
 // Array(1702701,6000),
 // Array(1702702,6000),
@@ -106,7 +112,616 @@ let wq = Array(//武器（物品代码，价格）
 Array(1703089,6000),
 Array(1702585,6000),
 Array(1702503,6000),
-Array(1702634,6000)
+Array(1702634,6000),
+Array(1702137,6000),
+Array(1702404,6000),
+Array(1702440,6000),
+Array(1702462,6000),
+Array(1702484,6000),
+Array(1702498,6000),
+Array(1702515,6000),
+Array(1702532,6000),
+Array(1702537,6000),
+Array(1702542,6000),
+Array(1702543,6000),
+Array(1702546,6000),
+Array(1702552,6000),
+Array(1702568,6000),
+Array(1702569,6000),
+Array(1702572,6000),
+Array(1702573,6000),
+Array(1702592,6000),
+Array(1702670,6000),
+Array(1702674,6000),
+Array(1702683,6000),
+Array(1702730,6000),
+Array(1702741,6000),
+Array(1702754,6000),
+Array(1702762,6000),
+Array(1702763,6000),
+Array(1702973,6000),
+Array(1702974,6000),
+Array(1702976,6000),
+Array(1702977,6000),
+Array(1702980,6000),
+Array(1702987,6000),
+Array(1702989,6000),
+Array(1702993,6000),
+Array(1702994,6000),
+Array(1702995,6000),
+Array(1702996,6000),
+Array(1702999,6000),
+Array(1703000,6000),
+Array(1703001,6000),
+Array(1703002,6000),
+Array(1703003,6000),
+Array(1703004,6000),
+Array(1703005,6000),
+Array(1703006,6000),
+Array(1703007,6000),
+Array(1703008,6000),
+Array(1703010,6000),
+Array(1703011,6000),
+Array(1703013,6000),
+Array(1703014,6000),
+Array(1703017,6000),
+Array(1703018,6000),
+Array(1703022,6000),
+Array(1703023,6000),
+Array(1703024,6000),
+Array(1703025,6000),
+Array(1703027,6000),
+Array(1703029,6000),
+Array(1703030,6000),
+Array(1703031,6000),
+Array(1703032,6000),
+Array(1703034,6000),
+Array(1703035,6000),
+Array(1703038,6000),
+Array(1703039,6000),
+Array(1703042,6000),
+Array(1703043,6000),
+Array(1703044,6000),
+Array(1703045,6000),
+Array(1703046,6000),
+Array(1703050,6000),
+Array(1703053,6000),
+Array(1703054,6000),
+Array(1703055,6000),
+Array(1703056,6000),
+Array(1703058,6000),
+Array(1703059,6000),
+Array(1703062,6000),
+Array(1703063,6000),
+Array(1703065,6000),
+Array(1703066,6000),
+Array(1703067,6000),
+Array(1703068,6000),
+Array(1703069,6000),
+Array(1703070,6000),
+Array(1703072,6000),
+Array(1703073,6000),
+Array(1703074,6000),
+Array(1703075,6000),
+Array(1703076,6000),
+Array(1703077,6000),
+Array(1703079,6000),
+Array(1703080,6000),
+Array(1703081,6000),
+Array(1703082,6000),
+Array(1703083,6000),
+Array(1703087,6000),
+Array(1703088,6000),
+Array(1703091,6000),
+Array(1703092,6000),
+Array(1703093,6000),
+Array(1703094,6000),
+Array(1703095,6000),
+Array(1703096,6000),
+Array(1703097,6000),
+Array(1703098,6000),
+Array(1703102,6000),
+Array(1703103,6000),
+Array(1703104,6000),
+Array(1703105,6000),
+Array(1703106,6000),
+Array(1703107,6000),
+Array(1703111,6000),
+Array(1703112,6000),
+Array(1703113,6000),
+Array(1703114,6000),
+Array(1703115,6000),
+Array(1703116,6000),
+Array(1703119,6000),
+Array(1703121,6000),
+Array(1703124,6000),
+Array(1703128,6000),
+Array(1703129,6000),
+Array(1703130,6000),
+Array(1703131,6000),
+Array(1703132,6000),
+Array(1703133,6000),
+Array(1703134,6000),
+Array(1703135,6000),
+Array(1703136,6000),
+Array(1703137,6000),
+Array(1703138,6000),
+Array(1703139,6000),
+Array(1703140,6000),
+Array(1703143,6000),
+Array(1703147,6000),
+Array(1703148,6000),
+Array(1703150,6000),
+Array(1703152,6000),
+Array(1703154,6000),
+Array(1703155,6000),
+Array(1703156,6000),
+Array(1703157,6000),
+Array(1703158,6000),
+Array(1703160,6000),
+Array(1703161,6000),
+Array(1703163,6000),
+Array(1703164,6000),
+Array(1703165,6000),
+Array(1703166,6000),
+Array(1703167,6000),
+Array(1703168,6000),
+Array(1703171,6000),
+Array(1703172,6000),
+Array(1703174,6000),
+Array(1703175,6000),
+Array(1703176,6000),
+Array(1703177,6000),
+Array(1703178,6000),
+Array(1703179,6000),
+Array(1703180,6000),
+Array(1703181,6000),
+Array(1703185,6000),
+Array(1703187,6000),
+Array(1703188,6000),
+Array(1703189,6000),
+Array(1703190,6000),
+Array(1703191,6000),
+Array(1703192,6000),
+Array(1703193,6000),
+Array(1703194,6000),
+Array(1703195,6000),
+Array(1703196,6000),
+Array(1703198,6000),
+Array(1703199,6000),
+Array(1703200,6000),
+Array(1703201,6000),
+Array(1703202,6000),
+Array(1703203,6000),
+Array(1703204,6000),
+Array(1703205,6000),
+Array(1703206,6000),
+Array(1703207,6000),
+Array(1703208,6000),
+Array(1703209,6000),
+Array(1703216,6000),
+Array(1703217,6000),
+Array(1703218,6000),
+Array(1703219,6000),
+Array(1703220,6000),
+Array(1703222,6000),
+Array(1703223,6000),
+Array(1703224,6000),
+Array(1703225,6000),
+Array(1703227,6000),
+Array(1703228,6000),
+Array(1703229,6000),
+Array(1703230,6000),
+Array(1703231,6000),
+Array(1703232,6000),
+Array(1703233,6000),
+Array(1703234,6000),
+Array(1703236,6000),
+Array(1703237,6000),
+Array(1703238,6000),
+Array(1703239,6000),
+Array(1703240,6000),
+Array(1703241,6000),
+Array(1703243,6000),
+Array(1703244,6000),
+Array(1703245,6000),
+Array(1703246,6000),
+Array(1703247,6000),
+Array(1703248,6000),
+Array(1703249,6000),
+Array(1703250,6000),
+Array(1703252,6000),
+Array(1703253,6000),
+Array(1703254,6000),
+Array(1703255,6000),
+Array(1703256,6000),
+Array(1703257,6000),
+Array(1703258,6000),
+Array(1703259,6000),
+Array(1703260,6000),
+Array(1703261,6000),
+Array(1703262,6000),
+Array(1703263,6000),
+Array(1703264,6000),
+Array(1703265,6000),
+Array(1703266,6000),
+Array(1703267,6000),
+Array(1703268,6000),
+Array(1703270,6000),
+Array(1703272,6000),
+Array(1703273,6000),
+Array(1703274,6000),
+Array(1703275,6000),
+Array(1703276,6000),
+Array(1703281,6000),
+Array(1703282,6000),
+Array(1703283,6000),
+Array(1703284,6000),
+Array(1703286,6000),
+Array(1703287,6000),
+Array(1703288,6000),
+Array(1703289,6000),
+Array(1703290,6000),
+Array(1703291,6000),
+Array(1703292,6000),
+Array(1703293,6000),
+Array(1703294,6000),
+Array(1703295,6000),
+Array(1703296,6000),
+Array(1703297,6000),
+Array(1703298,6000),
+Array(1703300,6000),
+Array(1703301,6000),
+Array(1703302,6000),
+Array(1703303,6000),
+Array(1703304,6000),
+Array(1703305,6000),
+Array(1703306,6000),
+Array(1703307,6000),
+Array(1703308,6000),
+Array(1703309,6000),
+Array(1703310,6000),
+Array(1703311,6000),
+Array(1703312,6000),
+Array(1703313,6000),
+Array(1703314,6000),
+Array(1703315,6000),
+Array(1703316,6000),
+Array(1703317,6000),
+Array(1703318,6000),
+Array(1703319,6000),
+Array(1703320,6000),
+Array(1703321,6000),
+Array(1703322,6000),
+Array(1703323,6000),
+Array(1703325,6000),
+Array(1703326,6000),
+Array(1703327,6000),
+Array(1703328,6000),
+Array(1703329,6000),
+Array(1703330,6000),
+Array(1703334,6000),
+Array(1703335,6000),
+Array(1703336,6000),
+Array(1703337,6000),
+Array(1703338,6000),
+Array(1703339,6000),
+Array(1703340,6000),
+Array(1703342,6000),
+Array(1703343,6000),
+Array(1703344,6000),
+Array(1703345,6000),
+Array(1703346,6000),
+Array(1703347,6000),
+Array(1703348,6000),
+Array(1703349,6000),
+Array(1703350,6000),
+Array(1703351,6000),
+Array(1703352,6000),
+Array(1703353,6000),
+Array(1703354,6000),
+Array(1703355,6000),
+Array(1703356,6000),
+Array(1703358,6000),
+Array(1703359,6000),
+Array(1703360,6000),
+Array(1703361,6000),
+Array(1703362,6000),
+Array(1703363,6000),
+Array(1703364,6000),
+Array(1703365,6000),
+Array(1703366,6000),
+Array(1703367,6000),
+Array(1703368,6000),
+Array(1703369,6000),
+Array(1703370,6000),
+Array(1703371,6000),
+Array(1703372,6000),
+Array(1703373,6000),
+Array(1703374,6000),
+Array(1703375,6000),
+Array(1703376,6000),
+Array(1703377,6000),
+Array(1703378,6000),
+Array(1703379,6000),
+Array(1703380,6000),
+Array(1703381,6000),
+Array(1703382,6000),
+Array(1703383,6000),
+Array(1703384,6000),
+Array(1703385,6000),
+Array(1703386,6000),
+Array(1703387,6000),
+Array(1703388,6000),
+Array(1703389,6000),
+Array(1703390,6000),
+Array(1703391,6000),
+Array(1703392,6000),
+Array(1703393,6000),
+Array(1703394,6000),
+Array(1703395,6000),
+Array(1703396,6000),
+Array(1703397,6000),
+Array(1703398,6000),
+Array(1703399,6000),
+Array(1703400,6000),
+Array(1703401,6000),
+Array(1703402,6000),
+Array(1703403,6000),
+Array(1703404,6000),
+Array(1703405,6000),
+Array(1703406,6000),
+Array(1703410,6000),
+Array(1703411,6000),
+Array(1703412,6000),
+Array(1703413,6000),
+Array(1703414,6000),
+Array(1703415,6000),
+Array(1703416,6000),
+Array(1703417,6000),
+Array(1703418,6000),
+Array(1703419,6000),
+Array(1703420,6000),
+Array(1703421,6000),
+Array(1703422,6000),
+Array(1703423,6000),
+Array(1703424,6000),
+Array(1703425,6000),
+Array(1703426,6000),
+Array(1703427,6000),
+Array(1703428,6000),
+Array(1703429,6000),
+Array(1703430,6000),
+Array(1703431,6000),
+Array(1703432,6000),
+Array(1703433,6000),
+Array(1703434,6000),
+Array(1703435,6000),
+Array(1703436,6000),
+Array(1703437,6000),
+Array(1703438,6000),
+Array(1703439,6000),
+Array(1703440,6000),
+Array(1703441,6000),
+Array(1703442,6000),
+Array(1703443,6000),
+Array(1703444,6000),
+Array(1703445,6000),
+Array(1703447,6000),
+Array(1703448,6000),
+Array(1703449,6000),
+Array(1703451,6000),
+Array(1703452,6000),
+Array(1703453,6000),
+Array(1703454,6000),
+Array(1703455,6000),
+Array(1703456,6000),
+Array(1703457,6000),
+Array(1703458,6000),
+Array(1703459,6000),
+Array(1703460,6000),
+Array(1703461,6000),
+Array(1703462,6000),
+Array(1703463,6000),
+Array(1703464,6000),
+Array(1703465,6000),
+Array(1703466,6000),
+Array(1703467,6000),
+Array(1703468,6000),
+Array(1703469,6000),
+Array(1703470,6000),
+Array(1703471,6000),
+Array(1703472,6000),
+Array(1703473,6000),
+Array(1703474,6000),
+Array(1703475,6000),
+Array(1703476,6000),
+Array(1703477,6000),
+Array(1703478,6000),
+Array(1703479,6000),
+Array(1703480,6000),
+Array(1703481,6000),
+Array(1703482,6000),
+Array(1703483,6000),
+Array(1703484,6000),
+Array(1703485,6000),
+Array(1703486,6000),
+Array(1703487,6000),
+Array(1703488,6000),
+Array(1703489,6000),
+Array(1703490,6000),
+Array(1703491,6000),
+Array(1703492,6000),
+Array(1703493,6000),
+Array(1703494,6000),
+Array(1703495,6000),
+Array(1703496,6000),
+Array(1703497,6000),
+Array(1703498,6000),
+Array(1703499,6000),
+Array(1703500,6000),
+Array(1703501,6000),
+Array(1703502,6000),
+Array(1703503,6000),
+Array(1703504,6000),
+Array(1703505,6000),
+Array(1703506,6000),
+Array(1703507,6000),
+Array(1703508,6000),
+Array(1703509,6000),
+Array(1703510,6000),
+Array(1703511,6000),
+Array(1703514,6000),
+Array(1703515,6000),
+Array(1703516,6000),
+Array(1703517,6000),
+Array(1703518,6000),
+Array(1703519,6000),
+Array(1703520,6000),
+Array(1703521,6000),
+Array(1703522,6000),
+Array(1703523,6000),
+Array(1703524,6000),
+Array(1703525,6000),
+Array(1703526,6000),
+Array(1703527,6000),
+Array(1703528,6000),
+Array(1703529,6000),
+Array(1703530,6000),
+Array(1703532,6000),
+Array(1703533,6000),
+Array(1703534,6000),
+Array(1703535,6000),
+Array(1703536,6000),
+Array(1703537,6000),
+Array(1703538,6000),
+Array(1703540,6000),
+Array(1703541,6000),
+Array(1703542,6000),
+Array(1703543,6000),
+Array(1703544,6000),
+Array(1703545,6000),
+Array(1703548,6000),
+Array(1703549,6000),
+Array(1703550,6000),
+Array(1703551,6000),
+Array(1703552,6000),
+Array(1703553,6000),
+Array(1703554,6000),
+Array(1703555,6000),
+Array(1703556,6000),
+Array(1703557,6000),
+Array(1703560,6000),
+Array(1703561,6000),
+Array(1703562,6000),
+Array(1703563,6000),
+Array(1703564,6000),
+Array(1703565,6000),
+Array(1703566,6000),
+Array(1703567,6000),
+Array(1703568,6000),
+Array(1703569,6000),
+Array(1703570,6000),
+Array(1703571,6000),
+Array(1703573,6000),
+Array(1703574,6000),
+Array(1703575,6000),
+Array(1703576,6000),
+Array(1703577,6000),
+Array(1703578,6000),
+Array(1703579,6000),
+Array(1703580,6000),
+Array(1703581,6000),
+Array(1703582,6000),
+Array(1703583,6000),
+Array(1703584,6000),
+Array(1703588,6000),
+Array(1703589,6000),
+Array(1703590,6000),
+Array(1703592,6000),
+Array(1703593,6000),
+Array(1703594,6000),
+Array(1703595,6000),
+Array(1703596,6000),
+Array(1703597,6000),
+Array(1703598,6000),
+Array(1703599,6000),
+Array(1703600,6000),
+Array(1703601,6000),
+Array(1703602,6000),
+Array(1703603,6000),
+Array(1703604,6000),
+Array(1703605,6000),
+Array(1703606,6000),
+Array(1703607,6000),
+Array(1703608,6000),
+Array(1703609,6000),
+Array(1703610,6000),
+Array(1703612,6000),
+Array(1703613,6000),
+Array(1703614,6000),
+Array(1703615,6000),
+Array(1703616,6000),
+Array(1703617,6000),
+Array(1703618,6000),
+Array(1703619,6000),
+Array(1703620,6000),
+Array(1703621,6000),
+Array(1703622,6000),
+Array(1703623,6000),
+Array(1703624,6000),
+Array(1703625,6000),
+Array(1703626,6000),
+Array(1703627,6000),
+Array(1703628,6000),
+Array(1703629,6000),
+Array(1703630,6000),
+Array(1703631,6000),
+Array(1703632,6000),
+Array(1703633,6000),
+Array(1703634,6000),
+Array(1703635,6000),
+Array(1703636,6000),
+Array(1703637,6000),
+Array(1703638,6000),
+Array(1703639,6000),
+Array(1703641,6000),
+Array(1703642,6000),
+Array(1703643,6000),
+Array(1703644,6000),
+Array(1703645,6000),
+Array(1703646,6000),
+Array(1703647,6000),
+Array(1703648,6000),
+Array(1703649,6000),
+Array(1703650,6000),
+Array(1703651,6000),
+Array(1703652,6000),
+Array(1703655,6000),
+Array(1703656,6000),
+Array(1703657,6000),
+Array(1703658,6000),
+Array(1703659,6000),
+Array(1703660,6000),
+Array(1703662,6000),
+Array(1703663,6000),
+Array(1703664,6000),
+Array(1703666,6000),
+Array(1703667,6000),
+Array(1703668,6000),
+Array(1703679,6000),
+Array(1703680,6000),
+Array(1703681,6000),
+Array(1703684,6000),
+Array(1703685,6000),
+Array(1703686,6000),
+Array(1703687,6000),
+Array(1703689,6000),
+Array(1703715,6000),
+Array(1703716,6000),
+Array(1703717,6000),
+Array(1703718,6000),
+Array(1703773,6000)
 );
 
 let yf = Array(
@@ -481,6 +1096,50 @@ Array(1004568,6000), //呆萌鼠鼠帽
 Array(1004543,6000) //复古头巾
 );
 
+function sendItemPage() {
+    pageCount = Math.ceil(itemSet.length / PAGE_SIZE);
+    if (pageCount < 1) {
+        pageCount = 1;
+    }
+    let start = pageIndex * PAGE_SIZE;
+    let end = start + PAGE_SIZE;
+    if (end > itemSet.length) {
+        end = itemSet.length;
+    }
+    let add = "请选择你想要的点装\r\n";
+    if (pageCount > 1) {
+        add += "#d第 " + (pageIndex + 1) + "/" + pageCount + " 页，共 " + itemSet.length + " 件#k\r\n";
+    }
+    let idx = 0;
+    for (let i = start; i < end; i++) {
+        add += "\r\n#L" + idx + "##v " + itemSet[i][0] + "##z" + itemSet[i][0] + "#    需要点卷:#r " + itemSet[i][1] + "#l#k";
+        idx++;
+    }
+    pageItemCount = idx;
+    navPrev = -1;
+    navNext = -1;
+    navBack = -1;
+    if (pageCount > 1) {
+        if (pageIndex > 0) {
+            navPrev = idx;
+            idx++;
+        }
+        if (pageIndex < pageCount - 1) {
+            navNext = idx;
+            idx++;
+        }
+        navBack = idx;
+        add += "\r\n\r\n#d-----------------------#k";
+        if (navPrev != -1) {
+            add += "\r\n#L" + navPrev + "#<< 上一页#l";
+        }
+        if (navNext != -1) {
+            add += "\r\n#L" + navNext + "#下一页 >>#l";
+        }
+        add += "\r\n#L" + navBack + "#返回#l";
+    }
+    cm.sendSimple(add, 2);
+}
 function start() {
     cm.getPlayer().setCS(true);
     let text = "亲爱的老板~请问您想要什么样的点装呢?#b\r\n";
@@ -503,91 +1162,58 @@ function action(mode, type, selection) {
     }
     if (status == 1) {
         selectedType = selection;
+        pageIndex = 0;
         if (selectedType == 0) { //武器
-           add ="请选择你想要的点装\r\n";
-           itemSet = wq;
-           for (i = 0; i < itemSet.length; i++) {
-               add += "\r\n#L" + i + "##v " + itemSet[i][0] + "##z";
-               add += itemSet[i][0]+"#"+"    需要点卷:#r " + itemSet[i][1]+"#l#k";
-           }
-           cm.sendSimple(add,2);
-        // cm.sendOk("有bug，武器点装兑换暂时关闭！其他点装仍可兑换。");
-        //     cm.dispose();
-        } else if (selectedType == 1){ //上衣
-            add ="请选择你想要的点装\r\n";
+            itemSet = wq;
+        } else if (selectedType == 1) { //上衣
             itemSet = yf;
-                for (i = 0; i < itemSet.length; i++) {	
-                    add += "\r\n#L" + i + "##v " + itemSet[i][0] + "##z";
-                    add += itemSet[i][0]+"#"+"    需要点卷:#r " + itemSet[i][1]+"#l#k";
-                };
-            cm.sendSimple(add,2);
-        } else if (selectedType == 2){ //裤子
-            add ="请选择你想要的点装\r\n";
+        } else if (selectedType == 2) { //裤子
             itemSet = kz;
-                for (i = 0; i < itemSet.length; i++) {	
-                    add += "\r\n#L" + i + "##v " + itemSet[i][0] + "##z";
-                    add += itemSet[i][0]+"#"+"    需要点卷:#r " + itemSet[i][1]+"#l#k";
-                };
-            cm.sendSimple(add,2);
-        } else if (selectedType == 3){ //套服
-            add ="请选择你想要的点装\r\n";
+        } else if (selectedType == 3) { //套服
             itemSet = tz;
-                for (i = 0; i < itemSet.length; i++) {	
-                    add += "\r\n#L" + i + "##v " + itemSet[i][0] + "##z";
-                    add += itemSet[i][0]+"#"+"    需要点卷:#r " + itemSet[i][1]+"#l#k";
-                };
-            cm.sendSimple(add,2);
-        } else if (selectedType == 4){ //手套
-            add ="请选择你想要的点装\r\n";
+        } else if (selectedType == 4) { //手套
             itemSet = st;
-                for (i = 0; i < itemSet.length; i++) {	
-                    add += "\r\n#L" + i + "##v " + itemSet[i][0] + "##z";
-                    add += itemSet[i][0]+"#"+"    需要点卷:#r " + itemSet[i][1]+"#l#k";
-                };
-            cm.sendSimple(add,2);
-        } else if (selectedType == 5){ //鞋子
-            add ="请选择你想要的点装\r\n";
+        } else if (selectedType == 5) { //鞋子
             itemSet = xz;
-                for (i = 0; i < itemSet.length; i++) {	
-                    add += "\r\n#L" + i + "##v " + itemSet[i][0] + "##z";
-                    add += itemSet[i][0]+"#"+"    需要点卷:#r " + itemSet[i][1]+"#l#k";
-                };
-            cm.sendSimple(add,2);
-        } else if (selectedType == 6){ //饰品
-            add ="请选择你想要的点装\r\n";
+        } else if (selectedType == 6) { //饰品
             itemSet = sp;
-                for (i = 0; i < itemSet.length; i++) {	
-                    add += "\r\n#L" + i + "##v " + itemSet[i][0] + "##z";
-                    add += itemSet[i][0]+"#"+"    需要点卷:#r " + itemSet[i][1]+"#l#k";
-                };
-            cm.sendSimple(add,2);
-        } else if (selectedType == 7){ //帽子
-            add ="请选择你想要的点装\r\n";
+        } else if (selectedType == 7) { //帽子
             itemSet = mz;
-                for (i = 0; i < itemSet.length; i++) {	
-                    add += "\r\n#L" + i + "##v " + itemSet[i][0] + "##z";
-                    add += itemSet[i][0]+"#"+"    需要点卷:#r " + itemSet[i][1]+"#l#k";
-                };
-            cm.sendSimple(add,2);
         }
+        sendItemPage();
     } else if (status == 2) {
         selectedItem = selection;
-            item = itemSet[selectedItem][0];
-            cost = itemSet[selectedItem][1];
-            let bdd ="你确定要购买\r\n";
-            bdd += "\r\n#i" +item+"# "+ " #t" + item + "#";
+        if (selectedItem >= 0 && selectedItem < pageItemCount) {
+            let realIndex = pageIndex * PAGE_SIZE + selectedItem;
+            item = itemSet[realIndex][0];
+            cost = itemSet[realIndex][1];
+            let bdd = "你确定要购买\r\n";
+            bdd += "\r\n#i" + item + "# " + " #t" + item + "#";
             bdd += "    需要点卷:#r " + cost + "\r\n";
             cm.sendYesNo(bdd);
-     } else if (status == 3) {
-            if (cm.getPlayer().getCashShop().getCash(1) < cost) {
-                        cm.sendOk("#b您的点券不足");
-	        cm.dispose();
-            } else {
-            	        cm.getPlayer().getCashShop().gainCash(1, -cost);//点券
-            	        cm.gainItem(item);
-                        cm.sendOk("#b购买成功");
-	        cm.dispose();
-            }
+        } else if (navPrev != -1 && selectedItem == navPrev) {
+            pageIndex--;
+            status = 1;
+            sendItemPage();
+        } else if (navNext != -1 && selectedItem == navNext) {
+            pageIndex++;
+            status = 1;
+            sendItemPage();
+        } else {
+            status = 0;
+            selectedType = -1;
+            start();
+        }
+    } else if (status == 3) {
+        if (cm.getPlayer().getCashShop().getCash(1) < cost) {
+            cm.sendOk("#b您的点券不足");
             cm.dispose();
+        } else {
+            cm.getPlayer().getCashShop().gainCash(1, -cost);//点券
+            cm.gainItem(item);
+            cm.sendOk("#b购买成功");
+            cm.dispose();
+        }
+        cm.dispose();
     }
 }

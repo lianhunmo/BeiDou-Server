@@ -79209,6 +79209,15 @@
         <string name="desc" value="蕴含着因一味追求力量而招致毁灭的某个魔族的精气的军团盾。自身的最终伤害将提高10%，但在被包括根据最大血量的一定比率造成伤害的攻击在内的所有攻击击中时，遭受的伤害将提高25%。"/>
         <string name="name" value="毁灭军团盾"/>
       </imgdir>
+      <imgdir name="1092048">
+        <string name="name" value="燃烧的冰焰刀"/>
+      </imgdir>
+      <imgdir name="1099016">
+        <string name="name" value="锅盖"/>
+      </imgdir>
+      <imgdir name="1099017">
+        <string name="name" value="枫叶盾"/>
+      </imgdir>
     </imgdir>
     <imgdir name="Shoes">
       <imgdir name="1070000">
@@ -97045,6 +97054,5928 @@
       <imgdir name="1703089">
         <string name="desc" value="可装备于#c所有武器#。#c兔趴哥#移植。:)"/>
         <string name="name" value="（限定）水月刀"/>
+      </imgdir>
+      <imgdir name="1222000">
+        <string name="name" value="紫色海伊兹"/>
+      </imgdir>
+      <imgdir name="1222001">
+        <string name="name" value="紫色海伊兹"/>
+      </imgdir>
+      <imgdir name="1222002">
+        <string name="name" value="粉色海伊兹"/>
+      </imgdir>
+      <imgdir name="1222003">
+        <string name="name" value="紫色海初灵"/>
+      </imgdir>
+      <imgdir name="1222004">
+        <string name="name" value="翡翠海初灵"/>
+      </imgdir>
+      <imgdir name="1222005">
+        <string name="name" value="粉色手铳"/>
+      </imgdir>
+      <imgdir name="1222006">
+        <string name="name" value="红色手铳"/>
+      </imgdir>
+      <imgdir name="1222007">
+        <string name="name" value="翡翠手铳"/>
+      </imgdir>
+      <imgdir name="1222008">
+        <string name="name" value="绿色龙灵魂"/>
+      </imgdir>
+      <imgdir name="1222009">
+        <string name="name" value="翡翠手铳"/>
+      </imgdir>
+      <imgdir name="1222010">
+        <string name="name" value="钢铁龙"/>
+      </imgdir>
+      <imgdir name="1222011">
+        <string name="name" value="永恒紫龙"/>
+      </imgdir>
+      <imgdir name="1222012">
+        <string name="name" value="重生紫龙"/>
+      </imgdir>
+      <imgdir name="1222013">
+        <string name="name" value="维帕尔血月"/>
+      </imgdir>
+      <imgdir name="1222014">
+        <string name="name" value="鲨齿灵魂汲取者"/>
+      </imgdir>
+      <imgdir name="1222015">
+        <string name="name" value="科拉班·雷昂白色手铳"/>
+      </imgdir>
+      <imgdir name="1222016">
+        <string name="name" value="梅尔班·雷昂白色手铳"/>
+      </imgdir>
+      <imgdir name="1222017">
+        <string name="name" value="深渊紫龙"/>
+      </imgdir>
+      <imgdir name="1222018">
+        <string name="name" value="无双紫龙"/>
+      </imgdir>
+      <imgdir name="1222019">
+        <string name="name" value="神龙翡翠手铳"/>
+      </imgdir>
+      <imgdir name="1222020">
+        <string name="name" value="企鹅国王的粉色海伊兹"/>
+      </imgdir>
+      <imgdir name="1222021">
+        <string name="name" value="薛西斯的粉色手铳"/>
+      </imgdir>
+      <imgdir name="1222022">
+        <string name="name" value="蝙蝠怪的红色手铳"/>
+      </imgdir>
+      <imgdir name="1222023">
+        <string name="name" value="蝙蝠怪的翡翠手铳"/>
+      </imgdir>
+      <imgdir name="1222024">
+        <string name="name" value="混沌粉色海伊兹"/>
+      </imgdir>
+      <imgdir name="1222025">
+        <string name="name" value="混沌翡翠海初灵"/>
+      </imgdir>
+      <imgdir name="1222026">
+        <string name="name" value="混沌翡翠手铳"/>
+      </imgdir>
+      <imgdir name="1222027">
+        <string name="name" value="粉色海伊兹"/>
+      </imgdir>
+      <imgdir name="1222028">
+        <string name="name" value="紫色海初灵"/>
+      </imgdir>
+      <imgdir name="1222029">
+        <string name="name" value="翡翠海初灵"/>
+      </imgdir>
+      <imgdir name="1222030">
+        <string name="name" value="粉色手铳"/>
+      </imgdir>
+      <imgdir name="1222031">
+        <string name="name" value="混沌粉色海伊兹"/>
+      </imgdir>
+      <imgdir name="1222032">
+        <string name="name" value="混沌翡翠海初灵"/>
+      </imgdir>
+      <imgdir name="1222033">
+        <string name="name" value="混沌翡翠手铳"/>
+      </imgdir>
+      <imgdir name="1222034">
+        <string name="name" value="君主血月"/>
+      </imgdir>
+      <imgdir name="1222035">
+        <string name="name" value="死灵法师紫龙"/>
+      </imgdir>
+      <imgdir name="1222036">
+        <string name="name" value="粉色海伊兹"/>
+      </imgdir>
+      <imgdir name="1222037">
+        <string name="name" value="紫色海初灵"/>
+      </imgdir>
+      <imgdir name="1222038">
+        <string name="name" value="翡翠海初灵"/>
+      </imgdir>
+      <imgdir name="1222039">
+        <string name="name" value="粉色手铳"/>
+      </imgdir>
+      <imgdir name="1222040">
+        <string name="name" value="风暴灵魂手铳"/>
+      </imgdir>
+      <imgdir name="1222041">
+        <string name="name" value="红色手铳"/>
+      </imgdir>
+      <imgdir name="1222042">
+        <string name="name" value="翡翠手铳"/>
+      </imgdir>
+      <imgdir name="1222043">
+        <string name="name" value="豪华维帕尔血月"/>
+      </imgdir>
+      <imgdir name="1222044">
+        <string name="name" value="无爱紫龙"/>
+      </imgdir>
+      <imgdir name="1222045">
+        <string name="name" value="混沌粉色海伊兹"/>
+      </imgdir>
+      <imgdir name="1222046">
+        <string name="name" value="混沌翡翠海初灵"/>
+      </imgdir>
+      <imgdir name="1222047">
+        <string name="name" value="混沌翡翠手铳"/>
+      </imgdir>
+      <imgdir name="1222048">
+        <string name="name" value="天使血月"/>
+      </imgdir>
+      <imgdir name="1222049">
+        <string name="name" value="斯泰拉灵魂炮"/>
+      </imgdir>
+      <imgdir name="1222050">
+        <string name="name" value="终极灵魂炮"/>
+      </imgdir>
+      <imgdir name="1222051">
+        <string name="name" value="争执红色手铳"/>
+      </imgdir>
+      <imgdir name="1222052">
+        <string name="name" value="素盏呜尊的虹击炮"/>
+      </imgdir>
+      <imgdir name="1222055">
+        <string name="name" value="皇家血月"/>
+      </imgdir>
+      <imgdir name="1222057">
+        <string name="name" value="妖精争执红色手铳"/>
+      </imgdir>
+      <imgdir name="1222058">
+        <string name="name" value="法弗纳天使手铳"/>
+      </imgdir>
+      <imgdir name="1222060">
+        <string name="name" value="真红天使射手"/>
+      </imgdir>
+      <imgdir name="1222061">
+        <string name="name" value="10周年黑色灵魂手铳"/>
+      </imgdir>
+      <imgdir name="1222062">
+        <string name="name" value="10周年白色灵魂手铳"/>
+      </imgdir>
+      <imgdir name="1222063">
+        <string name="name" value="紫金枫叶灵魂手铳"/>
+      </imgdir>
+      <imgdir name="1222064">
+        <string name="name" value="专属紫金枫叶灵魂手铳"/>
+      </imgdir>
+      <imgdir name="1222066">
+        <string name="name" value="10周年白色灵魂手铳"/>
+      </imgdir>
+      <imgdir name="1222067">
+        <string name="name" value="布莱克缤灵魂手铳"/>
+      </imgdir>
+      <imgdir name="1222068">
+        <string name="name" value="混沌药水"/>
+      </imgdir>
+      <imgdir name="1222072">
+        <string name="name" value="巨匠天使手铳"/>
+      </imgdir>
+      <imgdir name="1222073">
+        <string name="name" value="幸福白色灵魂手铳"/>
+      </imgdir>
+      <imgdir name="1222074">
+        <string name="name" value="革命灵魂手铳"/>
+      </imgdir>
+      <imgdir name="1222076">
+        <string name="name" value="紫色海伊兹阿尔法"/>
+      </imgdir>
+      <imgdir name="1222077">
+        <string name="name" value="粉色海伊兹贝塔"/>
+      </imgdir>
+      <imgdir name="1222078">
+        <string name="name" value="先驱者灵魂手铳"/>
+      </imgdir>
+      <imgdir name="1222079">
+        <string name="name" value="外星人之灵魂手铳"/>
+      </imgdir>
+      <imgdir name="1222080">
+        <string name="name" value="粉红游泳圈"/>
+      </imgdir>
+      <imgdir name="1222081">
+        <string name="name" value="特制粉色海伊兹"/>
+      </imgdir>
+      <imgdir name="1222082">
+        <string name="name" value="特制翡翠海初灵"/>
+      </imgdir>
+      <imgdir name="1222083">
+        <string name="name" value="特制翡翠手铳"/>
+      </imgdir>
+      <imgdir name="1222084">
+        <string name="name" value="漩涡灵魂手铳"/>
+      </imgdir>
+      <imgdir name="1222085">
+        <string name="name" value="凯梅尔兹灵魂手铳"/>
+      </imgdir>
+      <imgdir name="1222089">
+        <string name="name" value="11周年神圣灵魂手铳"/>
+      </imgdir>
+      <imgdir name="1222092">
+        <string name="name" value="扎昆泊伊兹尼灵魂手铳"/>
+      </imgdir>
+      <imgdir name="1222093">
+        <string name="name" value="布希杰尔龙魂"/>
+      </imgdir>
+      <imgdir name="1222094">
+        <string name="name" value="伽耶汉龙魂"/>
+      </imgdir>
+      <imgdir name="1222095">
+        <string name="name" value="乌特格鲁德龙魂"/>
+      </imgdir>
+      <imgdir name="1222096">
+        <string name="name" value="皇家班·雷昂白色手铳"/>
+      </imgdir>
+      <imgdir name="1222109">
+        <string name="name" value="埃苏莱布斯天使手铳"/>
+      </imgdir>
+      <imgdir name="1222110">
+        <string name="name" value="黑色灵魂手铳"/>
+      </imgdir>
+      <imgdir name="1222111">
+        <string name="name" value="冒险岛寻宝灵魂手铳"/>
+      </imgdir>
+      <imgdir name="1232110">
+        <string name="name" value="黑色恶魔剑"/>
+      </imgdir>
+      <imgdir name="1232111">
+        <string name="name" value="冒险岛寻宝恶魔剑"/>
+      </imgdir>
+      <imgdir name="1262000">
+        <string name="name" value="原型ESP限制器"/>
+      </imgdir>
+      <imgdir name="1262001">
+        <string name="name" value="实验型ESP限制器"/>
+      </imgdir>
+      <imgdir name="1262002">
+        <string name="name" value="初代ESP限制器"/>
+      </imgdir>
+      <imgdir name="1262003">
+        <string name="name" value="微蓝ESP限制器"/>
+      </imgdir>
+      <imgdir name="1262004">
+        <string name="name" value="魅力ESP限制器"/>
+      </imgdir>
+      <imgdir name="1262005">
+        <string name="name" value="高科技ESP限制器"/>
+      </imgdir>
+      <imgdir name="1262006">
+        <string name="name" value="疯狂ESP限制器"/>
+      </imgdir>
+      <imgdir name="1262007">
+        <string name="name" value="嗜魂ESP限制器"/>
+      </imgdir>
+      <imgdir name="1262008">
+        <string name="name" value="神龙ESP限制器"/>
+      </imgdir>
+      <imgdir name="1262009">
+        <string name="name" value="布希杰尔ESP限制器"/>
+      </imgdir>
+      <imgdir name="1262010">
+        <string name="name" value="伽耶汉ESP限制器"/>
+      </imgdir>
+      <imgdir name="1262011">
+        <string name="name" value="乌特格鲁德ESP限制器"/>
+      </imgdir>
+      <imgdir name="1262012">
+        <string name="name" value="扎昆ESP限制器"/>
+      </imgdir>
+      <imgdir name="1262013">
+        <string name="name" value="死灵法师ESP限制器"/>
+      </imgdir>
+      <imgdir name="1262014">
+        <string name="name" value="皇家班·雷昂ESP限制器"/>
+      </imgdir>
+      <imgdir name="1262015">
+        <string name="name" value="龙尾ESP限制器"/>
+      </imgdir>
+      <imgdir name="1262016">
+        <string name="name" value="法弗纳ESP限制器"/>
+      </imgdir>
+      <imgdir name="1262017">
+        <string name="name" value="埃苏莱布斯ESP限制器"/>
+      </imgdir>
+      <imgdir name="1262018">
+        <string name="name" value="实验型ESP限制器"/>
+      </imgdir>
+      <imgdir name="1262019">
+        <string name="name" value="初代ESP限制器"/>
+      </imgdir>
+      <imgdir name="1262020">
+        <string name="name" value="魅力ESP限制器"/>
+      </imgdir>
+      <imgdir name="1262021">
+        <string name="name" value="疯狂ESP限制器"/>
+      </imgdir>
+      <imgdir name="1262022">
+        <string name="name" value="特制实验型ESP限制器"/>
+      </imgdir>
+      <imgdir name="1262023">
+        <string name="name" value="特制微蓝ESP限制器"/>
+      </imgdir>
+      <imgdir name="1262024">
+        <string name="name" value="特制疯狂ESP限制器"/>
+      </imgdir>
+      <imgdir name="1262025">
+        <string name="name" value="神龙ESP限制器"/>
+      </imgdir>
+      <imgdir name="1262031">
+        <string name="name" value="11周年神圣ESP限制器"/>
+      </imgdir>
+      <imgdir name="1302355">
+        <string name="name" value="创世之光 - 分裂长剑"/>
+      </imgdir>
+      <imgdir name="1302356">
+        <string name="name" value="创世之光 - 亡命剑"/>
+      </imgdir>
+      <imgdir name="1302357">
+        <string name="name" value="创世之光 - 聚能锁链剑"/>
+      </imgdir>
+      <imgdir name="1312212">
+        <string name="name" value="创世之光 - 撕裂斧"/>
+      </imgdir>
+      <imgdir name="1312215">
+        <string name="name" value="神秘之影斧"/>
+      </imgdir>
+      <imgdir name="1322264">
+        <string name="name" value="创世之光 - 粉碎锤"/>
+      </imgdir>
+      <imgdir name="1332288">
+        <string name="name" value="创世之光 - 追影"/>
+      </imgdir>
+      <imgdir name="1332289">
+        <string name="name" value="创世之光 - 幻影"/>
+      </imgdir>
+      <imgdir name="1332290">
+        <string name="name" value="创世之光 - 残影"/>
+      </imgdir>
+      <imgdir name="1332999">
+        <string name="name" value="伪*钧天刃"/>
+      </imgdir>
+      <imgdir name="1342000">
+        <string name="name" value="无名刀"/>
+      </imgdir>
+      <imgdir name="1342001">
+        <string name="name" value="地天刀"/>
+      </imgdir>
+      <imgdir name="1342002">
+        <string name="name" value="倚天刀"/>
+      </imgdir>
+      <imgdir name="1342003">
+        <string name="name" value="霸王刀"/>
+      </imgdir>
+      <imgdir name="1342004">
+        <string name="name" value="屠龙刀"/>
+      </imgdir>
+      <imgdir name="1342005">
+        <string name="name" value="天舞刀"/>
+      </imgdir>
+      <imgdir name="1342006">
+        <string name="name" value="龙火刀"/>
+      </imgdir>
+      <imgdir name="1342007">
+        <string name="name" value="万血刀"/>
+      </imgdir>
+      <imgdir name="1342008">
+        <string name="name" value="流星刀"/>
+      </imgdir>
+      <imgdir name="1342009">
+        <string name="name" value="熔岩刀"/>
+      </imgdir>
+      <imgdir name="1342010">
+        <string name="name" value="清月刀"/>
+      </imgdir>
+      <imgdir name="1342011">
+        <string name="name" value="永恒之刃"/>
+      </imgdir>
+      <imgdir name="1342012">
+        <string name="name" value="重生之刃"/>
+      </imgdir>
+      <imgdir name="1342013">
+        <string name="name" value="倚天刀"/>
+      </imgdir>
+      <imgdir name="1342014">
+        <string name="name" value="霸王刀"/>
+      </imgdir>
+      <imgdir name="1342015">
+        <string name="name" value="屠龙刀"/>
+      </imgdir>
+      <imgdir name="1342016">
+        <string name="name" value="天舞刀"/>
+      </imgdir>
+      <imgdir name="1342017">
+        <string name="name" value="龙火刀"/>
+      </imgdir>
+      <imgdir name="1342018">
+        <string name="name" value="企鹅王的地天刀"/>
+      </imgdir>
+      <imgdir name="1342019">
+        <string name="name" value="蝙蝠怪的龙火刀"/>
+      </imgdir>
+      <imgdir name="1342020">
+        <string name="name" value="蝙蝠怪的万血刀"/>
+      </imgdir>
+      <imgdir name="1342021">
+        <string name="name" value="红雅的地天刀"/>
+      </imgdir>
+      <imgdir name="1342022">
+        <string name="name" value="红雅的霸王刀"/>
+      </imgdir>
+      <imgdir name="1342023">
+        <string name="name" value="雪地刀"/>
+      </imgdir>
+      <imgdir name="1342024">
+        <string name="name" value="火雪地刀"/>
+      </imgdir>
+      <imgdir name="1342025">
+        <string name="name" value="枫叶小刀"/>
+      </imgdir>
+      <imgdir name="1342026">
+        <string name="name" value="枫叶刀"/>
+      </imgdir>
+      <imgdir name="1342027">
+        <string name="name" value="4周年枫叶双刀"/>
+      </imgdir>
+      <imgdir name="1342028">
+        <string name="name" value="黄金枫叶双刀"/>
+      </imgdir>
+      <imgdir name="1342029">
+        <string name="name" value="一代不速之客刀"/>
+      </imgdir>
+      <imgdir name="1342030">
+        <string name="name" value="二代不速之客刀"/>
+      </imgdir>
+      <imgdir name="1342031">
+        <string name="name" value="三代不速之客刀"/>
+      </imgdir>
+      <imgdir name="1342032">
+        <string name="name" value="末代不速之客刀"/>
+      </imgdir>
+      <imgdir name="1342033">
+        <string name="name" value="至尊不速之客刀"/>
+      </imgdir>
+      <imgdir name="1342034">
+        <string name="name" value="薛西斯的天舞刀"/>
+      </imgdir>
+      <imgdir name="1342035">
+        <string name="name" value="红花青梅刀"/>
+      </imgdir>
+      <imgdir name="1342036">
+        <string name="name" value="精灵角暗影刀"/>
+      </imgdir>
+      <imgdir name="1342037">
+        <string name="name" value="枫叶青涩双刀"/>
+      </imgdir>
+      <imgdir name="1342038">
+        <string name="name" value="枫叶超级双刀"/>
+      </imgdir>
+      <imgdir name="1342039">
+        <string name="name" value="新黄金枫叶双刀"/>
+      </imgdir>
+      <imgdir name="1342040">
+        <string name="name" value="深渊之刃"/>
+      </imgdir>
+      <imgdir name="1342041">
+        <string name="name" value="无双之刃"/>
+      </imgdir>
+      <imgdir name="1342042">
+        <string name="name" value="神龙熔岩刀"/>
+      </imgdir>
+      <imgdir name="1342043">
+        <string name="name" value="传说龙火刀"/>
+      </imgdir>
+      <imgdir name="1342044">
+        <string name="name" value="传说万血刀"/>
+      </imgdir>
+      <imgdir name="1342045">
+        <string name="name" value="传说流星刀"/>
+      </imgdir>
+      <imgdir name="1342046">
+        <string name="name" value="传说清月刀"/>
+      </imgdir>
+      <imgdir name="1342047">
+        <string name="name" value="无名刀"/>
+      </imgdir>
+      <imgdir name="1342048">
+        <string name="name" value="地天刀"/>
+      </imgdir>
+      <imgdir name="1342049">
+        <string name="name" value="倚天刀"/>
+      </imgdir>
+      <imgdir name="1342050">
+        <string name="name" value="霸王刀"/>
+      </imgdir>
+      <imgdir name="1342051">
+        <string name="name" value="屠龙刀"/>
+      </imgdir>
+      <imgdir name="1342052">
+        <string name="name" value="天舞刀"/>
+      </imgdir>
+      <imgdir name="1342054">
+        <string name="name" value="&lt;正义&gt;天舞刀"/>
+      </imgdir>
+      <imgdir name="1342055">
+        <string name="name" value="&lt;正义&gt;龙火刀"/>
+      </imgdir>
+      <imgdir name="1342056">
+        <string name="name" value="&lt;正义&gt;万血刀"/>
+      </imgdir>
+      <imgdir name="1342057">
+        <string name="name" value="&lt;正义&gt;流星刀"/>
+      </imgdir>
+      <imgdir name="1342058">
+        <string name="name" value="&lt;正义&gt;清月刀"/>
+      </imgdir>
+      <imgdir name="1342059">
+        <string name="name" value="&lt;正义&gt;枫叶小刀"/>
+      </imgdir>
+      <imgdir name="1342064">
+        <string name="name" value="君主刀"/>
+      </imgdir>
+      <imgdir name="1342065">
+        <string name="name" value="月星刀"/>
+      </imgdir>
+      <imgdir name="1342066">
+        <string name="name" value="死灵法师刀"/>
+      </imgdir>
+      <imgdir name="1342068">
+        <string name="name" value="清月刀"/>
+      </imgdir>
+      <imgdir name="1342069">
+        <string name="name" value="空气刃"/>
+      </imgdir>
+      <imgdir name="1342070">
+        <string name="name" value="外星人之刀"/>
+      </imgdir>
+      <imgdir name="1342071">
+        <string name="name" value="月夜见尊的斩死刀"/>
+      </imgdir>
+      <imgdir name="1342075">
+        <string name="name" value="无爱之刃"/>
+      </imgdir>
+      <imgdir name="1342076">
+        <string name="name" value="龙火刀"/>
+      </imgdir>
+      <imgdir name="1342077">
+        <string name="name" value="万血刀"/>
+      </imgdir>
+      <imgdir name="1342078">
+        <string name="name" value="雷缇娜地天刀"/>
+      </imgdir>
+      <imgdir name="1342079">
+        <string name="name" value="布莱克缤双刀"/>
+      </imgdir>
+      <imgdir name="1342080">
+        <string name="name" value="皇家刀"/>
+      </imgdir>
+      <imgdir name="1342082">
+        <string name="name" value="法弗纳急速之刃"/>
+      </imgdir>
+      <imgdir name="1342083">
+        <string name="name" value="真红之刀"/>
+      </imgdir>
+      <imgdir name="1342084">
+        <string name="name" value="巨匠小刀"/>
+      </imgdir>
+      <imgdir name="1342087">
+        <string name="name" value="红色小刀"/>
+      </imgdir>
+      <imgdir name="1342088">
+        <string name="name" value="雷缇娜屠龙刀"/>
+      </imgdir>
+      <imgdir name="1342089">
+        <string name="name" value="雷缇娜流星刀"/>
+      </imgdir>
+      <imgdir name="1342090">
+        <string name="name" value="漩涡刀"/>
+      </imgdir>
+      <imgdir name="1342091">
+        <string name="name" value="凯梅尔兹刀"/>
+      </imgdir>
+      <imgdir name="1342092">
+        <string name="name" value="黑色之刃"/>
+      </imgdir>
+      <imgdir name="1342094">
+        <string name="name" value="11周年神圣小刀"/>
+      </imgdir>
+      <imgdir name="1342095">
+        <string name="name" value="银河之刃"/>
+      </imgdir>
+      <imgdir name="1342097">
+        <string name="name" value="扎昆泊伊兹尼刀"/>
+      </imgdir>
+      <imgdir name="1342098">
+        <string name="name" value="布希杰尔刀"/>
+      </imgdir>
+      <imgdir name="1342099">
+        <string name="name" value="伽耶汉刀"/>
+      </imgdir>
+      <imgdir name="1342100">
+        <string name="name" value="乌特格鲁德刀"/>
+      </imgdir>
+      <imgdir name="1342101">
+        <string name="name" value="埃苏莱布斯急速之刃"/>
+      </imgdir>
+      <imgdir name="1342102">
+        <string name="name" value="黑色之刃"/>
+      </imgdir>
+      <imgdir name="1342103">
+        <string name="name" value="冒险岛寻宝刀"/>
+      </imgdir>
+      <imgdir name="1342104">
+        <string name="name" value="神秘之影刃"/>
+      </imgdir>
+      <imgdir name="1352000">
+        <string name="name" value="魔法箭矢"/>
+      </imgdir>
+      <imgdir name="1352001">
+        <string name="name" value="锐利魔法箭矢"/>
+      </imgdir>
+      <imgdir name="1352002">
+        <string name="name" value="永恒魔法箭矢"/>
+      </imgdir>
+      <imgdir name="1352003">
+        <string name="name" value="无限魔法箭矢"/>
+      </imgdir>
+      <imgdir name="1352004">
+        <string name="name" value="魔法箭矢"/>
+      </imgdir>
+      <imgdir name="1352005">
+        <string name="name" value="魔法箭矢"/>
+      </imgdir>
+      <imgdir name="1352006">
+        <string name="name" value="锐利魔法箭矢"/>
+      </imgdir>
+      <imgdir name="1352007">
+        <string name="name" value="永恒魔法箭矢"/>
+      </imgdir>
+      <imgdir name="1352008">
+        <string name="name" value="黑色魔法箭矢"/>
+      </imgdir>
+      <imgdir name="1352009">
+        <string name="name" value="银河之箭矢"/>
+      </imgdir>
+      <imgdir name="1352010">
+        <string name="name" value="黑色魔法箭矢"/>
+      </imgdir>
+      <imgdir name="1352011">
+        <string name="name" value="冒险岛寻宝魔法箭矢"/>
+      </imgdir>
+      <imgdir name="1352100">
+        <string name="name" value="魔法卡片"/>
+      </imgdir>
+      <imgdir name="1352101">
+        <string name="name" value="幻象卡片"/>
+      </imgdir>
+      <imgdir name="1352102">
+        <string name="name" value="终极卡片"/>
+      </imgdir>
+      <imgdir name="1352103">
+        <string name="name" value="结局卡片"/>
+      </imgdir>
+      <imgdir name="1352104">
+        <string name="name" value="魔法卡片"/>
+      </imgdir>
+      <imgdir name="1352105">
+        <string name="name" value="魔法卡片"/>
+      </imgdir>
+      <imgdir name="1352106">
+        <string name="name" value="幻象卡片"/>
+      </imgdir>
+      <imgdir name="1352107">
+        <string name="name" value="终极卡片"/>
+      </imgdir>
+      <imgdir name="1352108">
+        <string name="name" value="黑色卡片"/>
+      </imgdir>
+      <imgdir name="1352109">
+        <string name="name" value="银河之卡片"/>
+      </imgdir>
+      <imgdir name="1352110">
+        <string name="name" value="黑色卡片"/>
+      </imgdir>
+      <imgdir name="1352111">
+        <string name="name" value="冒险岛寻宝卡片"/>
+      </imgdir>
+      <imgdir name="1352200">
+        <string name="name" value="力量吊坠"/>
+      </imgdir>
+      <imgdir name="1352201">
+        <string name="name" value="命令吊坠"/>
+      </imgdir>
+      <imgdir name="1352202">
+        <string name="name" value="美德吊坠"/>
+      </imgdir>
+      <imgdir name="1352203">
+        <string name="name" value="美德吊坠"/>
+      </imgdir>
+      <imgdir name="1352204">
+        <string name="name" value="雷缇娜力量吊坠"/>
+      </imgdir>
+      <imgdir name="1352205">
+        <string name="name" value="黑色吊坠"/>
+      </imgdir>
+      <imgdir name="1352206">
+        <string name="name" value="银河之吊坠"/>
+      </imgdir>
+      <imgdir name="1352207">
+        <string name="name" value="黑色吊坠"/>
+      </imgdir>
+      <imgdir name="1352208">
+        <string name="name" value="冒险岛寻宝吊坠"/>
+      </imgdir>
+      <imgdir name="1352210">
+        <string name="name" value="神圣念珠"/>
+      </imgdir>
+      <imgdir name="1352211">
+        <string name="name" value="圣洁念珠"/>
+      </imgdir>
+      <imgdir name="1352212">
+        <string name="name" value="圣灵念珠"/>
+      </imgdir>
+      <imgdir name="1352213">
+        <string name="name" value="圣灵念珠"/>
+      </imgdir>
+      <imgdir name="1352214">
+        <string name="name" value="雷缇娜神圣念珠"/>
+      </imgdir>
+      <imgdir name="1352215">
+        <string name="name" value="黑色念珠"/>
+      </imgdir>
+      <imgdir name="1352216">
+        <string name="name" value="银河之念珠"/>
+      </imgdir>
+      <imgdir name="1352217">
+        <string name="name" value="黑色念珠"/>
+      </imgdir>
+      <imgdir name="1352218">
+        <string name="name" value="冒险岛寻宝念珠"/>
+      </imgdir>
+      <imgdir name="1352220">
+        <string name="name" value="荒凉锁链"/>
+      </imgdir>
+      <imgdir name="1352221">
+        <string name="name" value="黑暗锁链"/>
+      </imgdir>
+      <imgdir name="1352222">
+        <string name="name" value="狂暴锁链"/>
+      </imgdir>
+      <imgdir name="1352223">
+        <string name="name" value="狂暴锁链"/>
+      </imgdir>
+      <imgdir name="1352224">
+        <string name="name" value="雷缇娜荒凉锁链"/>
+      </imgdir>
+      <imgdir name="1352225">
+        <string name="name" value="黑色锁链"/>
+      </imgdir>
+      <imgdir name="1352226">
+        <string name="name" value="银河之锁链"/>
+      </imgdir>
+      <imgdir name="1352227">
+        <string name="name" value="黑色锁链"/>
+      </imgdir>
+      <imgdir name="1352228">
+        <string name="name" value="冒险岛寻宝锁链"/>
+      </imgdir>
+      <imgdir name="1352230">
+        <string name="name" value="赤铜之书&lt;序章&gt;"/>
+      </imgdir>
+      <imgdir name="1352231">
+        <string name="name" value="赤铜之书&lt;中章&gt;"/>
+      </imgdir>
+      <imgdir name="1352232">
+        <string name="name" value="赤铜之书&lt;末章&gt;"/>
+      </imgdir>
+      <imgdir name="1352233">
+        <string name="name" value="赤铜之书&lt;末章&gt;"/>
+      </imgdir>
+      <imgdir name="1352234">
+        <string name="name" value="雷缇娜赤铜之书&lt;序章&gt;"/>
+      </imgdir>
+      <imgdir name="1352235">
+        <string name="name" value="赤铜之书&lt;黑色&gt;"/>
+      </imgdir>
+      <imgdir name="1352236">
+        <string name="name" value="银河之赤铜之书"/>
+      </imgdir>
+      <imgdir name="1352237">
+        <string name="name" value="赤铜之书&lt;黑色&gt;"/>
+      </imgdir>
+      <imgdir name="1352238">
+        <string name="name" value="赤铜之书 &lt;冒险岛寻宝&gt;"/>
+      </imgdir>
+      <imgdir name="1352240">
+        <string name="name" value="青银之书&lt;序章&gt;"/>
+      </imgdir>
+      <imgdir name="1352241">
+        <string name="name" value="青银之书&lt;中章&gt;"/>
+      </imgdir>
+      <imgdir name="1352242">
+        <string name="name" value="青银之书&lt;末章&gt;"/>
+      </imgdir>
+      <imgdir name="1352243">
+        <string name="name" value="青银之书&lt;末章&gt;"/>
+      </imgdir>
+      <imgdir name="1352244">
+        <string name="name" value="雷缇娜青银之书&lt;序章&gt;"/>
+      </imgdir>
+      <imgdir name="1352245">
+        <string name="name" value="青银之书&lt;黑色&gt;"/>
+      </imgdir>
+      <imgdir name="1352246">
+        <string name="name" value="银河之青银之书"/>
+      </imgdir>
+      <imgdir name="1352247">
+        <string name="name" value="青银之书&lt;黑色&gt;"/>
+      </imgdir>
+      <imgdir name="1352248">
+        <string name="name" value="青银之书 &lt;冒险岛寻宝&gt;"/>
+      </imgdir>
+      <imgdir name="1352250">
+        <string name="name" value="白金之书&lt;序章&gt;"/>
+      </imgdir>
+      <imgdir name="1352251">
+        <string name="name" value="白金之书&lt;中章&gt;"/>
+      </imgdir>
+      <imgdir name="1352252">
+        <string name="name" value="白金之书&lt;末章&gt;"/>
+      </imgdir>
+      <imgdir name="1352253">
+        <string name="name" value="白金之书&lt;末章&gt;"/>
+      </imgdir>
+      <imgdir name="1352254">
+        <string name="name" value="雷缇娜白金之书&lt;序章&gt;"/>
+      </imgdir>
+      <imgdir name="1352255">
+        <string name="name" value="白金之书&lt;黑色&gt;"/>
+      </imgdir>
+      <imgdir name="1352256">
+        <string name="name" value="银河之白金之书"/>
+      </imgdir>
+      <imgdir name="1352257">
+        <string name="name" value="白金之书&lt;黑色&gt;"/>
+      </imgdir>
+      <imgdir name="1352258">
+        <string name="name" value="白金之书 &lt;冒险岛寻宝&gt;"/>
+      </imgdir>
+      <imgdir name="1352260">
+        <string name="name" value="微风羽毛"/>
+      </imgdir>
+      <imgdir name="1352261">
+        <string name="name" value="强风羽毛"/>
+      </imgdir>
+      <imgdir name="1352262">
+        <string name="name" value="暴风羽毛"/>
+      </imgdir>
+      <imgdir name="1352263">
+        <string name="name" value="暴风羽毛"/>
+      </imgdir>
+      <imgdir name="1352264">
+        <string name="name" value="雷缇娜微风羽毛"/>
+      </imgdir>
+      <imgdir name="1352265">
+        <string name="name" value="黑色羽毛"/>
+      </imgdir>
+      <imgdir name="1352266">
+        <string name="name" value="银河之风暴羽毛"/>
+      </imgdir>
+      <imgdir name="1352267">
+        <string name="name" value="黑色羽毛"/>
+      </imgdir>
+      <imgdir name="1352268">
+        <string name="name" value="冒险岛寻宝羽毛"/>
+      </imgdir>
+      <imgdir name="1352270">
+        <string name="name" value="一发必中"/>
+      </imgdir>
+      <imgdir name="1352271">
+        <string name="name" value="百发百中"/>
+      </imgdir>
+      <imgdir name="1352272">
+        <string name="name" value="千发全中"/>
+      </imgdir>
+      <imgdir name="1352273">
+        <string name="name" value="千发全中"/>
+      </imgdir>
+      <imgdir name="1352274">
+        <string name="name" value="雷缇娜一发必中"/>
+      </imgdir>
+      <imgdir name="1352275">
+        <string name="name" value="黑色千发全中"/>
+      </imgdir>
+      <imgdir name="1352276">
+        <string name="name" value="银河之扳指"/>
+      </imgdir>
+      <imgdir name="1352277">
+        <string name="name" value="黑色千发全中"/>
+      </imgdir>
+      <imgdir name="1352278">
+        <string name="name" value="冒险岛寻宝千发全中"/>
+      </imgdir>
+      <imgdir name="1352280">
+        <string name="name" value="隐藏剑鞘"/>
+      </imgdir>
+      <imgdir name="1352281">
+        <string name="name" value="惩罚剑鞘"/>
+      </imgdir>
+      <imgdir name="1352282">
+        <string name="name" value="狂斩剑鞘"/>
+      </imgdir>
+      <imgdir name="1352283">
+        <string name="name" value="狂斩剑鞘"/>
+      </imgdir>
+      <imgdir name="1352284">
+        <string name="name" value="雷缇娜隐藏剑鞘"/>
+      </imgdir>
+      <imgdir name="1352285">
+        <string name="name" value="黑色剑鞘"/>
+      </imgdir>
+      <imgdir name="1352286">
+        <string name="name" value="银河之剑鞘"/>
+      </imgdir>
+      <imgdir name="1352287">
+        <string name="name" value="黑色剑鞘"/>
+      </imgdir>
+      <imgdir name="1352288">
+        <string name="name" value="冒险岛寻宝暗影"/>
+      </imgdir>
+      <imgdir name="1352290">
+        <string name="name" value="制灵符"/>
+      </imgdir>
+      <imgdir name="1352291">
+        <string name="name" value="灭魔符"/>
+      </imgdir>
+      <imgdir name="1352292">
+        <string name="name" value="破邪符"/>
+      </imgdir>
+      <imgdir name="1352293">
+        <string name="name" value="破邪符"/>
+      </imgdir>
+      <imgdir name="1352294">
+        <string name="name" value="雷缇娜制灵符"/>
+      </imgdir>
+      <imgdir name="1352295">
+        <string name="name" value="黑色破邪符"/>
+      </imgdir>
+      <imgdir name="1352296">
+        <string name="name" value="银河之灵符"/>
+      </imgdir>
+      <imgdir name="1352297">
+        <string name="name" value="黑色破邪符"/>
+      </imgdir>
+      <imgdir name="1352298">
+        <string name="name" value="冒险岛寻宝破邪符"/>
+      </imgdir>
+      <imgdir name="1352300">
+        <string name="name" value="未开封的宝盒"/>
+      </imgdir>
+      <imgdir name="1352301">
+        <string name="name" value="沉睡的八卦宝盒"/>
+      </imgdir>
+      <imgdir name="1352302">
+        <string name="name" value="修炼的八卦宝盒"/>
+      </imgdir>
+      <imgdir name="1352303">
+        <string name="name" value="完整的八卦宝盒"/>
+      </imgdir>
+      <imgdir name="1352304">
+        <string name="name" value="超越的八卦宝盒"/>
+      </imgdir>
+      <imgdir name="1352400">
+        <string name="name" value="闪电宝珠"/>
+      </imgdir>
+      <imgdir name="1352401">
+        <string name="name" value="耀眼宝珠"/>
+      </imgdir>
+      <imgdir name="1352402">
+        <string name="name" value="闪耀宝珠"/>
+      </imgdir>
+      <imgdir name="1352403">
+        <string name="name" value="命运宝珠"/>
+      </imgdir>
+      <imgdir name="1352404">
+        <string name="name" value="命运宝珠"/>
+      </imgdir>
+      <imgdir name="1352405">
+        <string name="name" value="黑色宝珠"/>
+      </imgdir>
+      <imgdir name="1352406">
+        <string name="name" value="银河之魂珠"/>
+      </imgdir>
+      <imgdir name="1352407">
+        <string name="name" value="黑色宝珠"/>
+      </imgdir>
+      <imgdir name="1352408">
+        <string name="name" value="冒险岛寻宝宝珠"/>
+      </imgdir>
+      <imgdir name="1352500">
+        <string name="name" value="诺巴精髓"/>
+      </imgdir>
+      <imgdir name="1352501">
+        <string name="name" value="守护之诺巴精髓"/>
+      </imgdir>
+      <imgdir name="1352502">
+        <string name="name" value="正义之诺巴精髓"/>
+      </imgdir>
+      <imgdir name="1352503">
+        <string name="name" value="真理之诺巴精髓"/>
+      </imgdir>
+      <imgdir name="1352504">
+        <string name="name" value="诺巴精髓"/>
+      </imgdir>
+      <imgdir name="1352505">
+        <string name="name" value="黑色诺巴精髓"/>
+      </imgdir>
+      <imgdir name="1352506">
+        <string name="name" value="银河之精髓"/>
+      </imgdir>
+      <imgdir name="1352507">
+        <string name="name" value="黑色诺巴精髓"/>
+      </imgdir>
+      <imgdir name="1352508">
+        <string name="name" value="冒险岛寻宝精髓"/>
+      </imgdir>
+      <imgdir name="1352600">
+        <string name="name" value="粉色灵魂手镯"/>
+      </imgdir>
+      <imgdir name="1352601">
+        <string name="name" value="粉色灵魂手镯"/>
+      </imgdir>
+      <imgdir name="1352602">
+        <string name="name" value="紫色灵魂手镯"/>
+      </imgdir>
+      <imgdir name="1352603">
+        <string name="name" value="蓝色灵魂手镯"/>
+      </imgdir>
+      <imgdir name="1352604">
+        <string name="name" value="绿色灵魂手镯"/>
+      </imgdir>
+      <imgdir name="1352605">
+        <string name="name" value="黑色灵魂手镯"/>
+      </imgdir>
+      <imgdir name="1352606">
+        <string name="name" value="银河之灵魂手镯"/>
+      </imgdir>
+      <imgdir name="1352607">
+        <string name="name" value="黑色灵魂手镯"/>
+      </imgdir>
+      <imgdir name="1352608">
+        <string name="name" value="冒险岛寻宝灵魂戒指"/>
+      </imgdir>
+      <imgdir name="1352700">
+        <string name="name" value="麦林"/>
+      </imgdir>
+      <imgdir name="1352701">
+        <string name="name" value="分裂麦林弹"/>
+      </imgdir>
+      <imgdir name="1352702">
+        <string name="name" value="生机麦林弹"/>
+      </imgdir>
+      <imgdir name="1352703">
+        <string name="name" value="永恒麦林弹"/>
+      </imgdir>
+      <imgdir name="1352704">
+        <string name="name" value="雷缇娜分裂麦林弹"/>
+      </imgdir>
+      <imgdir name="1352705">
+        <string name="name" value="黑色麦林弹"/>
+      </imgdir>
+      <imgdir name="1352707">
+        <string name="name" value="银河之麦林弹"/>
+      </imgdir>
+      <imgdir name="1352708">
+        <string name="name" value="黑色麦林弹"/>
+      </imgdir>
+      <imgdir name="1352709">
+        <string name="name" value="冒险岛寻宝麦林弹"/>
+      </imgdir>
+      <imgdir name="1352800">
+        <string name="name" value="白虎刀"/>
+      </imgdir>
+      <imgdir name="1352801">
+        <string name="name" value="青龙刀"/>
+      </imgdir>
+      <imgdir name="1352802">
+        <string name="name" value="玄武刀"/>
+      </imgdir>
+      <imgdir name="1352803">
+        <string name="name" value="朱雀刀"/>
+      </imgdir>
+      <imgdir name="1352804">
+        <string name="name" value="白虎刀"/>
+      </imgdir>
+      <imgdir name="1352807">
+        <string name="name" value="妖蝶姫之小太刀"/>
+      </imgdir>
+      <imgdir name="1352808">
+        <string name="name" value="黑色刀"/>
+      </imgdir>
+      <imgdir name="1352809">
+        <string name="name" value="黑色冰虎刃"/>
+      </imgdir>
+      <imgdir name="1352810">
+        <string name="name" value="轻声私语"/>
+      </imgdir>
+      <imgdir name="1352811">
+        <string name="name" value="朋友之私语"/>
+      </imgdir>
+      <imgdir name="1352812">
+        <string name="name" value="守护之私语"/>
+      </imgdir>
+      <imgdir name="1352813">
+        <string name="name" value="自然之私语"/>
+      </imgdir>
+      <imgdir name="1352814">
+        <string name="name" value="黑精灵私语"/>
+      </imgdir>
+      <imgdir name="1352815">
+        <string name="name" value="银河之私语"/>
+      </imgdir>
+      <imgdir name="1352817">
+        <string name="name" value="黑精灵私语"/>
+      </imgdir>
+      <imgdir name="1352820">
+        <string name="name" value="成长之拳"/>
+      </imgdir>
+      <imgdir name="1352821">
+        <string name="name" value="忍耐之拳"/>
+      </imgdir>
+      <imgdir name="1352822">
+        <string name="name" value="愤怒之拳"/>
+      </imgdir>
+      <imgdir name="1352823">
+        <string name="name" value="信赖之拳"/>
+      </imgdir>
+      <imgdir name="1352824">
+        <string name="name" value="宿命之拳"/>
+      </imgdir>
+      <imgdir name="1352827">
+        <string name="name" value="黑色寒龙爪"/>
+      </imgdir>
+      <imgdir name="1352900">
+        <string name="name" value="手腕护带"/>
+      </imgdir>
+      <imgdir name="1352901">
+        <string name="name" value="手腕护具"/>
+      </imgdir>
+      <imgdir name="1352902">
+        <string name="name" value="手腕护甲"/>
+      </imgdir>
+      <imgdir name="1352903">
+        <string name="name" value="手腕护甲"/>
+      </imgdir>
+      <imgdir name="1352904">
+        <string name="name" value="雷缇娜手腕护带"/>
+      </imgdir>
+      <imgdir name="1352905">
+        <string name="name" value="黑色手腕护甲"/>
+      </imgdir>
+      <imgdir name="1352906">
+        <string name="name" value="银河之腕轮"/>
+      </imgdir>
+      <imgdir name="1352907">
+        <string name="name" value="黑色手腕护甲"/>
+      </imgdir>
+      <imgdir name="1352908">
+        <string name="name" value="冒险岛寻宝手腕护甲"/>
+      </imgdir>
+      <imgdir name="1352910">
+        <string name="name" value="鹰眼"/>
+      </imgdir>
+      <imgdir name="1352911">
+        <string name="name" value="隼眼"/>
+      </imgdir>
+      <imgdir name="1352912">
+        <string name="name" value="雕眼"/>
+      </imgdir>
+      <imgdir name="1352913">
+        <string name="name" value="雕眼"/>
+      </imgdir>
+      <imgdir name="1352914">
+        <string name="name" value="雷缇娜鹰眼"/>
+      </imgdir>
+      <imgdir name="1352915">
+        <string name="name" value="黑色雕眼"/>
+      </imgdir>
+      <imgdir name="1352916">
+        <string name="name" value="银河之鹰眼"/>
+      </imgdir>
+      <imgdir name="1352917">
+        <string name="name" value="黑色雕眼"/>
+      </imgdir>
+      <imgdir name="1352918">
+        <string name="name" value="冒险岛寻宝雕眼"/>
+      </imgdir>
+      <imgdir name="1352920">
+        <string name="name" value="火硝点火火药桶"/>
+      </imgdir>
+      <imgdir name="1352921">
+        <string name="name" value="边缘发火火药桶"/>
+      </imgdir>
+      <imgdir name="1352922">
+        <string name="name" value="中心发火火药桶"/>
+      </imgdir>
+      <imgdir name="1352923">
+        <string name="name" value="中心发火火药桶"/>
+      </imgdir>
+      <imgdir name="1352924">
+        <string name="name" value="雷缇娜火硝点火火药桶"/>
+      </imgdir>
+      <imgdir name="1352925">
+        <string name="name" value="雷缇娜边缘发火火药桶"/>
+      </imgdir>
+      <imgdir name="1352926">
+        <string name="name" value="雷缇娜中心发火火药桶"/>
+      </imgdir>
+      <imgdir name="1352927">
+        <string name="name" value="黑色中心发火火药桶"/>
+      </imgdir>
+      <imgdir name="1352928">
+        <string name="name" value="银河之火药桶"/>
+      </imgdir>
+      <imgdir name="1352929">
+        <string name="name" value="黑色中心发火火药桶"/>
+      </imgdir>
+      <imgdir name="1352930">
+        <string name="name" value="银狼锤"/>
+      </imgdir>
+      <imgdir name="1352931">
+        <string name="name" value="凤凰锤"/>
+      </imgdir>
+      <imgdir name="1352932">
+        <string name="name" value="天龙锤"/>
+      </imgdir>
+      <imgdir name="1352933">
+        <string name="name" value="天龙锤"/>
+      </imgdir>
+      <imgdir name="1352934">
+        <string name="name" value="黑色天龙锤"/>
+      </imgdir>
+      <imgdir name="1352935">
+        <string name="name" value="银河之天龙锤"/>
+      </imgdir>
+      <imgdir name="1352936">
+        <string name="name" value="黑色天龙锤"/>
+      </imgdir>
+      <imgdir name="1352937">
+        <string name="name" value="冒险岛寻宝天龙锤"/>
+      </imgdir>
+      <imgdir name="1352940">
+        <string name="name" value="龙神的记录"/>
+      </imgdir>
+      <imgdir name="1352941">
+        <string name="name" value="龙神的研究"/>
+      </imgdir>
+      <imgdir name="1352942">
+        <string name="name" value="龙神的遗产"/>
+      </imgdir>
+      <imgdir name="1352943">
+        <string name="name" value="龙神的遗产"/>
+      </imgdir>
+      <imgdir name="1352944">
+        <string name="name" value="黑色龙神的遗产"/>
+      </imgdir>
+      <imgdir name="1352945">
+        <string name="name" value="银河之龙神的遗产"/>
+      </imgdir>
+      <imgdir name="1352946">
+        <string name="name" value="黑色龙神的遗产"/>
+      </imgdir>
+      <imgdir name="1352947">
+        <string name="name" value="冒险岛寻宝的遗产"/>
+      </imgdir>
+      <imgdir name="1352950">
+        <string name="name" value="记录球"/>
+      </imgdir>
+      <imgdir name="1352951">
+        <string name="name" value="活力球"/>
+      </imgdir>
+      <imgdir name="1352952">
+        <string name="name" value="极限球"/>
+      </imgdir>
+      <imgdir name="1352953">
+        <string name="name" value="极限球"/>
+      </imgdir>
+      <imgdir name="1352954">
+        <string name="name" value="雷缇娜记录球"/>
+      </imgdir>
+      <imgdir name="1352955">
+        <string name="name" value="黑色极限球"/>
+      </imgdir>
+      <imgdir name="1352957">
+        <string name="name" value="银河之极限球"/>
+      </imgdir>
+      <imgdir name="1352958">
+        <string name="name" value="黑色极限球"/>
+      </imgdir>
+      <imgdir name="1352959">
+        <string name="name" value="冒险岛寻宝极限球"/>
+      </imgdir>
+      <imgdir name="1352960">
+        <string name="name" value="狂野之喙"/>
+      </imgdir>
+      <imgdir name="1352961">
+        <string name="name" value="狂野之刺"/>
+      </imgdir>
+      <imgdir name="1352962">
+        <string name="name" value="狂野之牙"/>
+      </imgdir>
+      <imgdir name="1352963">
+        <string name="name" value="狂野之牙"/>
+      </imgdir>
+      <imgdir name="1352964">
+        <string name="name" value="雷缇娜狂野之喙"/>
+      </imgdir>
+      <imgdir name="1352965">
+        <string name="name" value="黑色狂野之牙"/>
+      </imgdir>
+      <imgdir name="1352967">
+        <string name="name" value="银河之狂野之矛"/>
+      </imgdir>
+      <imgdir name="1352968">
+        <string name="name" value="黑色狂野之牙"/>
+      </imgdir>
+      <imgdir name="1352969">
+        <string name="name" value="冒险岛寻宝狂野之喙"/>
+      </imgdir>
+      <imgdir name="1352970">
+        <string name="name" value="圣地碎片"/>
+      </imgdir>
+      <imgdir name="1352971">
+        <string name="name" value="圣地结晶"/>
+      </imgdir>
+      <imgdir name="1352972">
+        <string name="name" value="圣地之光"/>
+      </imgdir>
+      <imgdir name="1352973">
+        <string name="name" value="圣地之光"/>
+      </imgdir>
+      <imgdir name="1352974">
+        <string name="name" value="黑色圣地之光"/>
+      </imgdir>
+      <imgdir name="1352975">
+        <string name="name" value="银河之圣地之光"/>
+      </imgdir>
+      <imgdir name="1352976">
+        <string name="name" value="黑色圣地之光"/>
+      </imgdir>
+      <imgdir name="1352977">
+        <string name="name" value="冒险岛寻宝圣地之光"/>
+      </imgdir>
+      <imgdir name="1352980">
+        <string name="name" value="冒险岛寻宝中心发火火药桶"/>
+      </imgdir>
+      <imgdir name="1353000">
+        <string name="name" value="双核控制器"/>
+      </imgdir>
+      <imgdir name="1353001">
+        <string name="name" value="双核控制器"/>
+      </imgdir>
+      <imgdir name="1353002">
+        <string name="name" value="四核控制器"/>
+      </imgdir>
+      <imgdir name="1353003">
+        <string name="name" value="六核控制器"/>
+      </imgdir>
+      <imgdir name="1353004">
+        <string name="name" value="八核控制器"/>
+      </imgdir>
+      <imgdir name="1353005">
+        <string name="name" value="黑色八核控制器"/>
+      </imgdir>
+      <imgdir name="1353006">
+        <string name="name" value="银河之控制器"/>
+      </imgdir>
+      <imgdir name="1353007">
+        <string name="name" value="黑色八核控制器"/>
+      </imgdir>
+      <imgdir name="1353008">
+        <string name="name" value="冒险岛寻宝控制器"/>
+      </imgdir>
+      <imgdir name="1353100">
+        <string name="name" value="蓝色狐狸珠"/>
+      </imgdir>
+      <imgdir name="1353101">
+        <string name="name" value="绿色狐狸珠"/>
+      </imgdir>
+      <imgdir name="1353102">
+        <string name="name" value="红色狐狸珠"/>
+      </imgdir>
+      <imgdir name="1353103">
+        <string name="name" value="金色狐狸珠"/>
+      </imgdir>
+      <imgdir name="1353104">
+        <string name="name" value="黑色狐狸珠"/>
+      </imgdir>
+      <imgdir name="1353105">
+        <string name="name" value="银河之狐狸珠"/>
+      </imgdir>
+      <imgdir name="1353106">
+        <string name="name" value="黑色狐狸珠"/>
+      </imgdir>
+      <imgdir name="1353107">
+        <string name="name" value="冒险岛寻宝狐狸珠"/>
+      </imgdir>
+      <imgdir name="1353200">
+        <string name="name" value="棋子兵"/>
+      </imgdir>
+      <imgdir name="1353201">
+        <string name="name" value="棋子马"/>
+      </imgdir>
+      <imgdir name="1353202">
+        <string name="name" value="棋子车"/>
+      </imgdir>
+      <imgdir name="1353203">
+        <string name="name" value="棋子后"/>
+      </imgdir>
+      <imgdir name="1353205">
+        <string name="name" value="棋子王"/>
+      </imgdir>
+      <imgdir name="1362000">
+        <string name="name" value="新手手杖"/>
+      </imgdir>
+      <imgdir name="1362001">
+        <string name="name" value="新手手杖"/>
+      </imgdir>
+      <imgdir name="1362002">
+        <string name="name" value="钢铁手杖"/>
+      </imgdir>
+      <imgdir name="1362003">
+        <string name="name" value="贵族手杖"/>
+      </imgdir>
+      <imgdir name="1362004">
+        <string name="name" value="信仰手杖"/>
+      </imgdir>
+      <imgdir name="1362005">
+        <string name="name" value="血路手杖"/>
+      </imgdir>
+      <imgdir name="1362006">
+        <string name="name" value="神秘天空手杖"/>
+      </imgdir>
+      <imgdir name="1362007">
+        <string name="name" value="扭曲手杖"/>
+      </imgdir>
+      <imgdir name="1362008">
+        <string name="name" value="东方君主手杖"/>
+      </imgdir>
+      <imgdir name="1362009">
+        <string name="name" value="宝石手杖"/>
+      </imgdir>
+      <imgdir name="1362010">
+        <string name="name" value="血蛤手杖"/>
+      </imgdir>
+      <imgdir name="1362011">
+        <string name="name" value="王权手杖"/>
+      </imgdir>
+      <imgdir name="1362012">
+        <string name="name" value="幻影创世手杖"/>
+      </imgdir>
+      <imgdir name="1362013">
+        <string name="name" value="天国手杖"/>
+      </imgdir>
+      <imgdir name="1362014">
+        <string name="name" value="堕落天使手杖"/>
+      </imgdir>
+      <imgdir name="1362015">
+        <string name="name" value="神龙手杖"/>
+      </imgdir>
+      <imgdir name="1362016">
+        <string name="name" value="永恒手杖"/>
+      </imgdir>
+      <imgdir name="1362017">
+        <string name="name" value="重生手杖"/>
+      </imgdir>
+      <imgdir name="1362018">
+        <string name="name" value="地狱之路血腥手杖"/>
+      </imgdir>
+      <imgdir name="1362019">
+        <string name="name" value="渡鸦之魂真红手杖"/>
+      </imgdir>
+      <imgdir name="1362020">
+        <string name="name" value="诺克斯班·雷昂手杖"/>
+      </imgdir>
+      <imgdir name="1362021">
+        <string name="name" value="斯卡班·雷昂手杖"/>
+      </imgdir>
+      <imgdir name="1362022">
+        <string name="name" value="深渊手杖"/>
+      </imgdir>
+      <imgdir name="1362023">
+        <string name="name" value="无双手杖"/>
+      </imgdir>
+      <imgdir name="1362024">
+        <string name="name" value="神龙堕落天使手杖"/>
+      </imgdir>
+      <imgdir name="1362025">
+        <string name="name" value="企鹅国王的神秘天空手杖"/>
+      </imgdir>
+      <imgdir name="1362026">
+        <string name="name" value="薛西斯的血蛤手杖"/>
+      </imgdir>
+      <imgdir name="1362027">
+        <string name="name" value="蝙蝠怪的王权手杖"/>
+      </imgdir>
+      <imgdir name="1362028">
+        <string name="name" value="蝙蝠怪的幻影创世手杖"/>
+      </imgdir>
+      <imgdir name="1362029">
+        <string name="name" value="混沌血路手杖"/>
+      </imgdir>
+      <imgdir name="1362030">
+        <string name="name" value="混沌宝石手杖"/>
+      </imgdir>
+      <imgdir name="1362031">
+        <string name="name" value="混沌幻影创世手杖"/>
+      </imgdir>
+      <imgdir name="1362032">
+        <string name="name" value="血路手杖"/>
+      </imgdir>
+      <imgdir name="1362033">
+        <string name="name" value="东方君主手杖"/>
+      </imgdir>
+      <imgdir name="1362034">
+        <string name="name" value="宝石手杖"/>
+      </imgdir>
+      <imgdir name="1362035">
+        <string name="name" value="血蛤手杖"/>
+      </imgdir>
+      <imgdir name="1362036">
+        <string name="name" value="王权手杖"/>
+      </imgdir>
+      <imgdir name="1362037">
+        <string name="name" value="混沌血路手杖"/>
+      </imgdir>
+      <imgdir name="1362038">
+        <string name="name" value="混沌宝石手杖"/>
+      </imgdir>
+      <imgdir name="1362039">
+        <string name="name" value="混沌幻影创世手杖"/>
+      </imgdir>
+      <imgdir name="1362040">
+        <string name="name" value="&lt;正义&gt;血蛤手杖"/>
+      </imgdir>
+      <imgdir name="1362041">
+        <string name="name" value="&lt;正义&gt;王权手杖"/>
+      </imgdir>
+      <imgdir name="1362042">
+        <string name="name" value="&lt;正义&gt;幻影创世手杖"/>
+      </imgdir>
+      <imgdir name="1362043">
+        <string name="name" value="&lt;正义&gt;天国手杖"/>
+      </imgdir>
+      <imgdir name="1362044">
+        <string name="name" value="&lt;正义&gt;神龙手杖"/>
+      </imgdir>
+      <imgdir name="1362045">
+        <string name="name" value="&lt;正义&gt;枫叶手杖"/>
+      </imgdir>
+      <imgdir name="1362046">
+        <string name="name" value="新手手杖"/>
+      </imgdir>
+      <imgdir name="1362047">
+        <string name="name" value="钢铁手杖"/>
+      </imgdir>
+      <imgdir name="1362048">
+        <string name="name" value="贵族手杖"/>
+      </imgdir>
+      <imgdir name="1362049">
+        <string name="name" value="信仰手杖"/>
+      </imgdir>
+      <imgdir name="1362050">
+        <string name="name" value="血路手杖"/>
+      </imgdir>
+      <imgdir name="1362051">
+        <string name="name" value="神秘天空手杖"/>
+      </imgdir>
+      <imgdir name="1362052">
+        <string name="name" value="扭曲手杖"/>
+      </imgdir>
+      <imgdir name="1362053">
+        <string name="name" value="东方君主手杖"/>
+      </imgdir>
+      <imgdir name="1362054">
+        <string name="name" value="宝石手杖"/>
+      </imgdir>
+      <imgdir name="1362055">
+        <string name="name" value="血蛤手杖"/>
+      </imgdir>
+      <imgdir name="1362056">
+        <string name="name" value="君主手杖"/>
+      </imgdir>
+      <imgdir name="1362057">
+        <string name="name" value="冒险岛宝石手杖"/>
+      </imgdir>
+      <imgdir name="1362058">
+        <string name="name" value="冒险岛铂金手杖"/>
+      </imgdir>
+      <imgdir name="1362059">
+        <string name="name" value="传说枫叶手杖"/>
+      </imgdir>
+      <imgdir name="1362060">
+        <string name="name" value="紫金枫叶神秘天空之杖"/>
+      </imgdir>
+      <imgdir name="1362061">
+        <string name="name" value="死灵法师手杖"/>
+      </imgdir>
+      <imgdir name="1362063">
+        <string name="name" value="神秘之书"/>
+      </imgdir>
+      <imgdir name="1362064">
+        <string name="name" value="火狐"/>
+      </imgdir>
+      <imgdir name="1362065">
+        <string name="name" value="赌气的比恩宝宝"/>
+      </imgdir>
+      <imgdir name="1362066">
+        <string name="name" value="兔子年糕"/>
+      </imgdir>
+      <imgdir name="1362067">
+        <string name="name" value="专属紫金枫叶神秘天空之杖"/>
+      </imgdir>
+      <imgdir name="1362068">
+        <string name="name" value="豪华赫尔巴斯手杖"/>
+      </imgdir>
+      <imgdir name="1362069">
+        <string name="name" value="月夜见尊的惨鬼杖"/>
+      </imgdir>
+      <imgdir name="1362070">
+        <string name="name" value="粉色花边游泳圈"/>
+      </imgdir>
+      <imgdir name="1362074">
+        <string name="name" value="无爱手杖"/>
+      </imgdir>
+      <imgdir name="1362075">
+        <string name="name" value="风暴神秘天空之杖"/>
+      </imgdir>
+      <imgdir name="1362076">
+        <string name="name" value="王权手杖"/>
+      </imgdir>
+      <imgdir name="1362077">
+        <string name="name" value="幻影创世之杖"/>
+      </imgdir>
+      <imgdir name="1362078">
+        <string name="name" value="混沌血路之杖"/>
+      </imgdir>
+      <imgdir name="1362079">
+        <string name="name" value="无爱面具"/>
+      </imgdir>
+      <imgdir name="1362080">
+        <string name="name" value="混沌幻影创世之杖"/>
+      </imgdir>
+      <imgdir name="1362081">
+        <string name="name" value="布莱克缤手杖"/>
+      </imgdir>
+      <imgdir name="1362082">
+        <string name="name" value="斯泰拉神秘天空之杖"/>
+      </imgdir>
+      <imgdir name="1362083">
+        <string name="name" value="终极神秘天空之杖"/>
+      </imgdir>
+      <imgdir name="1362084">
+        <string name="name" value="争执王权手杖"/>
+      </imgdir>
+      <imgdir name="1362087">
+        <string name="name" value="皇家手杖"/>
+      </imgdir>
+      <imgdir name="1362089">
+        <string name="name" value="妖精争执王权手杖"/>
+      </imgdir>
+      <imgdir name="1362090">
+        <string name="name" value="法弗纳洞察手杖"/>
+      </imgdir>
+      <imgdir name="1362091">
+        <string name="name" value="真红手杖"/>
+      </imgdir>
+      <imgdir name="1362092">
+        <string name="name" value="10周年黑色手杖"/>
+      </imgdir>
+      <imgdir name="1362093">
+        <string name="name" value="10周年白色手杖"/>
+      </imgdir>
+      <imgdir name="1362094">
+        <string name="name" value="10周年白色手杖"/>
+      </imgdir>
+      <imgdir name="1362095">
+        <string name="name" value="混沌药水"/>
+      </imgdir>
+      <imgdir name="1362099">
+        <string name="name" value="巨匠手杖"/>
+      </imgdir>
+      <imgdir name="1362100">
+        <string name="name" value="幸福白色手杖"/>
+      </imgdir>
+      <imgdir name="1362101">
+        <string name="name" value="革命手杖"/>
+      </imgdir>
+      <imgdir name="1362103">
+        <string name="name" value="先驱者手杖"/>
+      </imgdir>
+      <imgdir name="1362104">
+        <string name="name" value="外星人之手杖"/>
+      </imgdir>
+      <imgdir name="1362105">
+        <string name="name" value="粉红游泳圈"/>
+      </imgdir>
+      <imgdir name="1362106">
+        <string name="name" value="特制血路手杖"/>
+      </imgdir>
+      <imgdir name="1362107">
+        <string name="name" value="特制宝石手杖"/>
+      </imgdir>
+      <imgdir name="1362108">
+        <string name="name" value="特制幻影创世手杖"/>
+      </imgdir>
+      <imgdir name="1362109">
+        <string name="name" value="漩涡手杖"/>
+      </imgdir>
+      <imgdir name="1362110">
+        <string name="name" value="凯梅尔兹手杖"/>
+      </imgdir>
+      <imgdir name="1362115">
+        <string name="name" value="11周年神圣手杖"/>
+      </imgdir>
+      <imgdir name="1362118">
+        <string name="name" value="扎昆泊伊兹尼手杖"/>
+      </imgdir>
+      <imgdir name="1362119">
+        <string name="name" value="布希杰尔手杖"/>
+      </imgdir>
+      <imgdir name="1362120">
+        <string name="name" value="伽耶汉手杖"/>
+      </imgdir>
+      <imgdir name="1362121">
+        <string name="name" value="乌特格鲁德手杖"/>
+      </imgdir>
+      <imgdir name="1362122">
+        <string name="name" value="皇家班·雷昂手杖"/>
+      </imgdir>
+      <imgdir name="1362135">
+        <string name="name" value="埃苏莱布斯洞察手杖"/>
+      </imgdir>
+      <imgdir name="1362136">
+        <string name="name" value="黑色手杖"/>
+      </imgdir>
+      <imgdir name="1362137">
+        <string name="name" value="冒险岛寻宝手杖"/>
+      </imgdir>
+      <imgdir name="1372237">
+        <string name="name" value="创世之光 - 黄昏短杖"/>
+      </imgdir>
+      <imgdir name="1372239">
+        <string name="name" value="神秘之影短杖"/>
+      </imgdir>
+      <imgdir name="1372240">
+        <string name="name" value="创世之光 - 权杖"/>
+      </imgdir>
+      <imgdir name="1372241">
+        <string name="name" value="创世之光 - 手杖"/>
+      </imgdir>
+      <imgdir name="1382273">
+        <string name="name" value="创世之光 - 黎明长杖"/>
+      </imgdir>
+      <imgdir name="1382999">
+        <string name="name" value="伪*罗天杖"/>
+      </imgdir>
+      <imgdir name="1392000">
+        <string name="name" value="枫叶大将旗"/>
+      </imgdir>
+      <imgdir name="1402052">
+        <string name="name" value="镇魂剑"/>
+      </imgdir>
+      <imgdir name="1402069">
+        <string name="name" value="发烧的温度计"/>
+      </imgdir>
+      <imgdir name="1402268">
+        <string name="name" value="创世之光 - 破军"/>
+      </imgdir>
+      <imgdir name="1402271">
+        <string name="name" value="神秘之影双手剑"/>
+      </imgdir>
+      <imgdir name="1402300">
+        <string name="name" value="黑风剑"/>
+      </imgdir>
+      <imgdir name="1402301">
+        <string name="name" value="寒冰剑"/>
+      </imgdir>
+      <imgdir name="1402302">
+        <string name="name" value="玄冰剑"/>
+      </imgdir>
+      <imgdir name="1402303">
+        <string name="name" value="倚天剑"/>
+      </imgdir>
+      <imgdir name="1402304">
+        <string name="name" value="吸血剑"/>
+      </imgdir>
+      <imgdir name="1402305">
+        <string name="name" value="40M霸王刀"/>
+      </imgdir>
+      <imgdir name="1402307">
+        <string name="name" value="40M无上大快刀"/>
+      </imgdir>
+      <imgdir name="1402308">
+        <string name="name" value="雪影狂刀"/>
+      </imgdir>
+      <imgdir name="1402309">
+        <string name="name" value="血影狂刀"/>
+      </imgdir>
+      <imgdir name="1402310">
+        <string name="name" value="万刺鬼狼牙"/>
+      </imgdir>
+      <imgdir name="1402311">
+        <string name="name" value="昊天剑"/>
+      </imgdir>
+      <imgdir name="1402312">
+        <string name="name" value="霜之哀伤"/>
+      </imgdir>
+      <imgdir name="1402313">
+        <string name="name" value="翼枯刃"/>
+      </imgdir>
+      <imgdir name="1402314">
+        <string name="name" value="屠龙刀"/>
+      </imgdir>
+      <imgdir name="1402315">
+        <string name="name" value="无心刺"/>
+      </imgdir>
+      <imgdir name="1402316">
+        <string name="name" value="鹰锥勾"/>
+      </imgdir>
+      <imgdir name="1402317">
+        <string name="name" value="无极鬼皇剑"/>
+      </imgdir>
+      <imgdir name="1402318">
+        <string name="name" value="天罡破晓斩"/>
+      </imgdir>
+      <imgdir name="1402319">
+        <string name="name" value="青魄墨魂刀"/>
+      </imgdir>
+      <imgdir name="1402320">
+        <string name="name" value="紫金凤羽剑"/>
+      </imgdir>
+      <imgdir name="1402321">
+        <string name="name" value="灭世断魂刺"/>
+      </imgdir>
+      <imgdir name="1402322">
+        <string name="name" value="碧海青龙剑"/>
+      </imgdir>
+      <imgdir name="1402323">
+        <string name="name" value="炎爆剑"/>
+      </imgdir>
+      <imgdir name="1402324">
+        <string name="name" value="龙尾剑"/>
+      </imgdir>
+      <imgdir name="1402325">
+        <string name="name" value="蚀天魔棍"/>
+      </imgdir>
+      <imgdir name="1402326">
+        <string name="name" value="鬼眼寒冰剑"/>
+      </imgdir>
+      <imgdir name="1402327">
+        <string name="name" value="金光追魂刺"/>
+      </imgdir>
+      <imgdir name="1402328">
+        <string name="name" value="马赛克刃"/>
+      </imgdir>
+      <imgdir name="1402329">
+        <string name="name" value="紫蝶飞羽刃"/>
+      </imgdir>
+      <imgdir name="1402332">
+        <string name="name" value="拉比斯8型"/>
+      </imgdir>
+      <imgdir name="1402340">
+        <string name="name" value="拉比斯"/>
+      </imgdir>
+      <imgdir name="1402341">
+        <string name="name" value="拉比斯1型"/>
+      </imgdir>
+      <imgdir name="1402342">
+        <string name="name" value="拉比斯2型"/>
+      </imgdir>
+      <imgdir name="1402343">
+        <string name="name" value="拉比斯3型"/>
+      </imgdir>
+      <imgdir name="1402344">
+        <string name="name" value="拉比斯4型"/>
+      </imgdir>
+      <imgdir name="1402345">
+        <string name="name" value="拉比斯5型"/>
+      </imgdir>
+      <imgdir name="1402346">
+        <string name="name" value="拉比斯6型"/>
+      </imgdir>
+      <imgdir name="1402347">
+        <string name="name" value="拉比斯7型"/>
+      </imgdir>
+      <imgdir name="1402348">
+        <string name="name" value="拉比斯8型"/>
+      </imgdir>
+      <imgdir name="1402349">
+        <string name="name" value="拉比斯9型"/>
+      </imgdir>
+      <imgdir name="1402350">
+        <string name="name" value="拉兹丽"/>
+      </imgdir>
+      <imgdir name="1402351">
+        <string name="name" value="拉兹丽1型"/>
+      </imgdir>
+      <imgdir name="1402352">
+        <string name="name" value="拉兹丽2型"/>
+      </imgdir>
+      <imgdir name="1402353">
+        <string name="name" value="拉兹丽3型"/>
+      </imgdir>
+      <imgdir name="1402354">
+        <string name="name" value="拉兹丽4型"/>
+      </imgdir>
+      <imgdir name="1402355">
+        <string name="name" value="拉兹丽5型"/>
+      </imgdir>
+      <imgdir name="1402356">
+        <string name="name" value="拉兹丽6型"/>
+      </imgdir>
+      <imgdir name="1402357">
+        <string name="name" value="拉兹丽7型"/>
+      </imgdir>
+      <imgdir name="1402358">
+        <string name="name" value="拉兹丽8型"/>
+      </imgdir>
+      <imgdir name="1402359">
+        <string name="name" value="拉兹丽9型"/>
+      </imgdir>
+      <imgdir name="1402360">
+        <string name="name" value="创世之光 - 拉兹丽10型"/>
+      </imgdir>
+      <imgdir name="1402362">
+        <string name="name" value="拉比斯10型"/>
+      </imgdir>
+      <imgdir name="1412189">
+        <string name="name" value="创世之光 - 破坏巨斧"/>
+      </imgdir>
+      <imgdir name="1412191">
+        <string name="name" value="神秘之影双手战斧"/>
+      </imgdir>
+      <imgdir name="1422196">
+        <string name="name" value="创世之光 - 风暴之锤"/>
+      </imgdir>
+      <imgdir name="1422999">
+        <string name="name" value="伪*浩天锤"/>
+      </imgdir>
+      <imgdir name="1432227">
+        <string name="name" value="创世之光 - 锁魂枪"/>
+      </imgdir>
+      <imgdir name="1432300">
+        <string name="name" value="白胡子大刀（白）"/>
+      </imgdir>
+      <imgdir name="1432301">
+        <string name="name" value="白胡子大刀（青）"/>
+      </imgdir>
+      <imgdir name="1432302">
+        <string name="name" value="白胡子大刀（彩）"/>
+      </imgdir>
+      <imgdir name="1432303">
+        <string name="name" value="蓝竹枪"/>
+      </imgdir>
+      <imgdir name="1432304">
+        <string name="name" value="死神之刃"/>
+      </imgdir>
+      <imgdir name="1432305">
+        <string name="name" value="拳击长枪"/>
+      </imgdir>
+      <imgdir name="1432999">
+        <string name="name" value="伪*诛天枪"/>
+      </imgdir>
+      <imgdir name="1442285">
+        <string name="name" value="创世之光 - 锁魂矛"/>
+      </imgdir>
+      <imgdir name="1442287">
+        <string name="name" value="神秘之影矛"/>
+      </imgdir>
+      <imgdir name="1442999">
+        <string name="name" value="伪*刑天戟"/>
+      </imgdir>
+      <imgdir name="1452266">
+        <string name="name" value="创世之光 - 惊鸿"/>
+      </imgdir>
+      <imgdir name="1452300">
+        <string name="name" value="赤血魔弓"/>
+      </imgdir>
+      <imgdir name="1452301">
+        <string name="name" value="神翼骨弓"/>
+      </imgdir>
+      <imgdir name="1452302">
+        <string name="name" value="红刺龙弓"/>
+      </imgdir>
+      <imgdir name="1452303">
+        <string name="name" value="双凤神弓"/>
+      </imgdir>
+      <imgdir name="1452304">
+        <string name="name" value="射日圣弓"/>
+      </imgdir>
+      <imgdir name="1452305">
+        <string name="name" value="清风弓"/>
+      </imgdir>
+      <imgdir name="1462252">
+        <string name="name" value="创世之光 - 幽冥"/>
+      </imgdir>
+      <imgdir name="1462254">
+        <string name="name" value="神秘之影弩"/>
+      </imgdir>
+      <imgdir name="1462999">
+        <string name="name" value="伪*幽天弩"/>
+      </imgdir>
+      <imgdir name="1472275">
+        <string name="name" value="创世之光 - 极限拳套"/>
+      </imgdir>
+      <imgdir name="1472999">
+        <string name="name" value="伪*逸天影"/>
+      </imgdir>
+      <imgdir name="1482232">
+        <string name="name" value="创世之光 - 噩梦指节"/>
+      </imgdir>
+      <imgdir name="1482234">
+        <string name="name" value="神秘之影蛇吻"/>
+      </imgdir>
+      <imgdir name="1482999">
+        <string name="name" value="伪*遮天手"/>
+      </imgdir>
+      <imgdir name="1492245">
+        <string name="name" value="创世之光 - 纳碎"/>
+      </imgdir>
+      <imgdir name="1492247">
+        <string name="name" value="神秘之影手铳"/>
+      </imgdir>
+      <imgdir name="1492999">
+        <string name="name" value="伪*混天铳"/>
+      </imgdir>
+      <imgdir name="1502000">
+        <string name="name" value="铲子"/>
+      </imgdir>
+      <imgdir name="1502001">
+        <string name="name" value="耙子"/>
+      </imgdir>
+      <imgdir name="1502002">
+        <string name="name" value="黄金铲"/>
+      </imgdir>
+      <imgdir name="1502003">
+        <string name="name" value="斯塔切的黄金铲"/>
+      </imgdir>
+      <imgdir name="1502004">
+        <string name="name" value="轻质耙子"/>
+      </imgdir>
+      <imgdir name="1502005">
+        <string name="name" value="轻捷耙子"/>
+      </imgdir>
+      <imgdir name="1502006">
+        <string name="name" value="专属黄金铲"/>
+      </imgdir>
+      <imgdir name="1502007">
+        <string name="name" value="斯塔切的黄金铲"/>
+      </imgdir>
+      <imgdir name="1502008">
+        <string name="name" value="特殊黄金铲"/>
+      </imgdir>
+      <imgdir name="1502009">
+        <string name="name" value="皇帝的高级黄金铲"/>
+      </imgdir>
+      <imgdir name="1502011">
+        <string name="name" value="黄金铲"/>
+      </imgdir>
+      <imgdir name="1512000">
+        <string name="name" value="十字镐"/>
+      </imgdir>
+      <imgdir name="1512001">
+        <string name="name" value="扳手。"/>
+      </imgdir>
+      <imgdir name="1512002">
+        <string name="name" value="黄金十字镐"/>
+      </imgdir>
+      <imgdir name="1512003">
+        <string name="name" value="诺布的黄金十字镐"/>
+      </imgdir>
+      <imgdir name="1512004">
+        <string name="name" value="轻质扳手"/>
+      </imgdir>
+      <imgdir name="1512005">
+        <string name="name" value="轻捷扳手"/>
+      </imgdir>
+      <imgdir name="1512006">
+        <string name="name" value="专属黄金十字镐"/>
+      </imgdir>
+      <imgdir name="1512007">
+        <string name="name" value="诺布的黄金十字镐"/>
+      </imgdir>
+      <imgdir name="1512008">
+        <string name="name" value="特殊黄金十字镐"/>
+      </imgdir>
+      <imgdir name="1512009">
+        <string name="name" value="皇帝的高级黄金锄头"/>
+      </imgdir>
+      <imgdir name="1512011">
+        <string name="name" value="黄金镐"/>
+      </imgdir>
+      <imgdir name="1522000">
+        <string name="name" value="基础双弩枪"/>
+      </imgdir>
+      <imgdir name="1522001">
+        <string name="name" value="轻双弩枪"/>
+      </imgdir>
+      <imgdir name="1522002">
+        <string name="name" value="精灵双弩枪"/>
+      </imgdir>
+      <imgdir name="1522003">
+        <string name="name" value="自然藤蔓"/>
+      </imgdir>
+      <imgdir name="1522004">
+        <string name="name" value="双翼弩枪"/>
+      </imgdir>
+      <imgdir name="1522005">
+        <string name="name" value="傲气凌世"/>
+      </imgdir>
+      <imgdir name="1522006">
+        <string name="name" value="银色弩枪"/>
+      </imgdir>
+      <imgdir name="1522007">
+        <string name="name" value="致命杀戮"/>
+      </imgdir>
+      <imgdir name="1522008">
+        <string name="name" value="月华荣耀"/>
+      </imgdir>
+      <imgdir name="1522009">
+        <string name="name" value="魔灵之翼"/>
+      </imgdir>
+      <imgdir name="1522010">
+        <string name="name" value="仙女弩"/>
+      </imgdir>
+      <imgdir name="1522011">
+        <string name="name" value="海神弩"/>
+      </imgdir>
+      <imgdir name="1522012">
+        <string name="name" value="飞燕弩枪"/>
+      </imgdir>
+      <imgdir name="1522013">
+        <string name="name" value="翻天弩"/>
+      </imgdir>
+      <imgdir name="1522014">
+        <string name="name" value="金龙弩枪"/>
+      </imgdir>
+      <imgdir name="1522015">
+        <string name="name" value="永恒鲜花弩枪"/>
+      </imgdir>
+      <imgdir name="1522016">
+        <string name="name" value="重生鲜花弩枪"/>
+      </imgdir>
+      <imgdir name="1522017">
+        <string name="name" value="史诗血腥双弩枪"/>
+      </imgdir>
+      <imgdir name="1522018">
+        <string name="name" value="龙翼巨弩枪"/>
+      </imgdir>
+      <imgdir name="1522019">
+        <string name="name" value="帕克斯班·雷昂双弩枪"/>
+      </imgdir>
+      <imgdir name="1522020">
+        <string name="name" value="深渊鲜花弩枪"/>
+      </imgdir>
+      <imgdir name="1522021">
+        <string name="name" value="无双鲜花弩枪"/>
+      </imgdir>
+      <imgdir name="1522022">
+        <string name="name" value="塞林班·雷昂双弩枪"/>
+      </imgdir>
+      <imgdir name="1522023">
+        <string name="name" value="神龙翻天弩"/>
+      </imgdir>
+      <imgdir name="1522024">
+        <string name="name" value="传说仙女弩"/>
+      </imgdir>
+      <imgdir name="1522025">
+        <string name="name" value="传说海神弩"/>
+      </imgdir>
+      <imgdir name="1522026">
+        <string name="name" value="传说飞燕弩枪"/>
+      </imgdir>
+      <imgdir name="1522027">
+        <string name="name" value="传说金龙弩枪"/>
+      </imgdir>
+      <imgdir name="1522028">
+        <string name="name" value="基础双弩枪"/>
+      </imgdir>
+      <imgdir name="1522029">
+        <string name="name" value="轻双弩枪"/>
+      </imgdir>
+      <imgdir name="1522030">
+        <string name="name" value="精灵双弩枪"/>
+      </imgdir>
+      <imgdir name="1522031">
+        <string name="name" value="自然藤蔓"/>
+      </imgdir>
+      <imgdir name="1522032">
+        <string name="name" value="双翼弩枪"/>
+      </imgdir>
+      <imgdir name="1522033">
+        <string name="name" value="傲气凌世"/>
+      </imgdir>
+      <imgdir name="1522034">
+        <string name="name" value="银色弩枪"/>
+      </imgdir>
+      <imgdir name="1522035">
+        <string name="name" value="致命杀戮"/>
+      </imgdir>
+      <imgdir name="1522036">
+        <string name="name" value="月华荣耀"/>
+      </imgdir>
+      <imgdir name="1522037">
+        <string name="name" value="魔灵之翼"/>
+      </imgdir>
+      <imgdir name="1522038">
+        <string name="name" value="基础双弩枪"/>
+      </imgdir>
+      <imgdir name="1522039">
+        <string name="name" value="双翼弩枪"/>
+      </imgdir>
+      <imgdir name="1522040">
+        <string name="name" value="致命杀戮"/>
+      </imgdir>
+      <imgdir name="1522041">
+        <string name="name" value="月华荣耀"/>
+      </imgdir>
+      <imgdir name="1522042">
+        <string name="name" value="魔灵之翼"/>
+      </imgdir>
+      <imgdir name="1522043">
+        <string name="name" value="仙女弩"/>
+      </imgdir>
+      <imgdir name="1522044">
+        <string name="name" value="混沌双翼弩枪"/>
+      </imgdir>
+      <imgdir name="1522045">
+        <string name="name" value="混沌月华荣耀"/>
+      </imgdir>
+      <imgdir name="1522046">
+        <string name="name" value="混沌海神弩"/>
+      </imgdir>
+      <imgdir name="1522047">
+        <string name="name" value="混沌双翼弩枪"/>
+      </imgdir>
+      <imgdir name="1522048">
+        <string name="name" value="混沌月华荣耀"/>
+      </imgdir>
+      <imgdir name="1522049">
+        <string name="name" value="混沌海神弩"/>
+      </imgdir>
+      <imgdir name="1522050">
+        <string name="name" value="企鹅王的傲气凌世"/>
+      </imgdir>
+      <imgdir name="1522051">
+        <string name="name" value="薛西斯的魔灵之翼"/>
+      </imgdir>
+      <imgdir name="1522052">
+        <string name="name" value="蝙蝠怪的仙女弩"/>
+      </imgdir>
+      <imgdir name="1522053">
+        <string name="name" value="蝙蝠怪的海神弩"/>
+      </imgdir>
+      <imgdir name="1522054">
+        <string name="name" value="粉色花边游泳圈"/>
+      </imgdir>
+      <imgdir name="1522055">
+        <string name="name" value="传说冒险岛双弩"/>
+      </imgdir>
+      <imgdir name="1522056">
+        <string name="name" value="帕克斯班·雷昂双弩枪"/>
+      </imgdir>
+      <imgdir name="1522058">
+        <string name="name" value="&lt;正义&gt;魔灵之翼"/>
+      </imgdir>
+      <imgdir name="1522059">
+        <string name="name" value="&lt;正义&gt;仙女弩"/>
+      </imgdir>
+      <imgdir name="1522060">
+        <string name="name" value="&lt;正义&gt;海神弩"/>
+      </imgdir>
+      <imgdir name="1522061">
+        <string name="name" value="&lt;正义&gt;飞燕弩枪"/>
+      </imgdir>
+      <imgdir name="1522062">
+        <string name="name" value="&lt;正义&gt;金龙弩枪"/>
+      </imgdir>
+      <imgdir name="1522063">
+        <string name="name" value="&lt;正义&gt;枫叶双弩枪"/>
+      </imgdir>
+      <imgdir name="1522064">
+        <string name="name" value="君主双弩枪"/>
+      </imgdir>
+      <imgdir name="1522065">
+        <string name="name" value="冒险岛宝石双弩枪"/>
+      </imgdir>
+      <imgdir name="1522066">
+        <string name="name" value="冒险岛铂金双弩枪"/>
+      </imgdir>
+      <imgdir name="1522067">
+        <string name="name" value="死灵法师双弩枪"/>
+      </imgdir>
+      <imgdir name="1522068">
+        <string name="name" value="紫金枫叶双弩枪"/>
+      </imgdir>
+      <imgdir name="1522070">
+        <string name="name" value="金龙弩枪"/>
+      </imgdir>
+      <imgdir name="1522071">
+        <string name="name" value="专属紫金枫叶双弩枪"/>
+      </imgdir>
+      <imgdir name="1522072">
+        <string name="name" value="豪华伊布斯双弩枪"/>
+      </imgdir>
+      <imgdir name="1522073">
+        <string name="name" value="大山祇神的龙闪弓"/>
+      </imgdir>
+      <imgdir name="1522074">
+        <string name="name" value="粉色花边游泳圈"/>
+      </imgdir>
+      <imgdir name="1522078">
+        <string name="name" value="无爱鲜花弩枪"/>
+      </imgdir>
+      <imgdir name="1522079">
+        <string name="name" value="风暴双弩枪"/>
+      </imgdir>
+      <imgdir name="1522080">
+        <string name="name" value="仙女弩"/>
+      </imgdir>
+      <imgdir name="1522081">
+        <string name="name" value="海神弩"/>
+      </imgdir>
+      <imgdir name="1522082">
+        <string name="name" value="混沌双翼短杖"/>
+      </imgdir>
+      <imgdir name="1522083">
+        <string name="name" value="混沌月光弩"/>
+      </imgdir>
+      <imgdir name="1522084">
+        <string name="name" value="混沌海神弩"/>
+      </imgdir>
+      <imgdir name="1522085">
+        <string name="name" value="布莱克缤双弩枪"/>
+      </imgdir>
+      <imgdir name="1522086">
+        <string name="name" value="斯泰拉双弩枪"/>
+      </imgdir>
+      <imgdir name="1522087">
+        <string name="name" value="终极双弩枪"/>
+      </imgdir>
+      <imgdir name="1522088">
+        <string name="name" value="争执仙女弩"/>
+      </imgdir>
+      <imgdir name="1522091">
+        <string name="name" value="皇家双弩枪"/>
+      </imgdir>
+      <imgdir name="1522093">
+        <string name="name" value="妖精争执?仙女弩"/>
+      </imgdir>
+      <imgdir name="1522094">
+        <string name="name" value="法弗纳双风翼弩"/>
+      </imgdir>
+      <imgdir name="1522095">
+        <string name="name" value="真红鹰翼"/>
+      </imgdir>
+      <imgdir name="1522096">
+        <string name="name" value="10周年黑色双翼短杖"/>
+      </imgdir>
+      <imgdir name="1522097">
+        <string name="name" value="10周年白色双翼短杖"/>
+      </imgdir>
+      <imgdir name="1522098">
+        <string name="name" value="10周年白色双翼短杖"/>
+      </imgdir>
+      <imgdir name="1522099">
+        <string name="name" value="混沌药水"/>
+      </imgdir>
+      <imgdir name="1522103">
+        <string name="name" value="巨匠鹰弩枪"/>
+      </imgdir>
+      <imgdir name="1522104">
+        <string name="name" value="幸福白色双翼短杖"/>
+      </imgdir>
+      <imgdir name="1522105">
+        <string name="name" value="革命双翼短杖"/>
+      </imgdir>
+      <imgdir name="1522107">
+        <string name="name" value="先驱者双翼"/>
+      </imgdir>
+      <imgdir name="1522108">
+        <string name="name" value="外星人之双弩枪"/>
+      </imgdir>
+      <imgdir name="1522109">
+        <string name="name" value="粉红游泳圈"/>
+      </imgdir>
+      <imgdir name="1522110">
+        <string name="name" value="特制双翼弩枪"/>
+      </imgdir>
+      <imgdir name="1522111">
+        <string name="name" value="特制月华荣耀"/>
+      </imgdir>
+      <imgdir name="1522112">
+        <string name="name" value="特制海神弩"/>
+      </imgdir>
+      <imgdir name="1522113">
+        <string name="name" value="漩涡双翼短杖"/>
+      </imgdir>
+      <imgdir name="1522114">
+        <string name="name" value="凯梅尔兹双翼短杖"/>
+      </imgdir>
+      <imgdir name="1522118">
+        <string name="name" value="11周年神圣双翼短杖"/>
+      </imgdir>
+      <imgdir name="1522121">
+        <string name="name" value="扎昆泊伊兹尼双弩枪"/>
+      </imgdir>
+      <imgdir name="1522122">
+        <string name="name" value="布希杰尔双弩枪"/>
+      </imgdir>
+      <imgdir name="1522123">
+        <string name="name" value="伽耶汉双弩枪"/>
+      </imgdir>
+      <imgdir name="1522124">
+        <string name="name" value="乌特格鲁德双弩枪"/>
+      </imgdir>
+      <imgdir name="1522125">
+        <string name="name" value="皇家班·雷昂双弩枪"/>
+      </imgdir>
+      <imgdir name="1522138">
+        <string name="name" value="埃苏莱布斯双风翼弩"/>
+      </imgdir>
+      <imgdir name="1522139">
+        <string name="name" value="黑色双翼短杖"/>
+      </imgdir>
+      <imgdir name="1522140">
+        <string name="name" value="冒险岛寻宝双翼弩"/>
+      </imgdir>
+      <imgdir name="1532000">
+        <string name="name" value="新手大炮"/>
+      </imgdir>
+      <imgdir name="1532001">
+        <string name="name" value="平原大炮"/>
+      </imgdir>
+      <imgdir name="1532002">
+        <string name="name" value="钢铁火炮"/>
+      </imgdir>
+      <imgdir name="1532003">
+        <string name="name" value="斯塔伊火炮"/>
+      </imgdir>
+      <imgdir name="1532004">
+        <string name="name" value="阿特莱利"/>
+      </imgdir>
+      <imgdir name="1532005">
+        <string name="name" value="T-泰坦"/>
+      </imgdir>
+      <imgdir name="1532006">
+        <string name="name" value="游侠流浪者"/>
+      </imgdir>
+      <imgdir name="1532007">
+        <string name="name" value="无敌战舰"/>
+      </imgdir>
+      <imgdir name="1532008">
+        <string name="name" value="火焰喷射器"/>
+      </imgdir>
+      <imgdir name="1532009">
+        <string name="name" value="地狱突击"/>
+      </imgdir>
+      <imgdir name="1532010">
+        <string name="name" value="犀牛"/>
+      </imgdir>
+      <imgdir name="1532011">
+        <string name="name" value="阿维罗"/>
+      </imgdir>
+      <imgdir name="1532012">
+        <string name="name" value="克吕索斯"/>
+      </imgdir>
+      <imgdir name="1532013">
+        <string name="name" value="血心火炮"/>
+      </imgdir>
+      <imgdir name="1532014">
+        <string name="name" value="神龙火炮"/>
+      </imgdir>
+      <imgdir name="1532015">
+        <string name="name" value="永恒拯救者"/>
+      </imgdir>
+      <imgdir name="1532016">
+        <string name="name" value="重生拯救者"/>
+      </imgdir>
+      <imgdir name="1532017">
+        <string name="name" value="维帕尔血腥火神炮"/>
+      </imgdir>
+      <imgdir name="1532018">
+        <string name="name" value="鲨齿火焰炮"/>
+      </imgdir>
+      <imgdir name="1532019">
+        <string name="name" value="科拉班·雷昂攻城炮"/>
+      </imgdir>
+      <imgdir name="1532020">
+        <string name="name" value="企鹅王的阿特莱利"/>
+      </imgdir>
+      <imgdir name="1532021">
+        <string name="name" value="薛西斯的地狱突击"/>
+      </imgdir>
+      <imgdir name="1532022">
+        <string name="name" value="蝙蝠怪的犀牛"/>
+      </imgdir>
+      <imgdir name="1532023">
+        <string name="name" value="蝙蝠怪的阿维罗"/>
+      </imgdir>
+      <imgdir name="1532024">
+        <string name="name" value="阿特莱利"/>
+      </imgdir>
+      <imgdir name="1532025">
+        <string name="name" value="无敌战舰"/>
+      </imgdir>
+      <imgdir name="1532026">
+        <string name="name" value="火焰喷射器"/>
+      </imgdir>
+      <imgdir name="1532027">
+        <string name="name" value="地狱突击"/>
+      </imgdir>
+      <imgdir name="1532028">
+        <string name="name" value="犀牛"/>
+      </imgdir>
+      <imgdir name="1532029">
+        <string name="name" value="混沌阿特莱利"/>
+      </imgdir>
+      <imgdir name="1532030">
+        <string name="name" value="混沌火焰喷射器"/>
+      </imgdir>
+      <imgdir name="1532031">
+        <string name="name" value="混沌阿维罗"/>
+      </imgdir>
+      <imgdir name="1532036">
+        <string name="name" value="传说克吕索斯"/>
+      </imgdir>
+      <imgdir name="1532037">
+        <string name="name" value="深渊拯救者"/>
+      </imgdir>
+      <imgdir name="1532038">
+        <string name="name" value="无双拯救者"/>
+      </imgdir>
+      <imgdir name="1532039">
+        <string name="name" value="梅尔班·雷昂攻城炮"/>
+      </imgdir>
+      <imgdir name="1532040">
+        <string name="name" value="神龙血心火炮"/>
+      </imgdir>
+      <imgdir name="1532041">
+        <string name="name" value="传说犀牛"/>
+      </imgdir>
+      <imgdir name="1532042">
+        <string name="name" value="传说阿维罗"/>
+      </imgdir>
+      <imgdir name="1532043">
+        <string name="name" value="传说克吕索斯"/>
+      </imgdir>
+      <imgdir name="1532044">
+        <string name="name" value="传说神龙火炮"/>
+      </imgdir>
+      <imgdir name="1532045">
+        <string name="name" value="新手大炮"/>
+      </imgdir>
+      <imgdir name="1532046">
+        <string name="name" value="平原大炮"/>
+      </imgdir>
+      <imgdir name="1532047">
+        <string name="name" value="钢铁火炮"/>
+      </imgdir>
+      <imgdir name="1532048">
+        <string name="name" value="斯塔伊火炮"/>
+      </imgdir>
+      <imgdir name="1532049">
+        <string name="name" value="阿特莱利"/>
+      </imgdir>
+      <imgdir name="1532050">
+        <string name="name" value="T-泰坦"/>
+      </imgdir>
+      <imgdir name="1532051">
+        <string name="name" value="游侠流浪者"/>
+      </imgdir>
+      <imgdir name="1532052">
+        <string name="name" value="无敌战舰"/>
+      </imgdir>
+      <imgdir name="1532053">
+        <string name="name" value="火焰喷射器"/>
+      </imgdir>
+      <imgdir name="1532054">
+        <string name="name" value="地狱突击"/>
+      </imgdir>
+      <imgdir name="1532055">
+        <string name="name" value="混沌阿特莱利"/>
+      </imgdir>
+      <imgdir name="1532056">
+        <string name="name" value="混沌火焰喷射器"/>
+      </imgdir>
+      <imgdir name="1532057">
+        <string name="name" value="混沌阿维罗"/>
+      </imgdir>
+      <imgdir name="1532058">
+        <string name="name" value="粉色花边游泳圈"/>
+      </imgdir>
+      <imgdir name="1532059">
+        <string name="name" value="传说冒险岛火炮"/>
+      </imgdir>
+      <imgdir name="1532060">
+        <string name="name" value="科拉班·雷昂攻城炮"/>
+      </imgdir>
+      <imgdir name="1532062">
+        <string name="name" value="&lt;正义&gt;地狱突击"/>
+      </imgdir>
+      <imgdir name="1532063">
+        <string name="name" value="&lt;正义&gt;犀牛"/>
+      </imgdir>
+      <imgdir name="1532064">
+        <string name="name" value="&lt;正义&gt;阿维罗"/>
+      </imgdir>
+      <imgdir name="1532065">
+        <string name="name" value="&lt;正义&gt;克吕索斯"/>
+      </imgdir>
+      <imgdir name="1532066">
+        <string name="name" value="&lt;正义&gt;神龙火炮"/>
+      </imgdir>
+      <imgdir name="1532067">
+        <string name="name" value="&lt;正义&gt;枫叶手炮"/>
+      </imgdir>
+      <imgdir name="1532068">
+        <string name="name" value="君主火炮"/>
+      </imgdir>
+      <imgdir name="1532069">
+        <string name="name" value="冒险岛宝石火炮"/>
+      </imgdir>
+      <imgdir name="1532070">
+        <string name="name" value="冒险岛铂金火炮"/>
+      </imgdir>
+      <imgdir name="1532071">
+        <string name="name" value="死灵法师火炮"/>
+      </imgdir>
+      <imgdir name="1532073">
+        <string name="name" value="紫金枫叶手炮"/>
+      </imgdir>
+      <imgdir name="1532074">
+        <string name="name" value="专属紫金枫叶手炮"/>
+      </imgdir>
+      <imgdir name="1532075">
+        <string name="name" value="豪华维帕尔火炮"/>
+      </imgdir>
+      <imgdir name="1532076">
+        <string name="name" value="素盏呜尊的红炎炮"/>
+      </imgdir>
+      <imgdir name="1532077">
+        <string name="name" value="粉色花边游泳圈"/>
+      </imgdir>
+      <imgdir name="1532081">
+        <string name="name" value="无爱救世炮"/>
+      </imgdir>
+      <imgdir name="1532082">
+        <string name="name" value="风暴突击"/>
+      </imgdir>
+      <imgdir name="1532083">
+        <string name="name" value="犀牛"/>
+      </imgdir>
+      <imgdir name="1532084">
+        <string name="name" value="阿维罗"/>
+      </imgdir>
+      <imgdir name="1532085">
+        <string name="name" value="混沌阿特莱利"/>
+      </imgdir>
+      <imgdir name="1532086">
+        <string name="name" value="混沌火焰喷射器"/>
+      </imgdir>
+      <imgdir name="1532087">
+        <string name="name" value="混沌阿维罗"/>
+      </imgdir>
+      <imgdir name="1532088">
+        <string name="name" value="宽厚地狱突击"/>
+      </imgdir>
+      <imgdir name="1532089">
+        <string name="name" value="布莱克缤火炮"/>
+      </imgdir>
+      <imgdir name="1532090">
+        <string name="name" value="斯泰拉手炮"/>
+      </imgdir>
+      <imgdir name="1532091">
+        <string name="name" value="终极突击炮"/>
+      </imgdir>
+      <imgdir name="1532092">
+        <string name="name" value="争执犀牛"/>
+      </imgdir>
+      <imgdir name="1532095">
+        <string name="name" value="皇家君主"/>
+      </imgdir>
+      <imgdir name="1532097">
+        <string name="name" value="妖精争执犀牛"/>
+      </imgdir>
+      <imgdir name="1532098">
+        <string name="name" value="法弗纳荣耀炮"/>
+      </imgdir>
+      <imgdir name="1532099">
+        <string name="name" value="真红崩溃"/>
+      </imgdir>
+      <imgdir name="1532100">
+        <string name="name" value="10周年黑色手炮"/>
+      </imgdir>
+      <imgdir name="1532101">
+        <string name="name" value="10周年白色手炮"/>
+      </imgdir>
+      <imgdir name="1532102">
+        <string name="name" value="10周年白色手炮"/>
+      </imgdir>
+      <imgdir name="1532106">
+        <string name="name" value="巨匠火炮"/>
+      </imgdir>
+      <imgdir name="1532107">
+        <string name="name" value="幸福白色手炮"/>
+      </imgdir>
+      <imgdir name="1532109">
+        <string name="name" value="革命手炮"/>
+      </imgdir>
+      <imgdir name="1532111">
+        <string name="name" value="先驱者手炮"/>
+      </imgdir>
+      <imgdir name="1532112">
+        <string name="name" value="红色手炮"/>
+      </imgdir>
+      <imgdir name="1532113">
+        <string name="name" value="外星人之手炮"/>
+      </imgdir>
+      <imgdir name="1532114">
+        <string name="name" value="粉红游泳圈"/>
+      </imgdir>
+      <imgdir name="1532115">
+        <string name="name" value="特制阿特莱利"/>
+      </imgdir>
+      <imgdir name="1532116">
+        <string name="name" value="特制火焰喷射器"/>
+      </imgdir>
+      <imgdir name="1532117">
+        <string name="name" value="特制阿维罗"/>
+      </imgdir>
+      <imgdir name="1532118">
+        <string name="name" value="漩涡手炮"/>
+      </imgdir>
+      <imgdir name="1532119">
+        <string name="name" value="凯梅尔兹手炮"/>
+      </imgdir>
+      <imgdir name="1532124">
+        <string name="name" value="11周年神圣大炮"/>
+      </imgdir>
+      <imgdir name="1532127">
+        <string name="name" value="扎昆泊伊兹尼手炮"/>
+      </imgdir>
+      <imgdir name="1532128">
+        <string name="name" value="布希杰尔手炮"/>
+      </imgdir>
+      <imgdir name="1532129">
+        <string name="name" value="伽耶汉攻城炮"/>
+      </imgdir>
+      <imgdir name="1532130">
+        <string name="name" value="乌特格鲁德攻城炮"/>
+      </imgdir>
+      <imgdir name="1532131">
+        <string name="name" value="皇家班·雷昂攻城炮"/>
+      </imgdir>
+      <imgdir name="1532144">
+        <string name="name" value="埃苏莱布斯荣耀炮"/>
+      </imgdir>
+      <imgdir name="1532145">
+        <string name="name" value="黑色手炮"/>
+      </imgdir>
+      <imgdir name="1532146">
+        <string name="name" value="冒险岛寻宝火炮"/>
+      </imgdir>
+      <imgdir name="1542000">
+        <string name="name" value="铁刀"/>
+      </imgdir>
+      <imgdir name="1542001">
+        <string name="name" value="铁钢刀"/>
+      </imgdir>
+      <imgdir name="1542002">
+        <string name="name" value="虎彻"/>
+      </imgdir>
+      <imgdir name="1542003">
+        <string name="name" value="居合刀"/>
+      </imgdir>
+      <imgdir name="1542004">
+        <string name="name" value="虎彻真打"/>
+      </imgdir>
+      <imgdir name="1542005">
+        <string name="name" value="砂尘"/>
+      </imgdir>
+      <imgdir name="1542006">
+        <string name="name" value="紫电"/>
+      </imgdir>
+      <imgdir name="1542007">
+        <string name="name" value="裂风丸"/>
+      </imgdir>
+      <imgdir name="1542008">
+        <string name="name" value="青电真打"/>
+      </imgdir>
+      <imgdir name="1542009">
+        <string name="name" value="金刚刀"/>
+      </imgdir>
+      <imgdir name="1542010">
+        <string name="name" value="凤凰丸"/>
+      </imgdir>
+      <imgdir name="1542011">
+        <string name="name" value="斩霞之刀"/>
+      </imgdir>
+      <imgdir name="1542012">
+        <string name="name" value="逆转 名刀开天辟地"/>
+      </imgdir>
+      <imgdir name="1542013">
+        <string name="name" value="时间跳跃 名刀开天辟地"/>
+      </imgdir>
+      <imgdir name="1542014">
+        <string name="name" value="麦克斯班·雷昂 名刀鬼切"/>
+      </imgdir>
+      <imgdir name="1542015">
+        <string name="name" value="狮心 狮子王丸"/>
+      </imgdir>
+      <imgdir name="1542016">
+        <string name="name" value="阿加雷斯血色猩红 魔刀宗纲"/>
+      </imgdir>
+      <imgdir name="1542017">
+        <string name="name" value="企鹅国王的虎彻"/>
+      </imgdir>
+      <imgdir name="1542018">
+        <string name="name" value="薛西斯的紫电"/>
+      </imgdir>
+      <imgdir name="1542019">
+        <string name="name" value="巴洛克的裂风丸"/>
+      </imgdir>
+      <imgdir name="1542020">
+        <string name="name" value="巴洛克的青电真打"/>
+      </imgdir>
+      <imgdir name="1542021">
+        <string name="name" value="虎彻"/>
+      </imgdir>
+      <imgdir name="1542022">
+        <string name="name" value="虎彻真打"/>
+      </imgdir>
+      <imgdir name="1542023">
+        <string name="name" value="砂尘"/>
+      </imgdir>
+      <imgdir name="1542024">
+        <string name="name" value="紫电"/>
+      </imgdir>
+      <imgdir name="1542025">
+        <string name="name" value="裂风丸"/>
+      </imgdir>
+      <imgdir name="1542026">
+        <string name="name" value="混沌 虎彻"/>
+      </imgdir>
+      <imgdir name="1542027">
+        <string name="name" value="混沌 砂尘"/>
+      </imgdir>
+      <imgdir name="1542028">
+        <string name="name" value="混沌 青电真打"/>
+      </imgdir>
+      <imgdir name="1542033">
+        <string name="name" value="深渊 名刀开天辟地"/>
+      </imgdir>
+      <imgdir name="1542034">
+        <string name="name" value="无双 名刀开天辟地"/>
+      </imgdir>
+      <imgdir name="1542035">
+        <string name="name" value="维克特班·雷昂 名刀鬼切"/>
+      </imgdir>
+      <imgdir name="1542036">
+        <string name="name" value="混沌 虎彻"/>
+      </imgdir>
+      <imgdir name="1542037">
+        <string name="name" value="混沌 砂尘"/>
+      </imgdir>
+      <imgdir name="1542038">
+        <string name="name" value="混沌 青电真打"/>
+      </imgdir>
+      <imgdir name="1542039">
+        <string name="name" value="光辉熔岩炎之刀"/>
+      </imgdir>
+      <imgdir name="1542040">
+        <string name="name" value="死灵死绝刀"/>
+      </imgdir>
+      <imgdir name="1542044">
+        <string name="name" value="斩霞之刀"/>
+      </imgdir>
+      <imgdir name="1542045">
+        <string name="name" value="天照的村正"/>
+      </imgdir>
+      <imgdir name="1542046">
+        <string name="name" value="龙之拉必斯拉 龙神丸"/>
+      </imgdir>
+      <imgdir name="1542047">
+        <string name="name" value="拉必斯拉 龙神丸"/>
+      </imgdir>
+      <imgdir name="1542048">
+        <string name="name" value="铁刀"/>
+      </imgdir>
+      <imgdir name="1542049">
+        <string name="name" value="铁刀"/>
+      </imgdir>
+      <imgdir name="1542050">
+        <string name="name" value="铁钢刀"/>
+      </imgdir>
+      <imgdir name="1542051">
+        <string name="name" value="虎彻"/>
+      </imgdir>
+      <imgdir name="1542052">
+        <string name="name" value="居合刀"/>
+      </imgdir>
+      <imgdir name="1542053">
+        <string name="name" value="虎彻真打"/>
+      </imgdir>
+      <imgdir name="1542054">
+        <string name="name" value="砂尘"/>
+      </imgdir>
+      <imgdir name="1542055">
+        <string name="name" value="紫电"/>
+      </imgdir>
+      <imgdir name="1542056">
+        <string name="name" value="凤凰丸"/>
+      </imgdir>
+      <imgdir name="1542057">
+        <string name="name" value="逆转 名刀开天辟地"/>
+      </imgdir>
+      <imgdir name="1542058">
+        <string name="name" value="紫金枫叶刀"/>
+      </imgdir>
+      <imgdir name="1542059">
+        <string name="name" value="专属紫金枫叶刀"/>
+      </imgdir>
+      <imgdir name="1542060">
+        <string name="name" value="无爱 名刀开天辟地"/>
+      </imgdir>
+      <imgdir name="1542061">
+        <string name="name" value="暴风乌丸"/>
+      </imgdir>
+      <imgdir name="1542063">
+        <string name="name" value="法弗纳皇刀正宗"/>
+      </imgdir>
+      <imgdir name="1542065">
+        <string name="name" value="终极铁刀"/>
+      </imgdir>
+      <imgdir name="1542066">
+        <string name="name" value="火花凤凰丸"/>
+      </imgdir>
+      <imgdir name="1542069">
+        <string name="name" value="10周年的白夜之刀"/>
+      </imgdir>
+      <imgdir name="1542070">
+        <string name="name" value="10周年的暗夜之刀"/>
+      </imgdir>
+      <imgdir name="1542071">
+        <string name="name" value="绯红之刀"/>
+      </imgdir>
+      <imgdir name="1542072">
+        <string name="name" value="漩涡武士之剑"/>
+      </imgdir>
+      <imgdir name="1542073">
+        <string name="name" value="凯梅尔兹武士之剑"/>
+      </imgdir>
+      <imgdir name="1542074">
+        <string name="name" value="革命刀"/>
+      </imgdir>
+      <imgdir name="1542075">
+        <string name="name" value="巨匠武士刀"/>
+      </imgdir>
+      <imgdir name="1542084">
+        <string name="name" value="狮子魂魄&lt;刀&gt;"/>
+      </imgdir>
+      <imgdir name="1542098">
+        <string name="name" value="扎昆的毒刀"/>
+      </imgdir>
+      <imgdir name="1542099">
+        <string name="name" value="布雷泽尔之刀"/>
+      </imgdir>
+      <imgdir name="1542100">
+        <string name="name" value="宰辛得之刀"/>
+      </imgdir>
+      <imgdir name="1542101">
+        <string name="name" value="乌特加特之刀"/>
+      </imgdir>
+      <imgdir name="1542102">
+        <string name="name" value="皇家班·雷昂之刀"/>
+      </imgdir>
+      <imgdir name="1542107">
+        <string name="name" value="11周年武士刀"/>
+      </imgdir>
+      <imgdir name="1542108">
+        <string name="name" value="埃苏莱布斯武士刀"/>
+      </imgdir>
+      <imgdir name="1542113">
+        <string name="name" value="黑色之刀"/>
+      </imgdir>
+      <imgdir name="1542114">
+        <string name="name" value="黑色深寒刀"/>
+      </imgdir>
+      <imgdir name="1552000">
+        <string name="name" value="铁扇"/>
+      </imgdir>
+      <imgdir name="1552001">
+        <string name="name" value="铁钢扇"/>
+      </imgdir>
+      <imgdir name="1552002">
+        <string name="name" value="三纹扇"/>
+      </imgdir>
+      <imgdir name="1552003">
+        <string name="name" value="鹤之扇"/>
+      </imgdir>
+      <imgdir name="1552004">
+        <string name="name" value="紫纹橙扇"/>
+      </imgdir>
+      <imgdir name="1552005">
+        <string name="name" value="爽苍扇"/>
+      </imgdir>
+      <imgdir name="1552006">
+        <string name="name" value="朱猫扇"/>
+      </imgdir>
+      <imgdir name="1552007">
+        <string name="name" value="龟之扇"/>
+      </imgdir>
+      <imgdir name="1552008">
+        <string name="name" value="桃华扇"/>
+      </imgdir>
+      <imgdir name="1552009">
+        <string name="name" value="苍天流丽"/>
+      </imgdir>
+      <imgdir name="1552010">
+        <string name="name" value="紫蝶扇"/>
+      </imgdir>
+      <imgdir name="1552011">
+        <string name="name" value="雪华扇"/>
+      </imgdir>
+      <imgdir name="1552012">
+        <string name="name" value="逆转 翠星扇"/>
+      </imgdir>
+      <imgdir name="1552013">
+        <string name="name" value="时间跳跃 翠星扇"/>
+      </imgdir>
+      <imgdir name="1552014">
+        <string name="name" value="阿尔玛班·雷昂 彩扇鬼伏"/>
+      </imgdir>
+      <imgdir name="1552015">
+        <string name="name" value="龙鳞 狮子王扇"/>
+      </imgdir>
+      <imgdir name="1552016">
+        <string name="name" value="艾里格斯血色猩红 降魔之扇"/>
+      </imgdir>
+      <imgdir name="1552017">
+        <string name="name" value="企鹅国王的三纹扇"/>
+      </imgdir>
+      <imgdir name="1552018">
+        <string name="name" value="薛西斯的朱猫扇"/>
+      </imgdir>
+      <imgdir name="1552019">
+        <string name="name" value="巴洛克的龟之扇"/>
+      </imgdir>
+      <imgdir name="1552020">
+        <string name="name" value="巴洛克的桃华扇"/>
+      </imgdir>
+      <imgdir name="1552022">
+        <string name="name" value="紫纹橙扇"/>
+      </imgdir>
+      <imgdir name="1552023">
+        <string name="name" value="爽苍扇"/>
+      </imgdir>
+      <imgdir name="1552025">
+        <string name="name" value="龟之扇"/>
+      </imgdir>
+      <imgdir name="1552026">
+        <string name="name" value="混沌 三纹扇"/>
+      </imgdir>
+      <imgdir name="1552027">
+        <string name="name" value="混沌 爽苍扇"/>
+      </imgdir>
+      <imgdir name="1552028">
+        <string name="name" value="混沌 桃华扇"/>
+      </imgdir>
+      <imgdir name="1552033">
+        <string name="name" value="深渊 翠星扇"/>
+      </imgdir>
+      <imgdir name="1552034">
+        <string name="name" value="无双 翠星扇"/>
+      </imgdir>
+      <imgdir name="1552035">
+        <string name="name" value="赫克斯班·雷昂 彩扇鬼伏"/>
+      </imgdir>
+      <imgdir name="1552036">
+        <string name="name" value="混沌 三纹扇"/>
+      </imgdir>
+      <imgdir name="1552037">
+        <string name="name" value="混沌 爽苍扇"/>
+      </imgdir>
+      <imgdir name="1552038">
+        <string name="name" value="混沌 桃华扇"/>
+      </imgdir>
+      <imgdir name="1552039">
+        <string name="name" value="光辉雪吹雪的降魔之扇"/>
+      </imgdir>
+      <imgdir name="1552044">
+        <string name="name" value="雪华扇"/>
+      </imgdir>
+      <imgdir name="1552045">
+        <string name="name" value="天钿女命的赤花蝶扇"/>
+      </imgdir>
+      <imgdir name="1552046">
+        <string name="name" value="龙之龙神扇"/>
+      </imgdir>
+      <imgdir name="1552047">
+        <string name="name" value="龙神扇"/>
+      </imgdir>
+      <imgdir name="1552048">
+        <string name="name" value="铁扇"/>
+      </imgdir>
+      <imgdir name="1552049">
+        <string name="name" value="铁扇"/>
+      </imgdir>
+      <imgdir name="1552050">
+        <string name="name" value="铁钢扇"/>
+      </imgdir>
+      <imgdir name="1552051">
+        <string name="name" value="三纹扇"/>
+      </imgdir>
+      <imgdir name="1552052">
+        <string name="name" value="鹤之扇"/>
+      </imgdir>
+      <imgdir name="1552053">
+        <string name="name" value="紫纹橙扇"/>
+      </imgdir>
+      <imgdir name="1552054">
+        <string name="name" value="爽苍扇"/>
+      </imgdir>
+      <imgdir name="1552055">
+        <string name="name" value="朱猫扇"/>
+      </imgdir>
+      <imgdir name="1552056">
+        <string name="name" value="紫蝶扇"/>
+      </imgdir>
+      <imgdir name="1552057">
+        <string name="name" value="逆转 翠星扇"/>
+      </imgdir>
+      <imgdir name="1552058">
+        <string name="name" value="紫金枫叶扇子"/>
+      </imgdir>
+      <imgdir name="1552059">
+        <string name="name" value="专属紫金枫叶扇子"/>
+      </imgdir>
+      <imgdir name="1552060">
+        <string name="name" value="无爱 翠星扇"/>
+      </imgdir>
+      <imgdir name="1552061">
+        <string name="name" value="暴风岚翠扇"/>
+      </imgdir>
+      <imgdir name="1552063">
+        <string name="name" value="法弗纳煌扇蓝姬"/>
+      </imgdir>
+      <imgdir name="1552065">
+        <string name="name" value="终极铁扇"/>
+      </imgdir>
+      <imgdir name="1552066">
+        <string name="name" value="火花紫蝶扇"/>
+      </imgdir>
+      <imgdir name="1552069">
+        <string name="name" value="10周年的白夜之扇"/>
+      </imgdir>
+      <imgdir name="1552070">
+        <string name="name" value="10周年的暗夜之扇"/>
+      </imgdir>
+      <imgdir name="1552071">
+        <string name="name" value="绯红之扇"/>
+      </imgdir>
+      <imgdir name="1552072">
+        <string name="name" value="漩涡之风"/>
+      </imgdir>
+      <imgdir name="1552073">
+        <string name="name" value="凯梅尔兹之风"/>
+      </imgdir>
+      <imgdir name="1552074">
+        <string name="name" value="革命扇"/>
+      </imgdir>
+      <imgdir name="1552075">
+        <string name="name" value="巨匠扇"/>
+      </imgdir>
+      <imgdir name="1552084">
+        <string name="name" value="妖蝶姬之花扇"/>
+      </imgdir>
+      <imgdir name="1552085">
+        <string name="name" value="狮子魂魄&lt;扇&gt;"/>
+      </imgdir>
+      <imgdir name="1552099">
+        <string name="name" value="扎昆的毒扇"/>
+      </imgdir>
+      <imgdir name="1552100">
+        <string name="name" value="布雷泽尔之扇"/>
+      </imgdir>
+      <imgdir name="1552101">
+        <string name="name" value="宰辛得之扇"/>
+      </imgdir>
+      <imgdir name="1552102">
+        <string name="name" value="乌特加特之扇"/>
+      </imgdir>
+      <imgdir name="1552103">
+        <string name="name" value="皇家班·雷昂之扇"/>
+      </imgdir>
+      <imgdir name="1552104">
+        <string name="name" value="死灵死花扇"/>
+      </imgdir>
+      <imgdir name="1552109">
+        <string name="name" value="11周年扇子"/>
+      </imgdir>
+      <imgdir name="1552110">
+        <string name="name" value="埃苏莱布斯扇子"/>
+      </imgdir>
+      <imgdir name="1552115">
+        <string name="name" value="黑色之扇"/>
+      </imgdir>
+      <imgdir name="1552116">
+        <string name="name" value="黑色冰心扇"/>
+      </imgdir>
+      <imgdir name="1602000">
+        <string name="name" value="战士第一转技能效果14天"/>
+      </imgdir>
+      <imgdir name="1602001">
+        <string name="name" value="魔法师第一转技能效果14天"/>
+      </imgdir>
+      <imgdir name="1602002">
+        <string name="name" value="弓箭手第一转技能效果14天"/>
+      </imgdir>
+      <imgdir name="1602003">
+        <string name="name" value="飞侠第一转技能效果14天"/>
+      </imgdir>
+      <imgdir name="1602004">
+        <string name="name" value="战士第一/二转技能效果"/>
+      </imgdir>
+      <imgdir name="1602005">
+        <string name="name" value="魔法师第一/二转技能效果"/>
+      </imgdir>
+      <imgdir name="1602006">
+        <string name="name" value="弓箭手第一/二转技能效果"/>
+      </imgdir>
+      <imgdir name="1602007">
+        <string name="name" value="飞侠第一/二转技能效果"/>
+      </imgdir>
+      <imgdir name="1690000">
+        <string name="name" value="10级武器"/>
+      </imgdir>
+      <imgdir name="1690001">
+        <string name="name" value="20级武器"/>
+      </imgdir>
+      <imgdir name="1690002">
+        <string name="name" value="30级武器"/>
+      </imgdir>
+      <imgdir name="1690003">
+        <string name="name" value="40级武器"/>
+      </imgdir>
+      <imgdir name="1690004">
+        <string name="name" value="50级武器"/>
+      </imgdir>
+      <imgdir name="1690005">
+        <string name="name" value="60级武器"/>
+      </imgdir>
+      <imgdir name="1690006">
+        <string name="name" value="70级武器"/>
+      </imgdir>
+      <imgdir name="1690007">
+        <string name="name" value="80级武器"/>
+      </imgdir>
+      <imgdir name="1690008">
+        <string name="name" value="90级武器"/>
+      </imgdir>
+      <imgdir name="1690009">
+        <string name="name" value="100级武器"/>
+      </imgdir>
+      <imgdir name="1690010">
+        <string name="name" value="110级武器"/>
+      </imgdir>
+      <imgdir name="1690011">
+        <string name="name" value="120级武器道具"/>
+      </imgdir>
+      <imgdir name="1690012">
+        <string name="name" value="130级武器道具"/>
+      </imgdir>
+      <imgdir name="1690013">
+        <string name="name" value="140级武器道具"/>
+      </imgdir>
+      <imgdir name="1690014">
+        <string name="name" value="等级武器道具"/>
+      </imgdir>
+      <imgdir name="1690100">
+        <string name="name" value="10级防具"/>
+      </imgdir>
+      <imgdir name="1690101">
+        <string name="name" value="20级防具"/>
+      </imgdir>
+      <imgdir name="1690102">
+        <string name="name" value="30级防具"/>
+      </imgdir>
+      <imgdir name="1690103">
+        <string name="name" value="40级防具"/>
+      </imgdir>
+      <imgdir name="1690104">
+        <string name="name" value="50级防具"/>
+      </imgdir>
+      <imgdir name="1690105">
+        <string name="name" value="60级防具"/>
+      </imgdir>
+      <imgdir name="1690106">
+        <string name="name" value="70级防具"/>
+      </imgdir>
+      <imgdir name="1690107">
+        <string name="name" value="80级防具"/>
+      </imgdir>
+      <imgdir name="1690108">
+        <string name="name" value="90级防具"/>
+      </imgdir>
+      <imgdir name="1690109">
+        <string name="name" value="100级防具"/>
+      </imgdir>
+      <imgdir name="1690110">
+        <string name="name" value="110级防具"/>
+      </imgdir>
+      <imgdir name="1690111">
+        <string name="name" value="120级防具"/>
+      </imgdir>
+      <imgdir name="1690112">
+        <string name="name" value="130级防具"/>
+      </imgdir>
+      <imgdir name="1690113">
+        <string name="name" value="140级防具"/>
+      </imgdir>
+      <imgdir name="1690114">
+        <string name="name" value="等级防具"/>
+      </imgdir>
+      <imgdir name="1702351">
+        <string name="name" value="白熊滚球"/>
+      </imgdir>
+      <imgdir name="1702370">
+        <string name="name" value="酷夏鲨鱼武器"/>
+      </imgdir>
+      <imgdir name="1702404">
+        <string name="name" value="玛芬钝器"/>
+      </imgdir>
+      <imgdir name="1702440">
+        <string name="name" value="作梦的糖果枕头"/>
+      </imgdir>
+      <imgdir name="1702462">
+        <string name="name" value="彩蝶缤纷(女)"/>
+      </imgdir>
+      <imgdir name="1702484">
+        <string name="name" value="彩虹冰棒"/>
+      </imgdir>
+      <imgdir name="1702493">
+        <string name="name" value="黑暗之槌"/>
+      </imgdir>
+      <imgdir name="1702494">
+        <string name="name" value="月牙之刃"/>
+      </imgdir>
+      <imgdir name="1702495">
+        <string name="name" value="真黑暗之槌"/>
+      </imgdir>
+      <imgdir name="1702496">
+        <string name="name" value="真月牙之刃"/>
+      </imgdir>
+      <imgdir name="1702498">
+        <string name="name" value="彩红小飞马"/>
+      </imgdir>
+      <imgdir name="1702515">
+        <string name="name" value="明星麦克风"/>
+      </imgdir>
+      <imgdir name="1702532">
+        <string name="name" value="散花羽扇"/>
+      </imgdir>
+      <imgdir name="1702537">
+        <string name="name" value="彩虹武器"/>
+      </imgdir>
+      <imgdir name="1702542">
+        <string name="name" value="个人专属麦"/>
+      </imgdir>
+      <imgdir name="1702543">
+        <string name="name" value="热情挥棒"/>
+      </imgdir>
+      <imgdir name="1702546">
+        <string name="name" value="最喜欢鲔鱼"/>
+      </imgdir>
+      <imgdir name="1702552">
+        <string name="name" value="草莓蛋糕叉子"/>
+      </imgdir>
+      <imgdir name="1702563">
+        <string name="name" value="觉醒刀片"/>
+      </imgdir>
+      <imgdir name="1702568">
+        <string name="name" value="新星键盘"/>
+      </imgdir>
+      <imgdir name="1702569">
+        <string name="name" value="巧克力搅拌棒"/>
+      </imgdir>
+      <imgdir name="1702572">
+        <string name="name" value="红玫瑰阳伞"/>
+      </imgdir>
+      <imgdir name="1702573">
+        <string name="name" value="软绵绵雪兔"/>
+      </imgdir>
+      <imgdir name="1702592">
+        <string name="name" value="死亡收割者"/>
+      </imgdir>
+      <imgdir name="1702618">
+        <string name="name" value="强化闪耀音乐葱"/>
+      </imgdir>
+      <imgdir name="1702661">
+        <string name="name" value="黄金平底锅"/>
+      </imgdir>
+      <imgdir name="1702662">
+        <string name="name" value="银勺子"/>
+      </imgdir>
+      <imgdir name="1702663">
+        <string name="name" value="黄金煎锅"/>
+      </imgdir>
+      <imgdir name="1702670">
+        <string name="name" value="不可思议的骰子"/>
+      </imgdir>
+      <imgdir name="1702674">
+        <string name="name" value="甜蜜叉子蛋糕"/>
+      </imgdir>
+      <imgdir name="1702683">
+        <string name="name" value="盛开花朵"/>
+      </imgdir>
+      <imgdir name="1702700">
+        <string name="name" value="1702700"/>
+      </imgdir>
+      <imgdir name="1702730">
+        <string name="name" value="亲爱冬天黑头帽"/>
+      </imgdir>
+      <imgdir name="1702741">
+        <string name="name" value="粉红草莓绷绷"/>
+      </imgdir>
+      <imgdir name="1702754">
+        <string name="name" value="拉契尔恩花星棒"/>
+      </imgdir>
+      <imgdir name="1702762">
+        <string name="name" value="小熊掌棒棒糖"/>
+      </imgdir>
+      <imgdir name="1702763">
+        <string name="name" value="血腥童话"/>
+      </imgdir>
+      <imgdir name="1702870">
+        <string name="name" value="清心银铃"/>
+      </imgdir>
+      <imgdir name="1702871">
+        <string name="name" value="可爱学霸笔记"/>
+      </imgdir>
+      <imgdir name="1702872">
+        <string name="name" value="豆鸡"/>
+      </imgdir>
+      <imgdir name="1702876">
+        <string name="name" value="死灵鞭"/>
+      </imgdir>
+      <imgdir name="1702877">
+        <string name="name" value="无影短刀"/>
+      </imgdir>
+      <imgdir name="1702880">
+        <string name="name" value="死神之翼"/>
+      </imgdir>
+      <imgdir name="1702881">
+        <string name="name" value="皇冠健身哑铃"/>
+      </imgdir>
+      <imgdir name="1702882">
+        <string name="name" value="雪花糖"/>
+      </imgdir>
+      <imgdir name="1702887">
+        <string name="name" value="圣洁茶花下午茶"/>
+      </imgdir>
+      <imgdir name="1702888">
+        <string name="name" value="梦之兔兔的武器"/>
+      </imgdir>
+      <imgdir name="1702889">
+        <string name="name" value="小熊铃"/>
+      </imgdir>
+      <imgdir name="1702893">
+        <string name="name" value="温莉出动"/>
+      </imgdir>
+      <imgdir name="1702894">
+        <string name="name" value="可妮兔甜筒冰淇淋"/>
+      </imgdir>
+      <imgdir name="1702895">
+        <string name="name" value="奔跑小猪"/>
+      </imgdir>
+      <imgdir name="1702896">
+        <string name="name" value="蛙里奥的叶子"/>
+      </imgdir>
+      <imgdir name="1702897">
+        <string name="name" value="莎莉滑板"/>
+      </imgdir>
+      <imgdir name="1702898">
+        <string name="name" value="可妮兔好开心！"/>
+      </imgdir>
+      <imgdir name="1702899">
+        <string name="name" value="你好爱德华！"/>
+      </imgdir>
+      <imgdir name="1702900">
+        <string name="name" value="蓝色夕阳之剑"/>
+      </imgdir>
+      <imgdir name="1702901">
+        <string name="name" value="水晶指挥棒"/>
+      </imgdir>
+      <imgdir name="1702902">
+        <string name="name" value="星际权杖"/>
+      </imgdir>
+      <imgdir name="1702903">
+        <string name="name" value="彩虹星星棒"/>
+      </imgdir>
+      <imgdir name="1702904">
+        <string name="name" value="暗夜怪盗霓虹手杖"/>
+      </imgdir>
+      <imgdir name="1702905">
+        <string name="name" value="盛满愿望的单肩背包"/>
+      </imgdir>
+      <imgdir name="1702906">
+        <string name="name" value="被诅咒的弓"/>
+      </imgdir>
+      <imgdir name="1702907">
+        <string name="name" value="淬火三叉戟"/>
+      </imgdir>
+      <imgdir name="1702908">
+        <string name="name" value="粉春魔力棒"/>
+      </imgdir>
+      <imgdir name="1702909">
+        <string name="name" value="高尔根魔杖"/>
+      </imgdir>
+      <imgdir name="1702912">
+        <string name="name" value="恶魔剑"/>
+      </imgdir>
+      <imgdir name="1702914">
+        <string name="name" value="品克缤雨伞"/>
+      </imgdir>
+      <imgdir name="1702918">
+        <string name="name" value="清新花雨伞"/>
+      </imgdir>
+      <imgdir name="1702923">
+        <string name="name" value="新复古之剑"/>
+      </imgdir>
+      <imgdir name="1702924">
+        <string name="name" value="新复古英雄之剑"/>
+      </imgdir>
+      <imgdir name="1702925">
+        <string name="name" value="指引提灯"/>
+      </imgdir>
+      <imgdir name="1702926">
+        <string name="name" value="郊游美食"/>
+      </imgdir>
+      <imgdir name="1702927">
+        <string name="name" value="红莲阴阳师团扇"/>
+      </imgdir>
+      <imgdir name="1702928">
+        <string name="name" value="繁星记忆"/>
+      </imgdir>
+      <imgdir name="1702929">
+        <string name="name" value="云画梦枕"/>
+      </imgdir>
+      <imgdir name="1702930">
+        <string name="name" value="砰砰爆米花"/>
+      </imgdir>
+      <imgdir name="1702931">
+        <string name="name" value="牧铃叮当"/>
+      </imgdir>
+      <imgdir name="1702932">
+        <string name="name" value="暗之超越核心"/>
+      </imgdir>
+      <imgdir name="1702933">
+        <string name="name" value="光之超越核心"/>
+      </imgdir>
+      <imgdir name="1702934">
+        <string name="name" value="冰之超越核心"/>
+      </imgdir>
+      <imgdir name="1702937">
+        <string name="name" value="碧海漂流瓶"/>
+      </imgdir>
+      <imgdir name="1702938">
+        <string name="name" value="柠檬苏打汽水"/>
+      </imgdir>
+      <imgdir name="1702939">
+        <string name="name" value="芽芽鲨"/>
+      </imgdir>
+      <imgdir name="1702940">
+        <string name="name" value="暗黑童话书"/>
+      </imgdir>
+      <imgdir name="1702942">
+        <string name="name" value="荣耀特攻队仪仗剑"/>
+      </imgdir>
+      <imgdir name="1702943">
+        <string name="name" value="哈勃克大剑"/>
+      </imgdir>
+      <imgdir name="1702944">
+        <string name="name" value="青蛙池塘"/>
+      </imgdir>
+      <imgdir name="1702946">
+        <string name="name" value="白虎抱枕"/>
+      </imgdir>
+      <imgdir name="1702947">
+        <string name="name" value="回忆书卷"/>
+      </imgdir>
+      <imgdir name="1702948">
+        <string name="name" value="未知星系云"/>
+      </imgdir>
+      <imgdir name="1702949">
+        <string name="name" value="安兹武器"/>
+      </imgdir>
+      <imgdir name="1702950">
+        <string name="name" value="私人证件夹"/>
+      </imgdir>
+      <imgdir name="1702951">
+        <string name="name" value="小熊夜晚散步"/>
+      </imgdir>
+      <imgdir name="1702952">
+        <string name="name" value="沙沙作响"/>
+      </imgdir>
+      <imgdir name="1702953">
+        <string name="name" value="魔法字节"/>
+      </imgdir>
+      <imgdir name="1702954">
+        <string name="name" value="冰花雪兔"/>
+      </imgdir>
+      <imgdir name="1702955">
+        <string name="name" value="驱魔法典"/>
+      </imgdir>
+      <imgdir name="1702956">
+        <string name="name" value="午夜月光灯"/>
+      </imgdir>
+      <imgdir name="1702957">
+        <string name="name" value="灯之精灵温莉"/>
+      </imgdir>
+      <imgdir name="1702958">
+        <string name="name" value="五彩怪物泡泡棒"/>
+      </imgdir>
+      <imgdir name="1702960">
+        <string name="name" value="保温水壶"/>
+      </imgdir>
+      <imgdir name="1702961">
+        <string name="name" value="乐队指挥棒"/>
+      </imgdir>
+      <imgdir name="1702962">
+        <string name="name" value="魔法蝙蝠"/>
+      </imgdir>
+      <imgdir name="1702963">
+        <string name="name" value="挥舞的荧光棒"/>
+      </imgdir>
+      <imgdir name="1702964">
+        <string name="name" value="矩阵之剑"/>
+      </imgdir>
+      <imgdir name="1702965">
+        <string name="name" value="芝士球冰淇淋武器"/>
+      </imgdir>
+      <imgdir name="1702966">
+        <string name="name" value="懒懒胖胖小企鹅"/>
+      </imgdir>
+      <imgdir name="1702967">
+        <string name="name" value="品克缤棉花糖"/>
+      </imgdir>
+      <imgdir name="1702969">
+        <string name="name" value="猩红利刃"/>
+      </imgdir>
+      <imgdir name="1702970">
+        <string name="name" value="燎原之火"/>
+      </imgdir>
+      <imgdir name="1702971">
+        <string name="name" value="品克缤抱枕"/>
+      </imgdir>
+      <imgdir name="1702972">
+        <string name="name" value="（限定）刺猬还是猪？"/>
+      </imgdir>
+      <imgdir name="1702973">
+        <string name="name" value="制胜之心"/>
+      </imgdir>
+      <imgdir name="1702974">
+        <string name="name" value="雪水晶长杖"/>
+      </imgdir>
+      <imgdir name="1702976">
+        <string name="name" value="星之传令使权杖"/>
+      </imgdir>
+      <imgdir name="1702977">
+        <string name="name" value="星之传令"/>
+      </imgdir>
+      <imgdir name="1702978">
+        <string name="name" value="可爱糖果甜甜圈"/>
+      </imgdir>
+      <imgdir name="1702979">
+        <string name="name" value="请你恰糖武器"/>
+      </imgdir>
+      <imgdir name="1702980">
+        <string name="name" value="刺骨冰锥"/>
+      </imgdir>
+      <imgdir name="1702981">
+        <string name="name" value="暗雾波浪"/>
+      </imgdir>
+      <imgdir name="1702982">
+        <string name="name" value="狗狗靠垫"/>
+      </imgdir>
+      <imgdir name="1702983">
+        <string name="name" value="大宗师剑"/>
+      </imgdir>
+      <imgdir name="1702984">
+        <string name="name" value="星海纸船武器"/>
+      </imgdir>
+      <imgdir name="1702985">
+        <string name="name" value="暗月"/>
+      </imgdir>
+      <imgdir name="1702986">
+        <string name="name" value="萤之轻语"/>
+      </imgdir>
+      <imgdir name="1702987">
+        <string name="name" value="妖精温莉的夜光树叶"/>
+      </imgdir>
+      <imgdir name="1702988">
+        <string name="name" value="情侣制造者"/>
+      </imgdir>
+      <imgdir name="1702989">
+        <string name="name" value="情侣破坏者"/>
+      </imgdir>
+      <imgdir name="1702990">
+        <string name="name" value="泼墨狼毫"/>
+      </imgdir>
+      <imgdir name="1702991">
+        <string name="name" value="战斗吧！散弹枪"/>
+      </imgdir>
+      <imgdir name="1702992">
+        <string name="name" value="彩虹云幻想"/>
+      </imgdir>
+      <imgdir name="1702993">
+        <string name="name" value="寒冰玉笛"/>
+      </imgdir>
+      <imgdir name="1702994">
+        <string name="name" value="浪漫绒绒花"/>
+      </imgdir>
+      <imgdir name="1702995">
+        <string name="name" value="花篮"/>
+      </imgdir>
+      <imgdir name="1702996">
+        <string name="name" value="品克缤的美味的肉"/>
+      </imgdir>
+      <imgdir name="1702997">
+        <string name="name" value="我的小伙伴"/>
+      </imgdir>
+      <imgdir name="1702998">
+        <string name="name" value="黑白电影手杖"/>
+      </imgdir>
+      <imgdir name="1702999">
+        <string name="name" value="蓝色知更鸟信件"/>
+      </imgdir>
+      <imgdir name="1703000">
+        <string name="name" value="分裂长剑"/>
+      </imgdir>
+      <imgdir name="1703001">
+        <string name="name" value="船歌三叉戟"/>
+      </imgdir>
+      <imgdir name="1703002">
+        <string name="name" value="绿宝石之诗"/>
+      </imgdir>
+      <imgdir name="1703003">
+        <string name="name" value="绒球猪猪"/>
+      </imgdir>
+      <imgdir name="1703004">
+        <string name="name" value="仙谷幽兰"/>
+      </imgdir>
+      <imgdir name="1703005">
+        <string name="name" value="（限定）毁灭之剑"/>
+      </imgdir>
+      <imgdir name="1703006">
+        <string name="name" value="北极熊的冰桶"/>
+      </imgdir>
+      <imgdir name="1703007">
+        <string name="name" value="星海珊瑚枝"/>
+      </imgdir>
+      <imgdir name="1703008">
+        <string name="name" value="海豹小挎包"/>
+      </imgdir>
+      <imgdir name="1703009">
+        <string name="name" value="葡萄的魔法"/>
+      </imgdir>
+      <imgdir name="1703010">
+        <string name="name" value="糖果云团"/>
+      </imgdir>
+      <imgdir name="1703011">
+        <string name="name" value="星之魔法卡牌"/>
+      </imgdir>
+      <imgdir name="1703012">
+        <string name="name" value="初秋拂晓长矛"/>
+      </imgdir>
+      <imgdir name="1703013">
+        <string name="name" value="冒险岛 X VNK 香氛武器"/>
+      </imgdir>
+      <imgdir name="1703014">
+        <string name="name" value="珊瑚之海"/>
+      </imgdir>
+      <imgdir name="1703016">
+        <string name="name" value="泡泡短枪"/>
+      </imgdir>
+      <imgdir name="1703017">
+        <string name="name" value="神仙的萤火虫"/>
+      </imgdir>
+      <imgdir name="1703018">
+        <string name="name" value="青竹剑"/>
+      </imgdir>
+      <imgdir name="1703019">
+        <string name="name" value="森之守望者"/>
+      </imgdir>
+      <imgdir name="1703020">
+        <string name="name" value="夜之守望者"/>
+      </imgdir>
+      <imgdir name="1703021">
+        <string name="name" value="战斗士官学校武器"/>
+      </imgdir>
+      <imgdir name="1703022">
+        <string name="name" value="极光华尔兹"/>
+      </imgdir>
+      <imgdir name="1703023">
+        <string name="name" value="积木朋友"/>
+      </imgdir>
+      <imgdir name="1703024">
+        <string name="name" value="骨戒魂镰刀"/>
+      </imgdir>
+      <imgdir name="1703025">
+        <string name="name" value="山林伙伴"/>
+      </imgdir>
+      <imgdir name="1703026">
+        <string name="name" value="嬉戏沙滩球"/>
+      </imgdir>
+      <imgdir name="1703027">
+        <string name="name" value="泡泡苏打"/>
+      </imgdir>
+      <imgdir name="1703029">
+        <string name="name" value="幸运满满四叶草"/>
+      </imgdir>
+      <imgdir name="1703030">
+        <string name="name" value="马戏高高环"/>
+      </imgdir>
+      <imgdir name="1703031">
+        <string name="name" value="一尘不染"/>
+      </imgdir>
+      <imgdir name="1703032">
+        <string name="name" value="团团云朵气球"/>
+      </imgdir>
+      <imgdir name="1703033">
+        <string name="name" value="卡里亚恩魔杖"/>
+      </imgdir>
+      <imgdir name="1703034">
+        <string name="name" value="大钳螃蟹"/>
+      </imgdir>
+      <imgdir name="1703035">
+        <string name="name" value="粉色极光"/>
+      </imgdir>
+      <imgdir name="1703037">
+        <string name="name" value="神秘线索之钥"/>
+      </imgdir>
+      <imgdir name="1703038">
+        <string name="name" value="忘却之灯"/>
+      </imgdir>
+      <imgdir name="1703039">
+        <string name="name" value="天象墨花"/>
+      </imgdir>
+      <imgdir name="1703040">
+        <string name="name" value="暗夜渡鸦匕首"/>
+      </imgdir>
+      <imgdir name="1703041">
+        <string name="name" value="冰雪夜幻想"/>
+      </imgdir>
+      <imgdir name="1703042">
+        <string name="name" value="冰雪青羽"/>
+      </imgdir>
+      <imgdir name="1703043">
+        <string name="name" value="迷宫之矛"/>
+      </imgdir>
+      <imgdir name="1703044">
+        <string name="name" value="迷宫烟雾"/>
+      </imgdir>
+      <imgdir name="1703045">
+        <string name="name" value="全息激光剑"/>
+      </imgdir>
+      <imgdir name="1703046">
+        <string name="name" value="魔法裁缝"/>
+      </imgdir>
+      <imgdir name="1703047">
+        <string name="name" value="飘飘小幽灵"/>
+      </imgdir>
+      <imgdir name="1703048">
+        <string name="name" value="一朵幽兰噩梦"/>
+      </imgdir>
+      <imgdir name="1703049">
+        <string name="name" value="[BTS] 라스트 페더"/>
+      </imgdir>
+      <imgdir name="1703050">
+        <string name="name" value="白雪人麦克风"/>
+      </imgdir>
+      <imgdir name="1703051">
+        <string name="name" value="[BTS] 아미밤"/>
+      </imgdir>
+      <imgdir name="1703052">
+        <string name="name" value="思念的心意"/>
+      </imgdir>
+      <imgdir name="1703053">
+        <string name="name" value="最爱鲷鱼烧"/>
+      </imgdir>
+      <imgdir name="1703054">
+        <string name="name" value="甜蜜彩虹碎糖"/>
+      </imgdir>
+      <imgdir name="1703055">
+        <string name="name" value="暗夜星语"/>
+      </imgdir>
+      <imgdir name="1703056">
+        <string name="name" value="永远在一起"/>
+      </imgdir>
+      <imgdir name="1703057">
+        <string name="name" value="牛气提灯武器"/>
+      </imgdir>
+      <imgdir name="1703058">
+        <string name="name" value="满含心意的礼物"/>
+      </imgdir>
+      <imgdir name="1703059">
+        <string name="name" value="心动手机"/>
+      </imgdir>
+      <imgdir name="1703060">
+        <string name="name" value="银色天使之铃"/>
+      </imgdir>
+      <imgdir name="1703061">
+        <string name="name" value="发现美好的相机"/>
+      </imgdir>
+      <imgdir name="1703062">
+        <string name="name" value="长龙猫猫虫咖波"/>
+      </imgdir>
+      <imgdir name="1703063">
+        <string name="name" value="肌肉猫猫虫咖波"/>
+      </imgdir>
+      <imgdir name="1703064">
+        <string name="name" value="封印墨莲"/>
+      </imgdir>
+      <imgdir name="1703065">
+        <string name="name" value="荆棘玫瑰"/>
+      </imgdir>
+      <imgdir name="1703066">
+        <string name="name" value="宝宝的抱枕"/>
+      </imgdir>
+      <imgdir name="1703067">
+        <string name="name" value="指路明灯"/>
+      </imgdir>
+      <imgdir name="1703068">
+        <string name="name" value="黑檀扇子"/>
+      </imgdir>
+      <imgdir name="1703069">
+        <string name="name" value="软软草莓叉子"/>
+      </imgdir>
+      <imgdir name="1703070">
+        <string name="name" value="五彩缤纷邀请函武器"/>
+      </imgdir>
+      <imgdir name="1703071">
+        <string name="name" value="银河星光蝴蝶"/>
+      </imgdir>
+      <imgdir name="1703072">
+        <string name="name" value="大火腿"/>
+      </imgdir>
+      <imgdir name="1703073">
+        <string name="name" value="我的朋友金猎犬"/>
+      </imgdir>
+      <imgdir name="1703074">
+        <string name="name" value="贪吃小柯基"/>
+      </imgdir>
+      <imgdir name="1703075">
+        <string name="name" value="弗洛拉节日"/>
+      </imgdir>
+      <imgdir name="1703076">
+        <string name="name" value="驱逐舰H-018聚能剑"/>
+      </imgdir>
+      <imgdir name="1703077">
+        <string name="name" value="露水精灵"/>
+      </imgdir>
+      <imgdir name="1703078">
+        <string name="name" value="芝士热狗棒"/>
+      </imgdir>
+      <imgdir name="1703079">
+        <string name="name" value="鬼焰刀*30天"/>
+      </imgdir>
+      <imgdir name="1703080">
+        <string name="name" value="音乐盒之钥"/>
+      </imgdir>
+      <imgdir name="1703081">
+        <string name="name" value="梦中的星星"/>
+      </imgdir>
+      <imgdir name="1703082">
+        <string name="name" value="单身部队勇士之枪"/>
+      </imgdir>
+      <imgdir name="1703083">
+        <string name="name" value="情侣部队勇士之剑"/>
+      </imgdir>
+      <imgdir name="1703084">
+        <string name="name" value="呲溜编织手链"/>
+      </imgdir>
+      <imgdir name="1703086">
+        <string name="name" value="黑猫伙伴布朗"/>
+      </imgdir>
+      <imgdir name="1703087">
+        <string name="name" value="书画传情"/>
+      </imgdir>
+      <imgdir name="1703088">
+        <string name="name" value="小款春色羽衣"/>
+      </imgdir>
+      <imgdir name="1703090">
+        <string name="name" value="甜美梦境"/>
+      </imgdir>
+      <imgdir name="1703091">
+        <string name="name" value="星月之剑"/>
+      </imgdir>
+      <imgdir name="1703092">
+        <string name="name" value="暗影追击弩枪"/>
+      </imgdir>
+      <imgdir name="1703093">
+        <string name="name" value="海洋少主鱼骨镰"/>
+      </imgdir>
+      <imgdir name="1703094">
+        <string name="name" value="繁花森林武器"/>
+      </imgdir>
+      <imgdir name="1703095">
+        <string name="name" value="随风律动小风车"/>
+      </imgdir>
+      <imgdir name="1703096">
+        <string name="name" value="姆乌软垫"/>
+      </imgdir>
+      <imgdir name="1703097">
+        <string name="name" value="玫瑰搅拌棒"/>
+      </imgdir>
+      <imgdir name="1703098">
+        <string name="name" value="最爱甜甜圈"/>
+      </imgdir>
+      <imgdir name="1703099">
+        <string name="name" value="企鹅棒冰_西瓜味"/>
+      </imgdir>
+      <imgdir name="1703100">
+        <string name="name" value="企鹅棒冰_海盐味"/>
+      </imgdir>
+      <imgdir name="1703102">
+        <string name="name" value="繁星之剑"/>
+      </imgdir>
+      <imgdir name="1703103">
+        <string name="name" value="记忆中的向日葵"/>
+      </imgdir>
+      <imgdir name="1703104">
+        <string name="name" value="深海海螺"/>
+      </imgdir>
+      <imgdir name="1703105">
+        <string name="name" value="普通平底锅"/>
+      </imgdir>
+      <imgdir name="1703106">
+        <string name="name" value="星空探索器"/>
+      </imgdir>
+      <imgdir name="1703107">
+        <string name="name" value="软萌喵喵抱枕"/>
+      </imgdir>
+      <imgdir name="1703108">
+        <string name="name" value="奥尔卡兔玩偶武器"/>
+      </imgdir>
+      <imgdir name="1703109">
+        <string name="name" value="马斯特玛猫玩偶武器"/>
+      </imgdir>
+      <imgdir name="1703110">
+        <string name="name" value="阿琅狐玩偶武器"/>
+      </imgdir>
+      <imgdir name="1703111">
+        <string name="name" value="承载梦想的话筒"/>
+      </imgdir>
+      <imgdir name="1703112">
+        <string name="name" value="昼星夜翼权杖"/>
+      </imgdir>
+      <imgdir name="1703113">
+        <string name="name" value="小铃铛"/>
+      </imgdir>
+      <imgdir name="1703114">
+        <string name="name" value="黑暗追击者呼吸手铳"/>
+      </imgdir>
+      <imgdir name="1703115">
+        <string name="name" value="命定之缘"/>
+      </imgdir>
+      <imgdir name="1703116">
+        <string name="name" value="命定之缘"/>
+      </imgdir>
+      <imgdir name="1703117">
+        <string name="name" value="珍珠链条包"/>
+      </imgdir>
+      <imgdir name="1703118">
+        <string name="name" value="射手村采集家"/>
+      </imgdir>
+      <imgdir name="1703119">
+        <string name="name" value="心愿手镯"/>
+      </imgdir>
+      <imgdir name="1703121">
+        <string name="name" value="加油运动会武器"/>
+      </imgdir>
+      <imgdir name="1703122">
+        <string name="name" value="小丑伙伴"/>
+      </imgdir>
+      <imgdir name="1703123">
+        <string name="name" value="神圣裁决"/>
+      </imgdir>
+      <imgdir name="1703124">
+        <string name="name" value="知识产物"/>
+      </imgdir>
+      <imgdir name="1703125">
+        <string name="name" value="完美的推理"/>
+      </imgdir>
+      <imgdir name="1703126">
+        <string name="name" value="魂引提灯"/>
+      </imgdir>
+      <imgdir name="1703127">
+        <string name="name" value="一朵向日葵"/>
+      </imgdir>
+      <imgdir name="1703128">
+        <string name="name" value="蟠桃"/>
+      </imgdir>
+      <imgdir name="1703129">
+        <string name="name" value="透明武器"/>
+      </imgdir>
+      <imgdir name="1703130">
+        <string name="name" value="网球拍"/>
+      </imgdir>
+      <imgdir name="1703131">
+        <string name="name" value="比耶莫特的剑"/>
+      </imgdir>
+      <imgdir name="1703132">
+        <string name="name" value="猎人霍克"/>
+      </imgdir>
+      <imgdir name="1703133">
+        <string name="name" value="玩具魔术棒"/>
+      </imgdir>
+      <imgdir name="1703134">
+        <string name="name" value="孤寂小熊"/>
+      </imgdir>
+      <imgdir name="1703135">
+        <string name="name" value="感动之箭"/>
+      </imgdir>
+      <imgdir name="1703136">
+        <string name="name" value="桃乐丝短杖"/>
+      </imgdir>
+      <imgdir name="1703137">
+        <string name="name" value="玫瑰幻想"/>
+      </imgdir>
+      <imgdir name="1703138">
+        <string name="name" value="겨울을 담은 완드"/>
+      </imgdir>
+      <imgdir name="1703139">
+        <string name="name" value="水晶之月武器"/>
+      </imgdir>
+      <imgdir name="1703140">
+        <string name="name" value="时钟之心武器"/>
+      </imgdir>
+      <imgdir name="1703141">
+        <string name="name" value="千年之约"/>
+      </imgdir>
+      <imgdir name="1703142">
+        <string name="name" value="东方黑太刀"/>
+      </imgdir>
+      <imgdir name="1703143">
+        <string name="name" value="身份识别手环"/>
+      </imgdir>
+      <imgdir name="1703144">
+        <string name="name" value="啪啪生日爆竹"/>
+      </imgdir>
+      <imgdir name="1703145">
+        <string name="name" value="悬心扫帚"/>
+      </imgdir>
+      <imgdir name="1703146">
+        <string name="name" value="星夜断罪者"/>
+      </imgdir>
+      <imgdir name="1703147">
+        <string name="name" value="猛虎利齿刃"/>
+      </imgdir>
+      <imgdir name="1703148">
+        <string name="name" value="万物之灵权杖"/>
+      </imgdir>
+      <imgdir name="1703149">
+        <string name="name" value="幽灵虎爪"/>
+      </imgdir>
+      <imgdir name="1703150">
+        <string name="name" value="石精灵应援棒"/>
+      </imgdir>
+      <imgdir name="1703151">
+        <string name="name" value="奔驰狗狗车"/>
+      </imgdir>
+      <imgdir name="1703152">
+        <string name="name" value="耿直"/>
+      </imgdir>
+      <imgdir name="1703153">
+        <string name="name" value="我是摇滚明星"/>
+      </imgdir>
+      <imgdir name="1703154">
+        <string name="name" value="星之矜持"/>
+      </imgdir>
+      <imgdir name="1703155">
+        <string name="name" value="夜半水墨"/>
+      </imgdir>
+      <imgdir name="1703156">
+        <string name="name" value="圆鼓鼓绿水灵"/>
+      </imgdir>
+      <imgdir name="1703157">
+        <string name="name" value="神秘使魔"/>
+      </imgdir>
+      <imgdir name="1703158">
+        <string name="name" value="首次粉丝见面会"/>
+      </imgdir>
+      <imgdir name="1703160">
+        <string name="name" value="缎带熊熊玩偶"/>
+      </imgdir>
+      <imgdir name="1703161">
+        <string name="name" value="星光庆典喇叭"/>
+      </imgdir>
+      <imgdir name="1703162">
+        <string name="name" value="星星糖鼓"/>
+      </imgdir>
+      <imgdir name="1703163">
+        <string name="name" value="符文星星粉盒"/>
+      </imgdir>
+      <imgdir name="1703164">
+        <string name="name" value="花魁夜樱伞"/>
+      </imgdir>
+      <imgdir name="1703165">
+        <string name="name" value="美梦摇铃"/>
+      </imgdir>
+      <imgdir name="1703166">
+        <string name="name" value="幸运草手绳武器"/>
+      </imgdir>
+      <imgdir name="1703167">
+        <string name="name" value="樱花手绳武器"/>
+      </imgdir>
+      <imgdir name="1703168">
+        <string name="name" value="萌芽武器"/>
+      </imgdir>
+      <imgdir name="1703169">
+        <string name="name" value="橡子斜挎包"/>
+      </imgdir>
+      <imgdir name="1703170">
+        <string name="name" value="暗红寂静剑"/>
+      </imgdir>
+      <imgdir name="1703171">
+        <string name="name" value="푸른 수정의 부름"/>
+      </imgdir>
+      <imgdir name="1703172">
+        <string name="name" value="문 슬레이어"/>
+      </imgdir>
+      <imgdir name="1703173">
+        <string name="name" value="枫叶智能手机"/>
+      </imgdir>
+      <imgdir name="1703174">
+        <string name="name" value="浪漫幻想权杖"/>
+      </imgdir>
+      <imgdir name="1703175">
+        <string name="name" value="太阳神女权杖"/>
+      </imgdir>
+      <imgdir name="1703176">
+        <string name="name" value="宇宙智能兔"/>
+      </imgdir>
+      <imgdir name="1703177">
+        <string name="name" value="헤카테의 보물 사냥법"/>
+      </imgdir>
+      <imgdir name="1703178">
+        <string name="name" value="달빛의 사인검"/>
+      </imgdir>
+      <imgdir name="1703179">
+        <string name="name" value="书写爱意钢笔"/>
+      </imgdir>
+      <imgdir name="1703180">
+        <string name="name" value="虚幻引擎"/>
+      </imgdir>
+      <imgdir name="1703181">
+        <string name="name" value="星月守护"/>
+      </imgdir>
+      <imgdir name="1703182">
+        <string name="name" value="兰心喵喵毛线球"/>
+      </imgdir>
+      <imgdir name="1703183">
+        <string name="name" value="粉心兔兔毛线球"/>
+      </imgdir>
+      <imgdir name="1703184">
+        <string name="name" value="调香师杰作"/>
+      </imgdir>
+      <imgdir name="1703185">
+        <string name="name" value="雪夜黑虎"/>
+      </imgdir>
+      <imgdir name="1703186">
+        <string name="name" value="女神庇护武器"/>
+      </imgdir>
+      <imgdir name="1703187">
+        <string name="name" value="甜心牧牛法杖"/>
+      </imgdir>
+      <imgdir name="1703188">
+        <string name="name" value="黑金星球"/>
+      </imgdir>
+      <imgdir name="1703189">
+        <string name="name" value="白玫瑰之剪"/>
+      </imgdir>
+      <imgdir name="1703190">
+        <string name="name" value="黑玫瑰之剪"/>
+      </imgdir>
+      <imgdir name="1703191">
+        <string name="name" value="荧光精灵提灯"/>
+      </imgdir>
+      <imgdir name="1703192">
+        <string name="name" value="机械发条兔"/>
+      </imgdir>
+      <imgdir name="1703193">
+        <string name="name" value="（限定）百裂刀"/>
+      </imgdir>
+      <imgdir name="1703194">
+        <string name="name" value="水墨伞"/>
+      </imgdir>
+      <imgdir name="1703195">
+        <string name="name" value="锁链结界"/>
+      </imgdir>
+      <imgdir name="1703196">
+        <string name="name" value="星星魔杖"/>
+      </imgdir>
+      <imgdir name="1703197">
+        <string name="name" value="星光乐团指挥棒"/>
+      </imgdir>
+      <imgdir name="1703198">
+        <string name="name" value="붉은 장미 다발"/>
+      </imgdir>
+      <imgdir name="1703199">
+        <string name="name" value="晚安熊抱枕"/>
+      </imgdir>
+      <imgdir name="1703200">
+        <string name="name" value="저지먼트"/>
+      </imgdir>
+      <imgdir name="1703201">
+        <string name="name" value="玫瑰骑士手册"/>
+      </imgdir>
+      <imgdir name="1703202">
+        <string name="name" value="예술의 혼"/>
+      </imgdir>
+      <imgdir name="1703203">
+        <string name="name" value="极光喵喵加农炮"/>
+      </imgdir>
+      <imgdir name="1703204">
+        <string name="name" value="冒险岛5000天旗帜"/>
+      </imgdir>
+      <imgdir name="1703205">
+        <string name="name" value="魔灯精灵温莉"/>
+      </imgdir>
+      <imgdir name="1703206">
+        <string name="name" value="海浪法杖"/>
+      </imgdir>
+      <imgdir name="1703207">
+        <string name="name" value="学院三角铁"/>
+      </imgdir>
+      <imgdir name="1703208">
+        <string name="name" value="心动丝花带"/>
+      </imgdir>
+      <imgdir name="1703209">
+        <string name="name" value="炸物大师漏勺"/>
+      </imgdir>
+      <imgdir name="1703212">
+        <string name="name" value="晴天兔的期盼"/>
+      </imgdir>
+      <imgdir name="1703213">
+        <string name="name" value="Ink Painting Umbrella Weapon"/>
+      </imgdir>
+      <imgdir name="1703214">
+        <string name="name" value="黑水剑"/>
+      </imgdir>
+      <imgdir name="1703215">
+        <string name="name" value="（限定）极光剑"/>
+      </imgdir>
+      <imgdir name="1703216">
+        <string name="name" value="早苗小黄叽"/>
+      </imgdir>
+      <imgdir name="1703217">
+        <string name="name" value="梦魇珍珠"/>
+      </imgdir>
+      <imgdir name="1703218">
+        <string name="name" value="噩梦珍珠"/>
+      </imgdir>
+      <imgdir name="1703219">
+        <string name="name" value="噩梦钟表"/>
+      </imgdir>
+      <imgdir name="1703220">
+        <string name="name" value="宇宙规则之剑"/>
+      </imgdir>
+      <imgdir name="1703221">
+        <string name="name" value="露珠玫瑰"/>
+      </imgdir>
+      <imgdir name="1703222">
+        <string name="name" value="一勺团团熊"/>
+      </imgdir>
+      <imgdir name="1703223">
+        <string name="name" value="甘霖洒水壶"/>
+      </imgdir>
+      <imgdir name="1703224">
+        <string name="name" value="砰砰心跳棒球"/>
+      </imgdir>
+      <imgdir name="1703225">
+        <string name="name" value="星空铃兰"/>
+      </imgdir>
+      <imgdir name="1703226">
+        <string name="name" value="一兜小饼干"/>
+      </imgdir>
+      <imgdir name="1703227">
+        <string name="name" value="风石精灵派对气球"/>
+      </imgdir>
+      <imgdir name="1703228">
+        <string name="name" value="和谐精灵派对气球"/>
+      </imgdir>
+      <imgdir name="1703229">
+        <string name="name" value="树精灵派对气球"/>
+      </imgdir>
+      <imgdir name="1703230">
+        <string name="name" value="日月骑士剑"/>
+      </imgdir>
+      <imgdir name="1703231">
+        <string name="name" value="风之骑士弓箭"/>
+      </imgdir>
+      <imgdir name="1703232">
+        <string name="name" value="火之骑士短杖"/>
+      </imgdir>
+      <imgdir name="1703233">
+        <string name="name" value="暗之骑士飞镖"/>
+      </imgdir>
+      <imgdir name="1703234">
+        <string name="name" value="闪电骑士拳甲"/>
+      </imgdir>
+      <imgdir name="1703236">
+        <string name="name" value="海边派对爆竹"/>
+      </imgdir>
+      <imgdir name="1703237">
+        <string name="name" value="甜蜜清凉"/>
+      </imgdir>
+      <imgdir name="1703238">
+        <string name="name" value="暗夜利刃"/>
+      </imgdir>
+      <imgdir name="1703239">
+        <string name="name" value="同盟司令官长剑"/>
+      </imgdir>
+      <imgdir name="1703240">
+        <string name="name" value="高能斗燃剑"/>
+      </imgdir>
+      <imgdir name="1703241">
+        <string name="name" value="破灭契约"/>
+      </imgdir>
+      <imgdir name="1703242">
+        <string name="name" value="星球历险滑板"/>
+      </imgdir>
+      <imgdir name="1703243">
+        <string name="name" value="月光流萤刃"/>
+      </imgdir>
+      <imgdir name="1703244">
+        <string name="name" value="记录珍贵回忆"/>
+      </imgdir>
+      <imgdir name="1703245">
+        <string name="name" value="沙滩玩具桶"/>
+      </imgdir>
+      <imgdir name="1703246">
+        <string name="name" value="魔法圣典"/>
+      </imgdir>
+      <imgdir name="1703247">
+        <string name="name" value="全息激光剑Ver.2"/>
+      </imgdir>
+      <imgdir name="1703248">
+        <string name="name" value="糖果猎人向导"/>
+      </imgdir>
+      <imgdir name="1703249">
+        <string name="name" value="绝命蝎"/>
+      </imgdir>
+      <imgdir name="1703250">
+        <string name="name" value="晶莹钻石玫瑰"/>
+      </imgdir>
+      <imgdir name="1703251">
+        <string name="name" value="甜美机械键盘"/>
+      </imgdir>
+      <imgdir name="1703252">
+        <string name="name" value="精灵皮克"/>
+      </imgdir>
+      <imgdir name="1703253">
+        <string name="name" value="邦尼的臭臭胡萝卜"/>
+      </imgdir>
+      <imgdir name="1703254">
+        <string name="name" value="露珠武器"/>
+      </imgdir>
+      <imgdir name="1703255">
+        <string name="name" value="死亡地狱"/>
+      </imgdir>
+      <imgdir name="1703256">
+        <string name="name" value="大师时间之钥"/>
+      </imgdir>
+      <imgdir name="1703257">
+        <string name="name" value="妖精佛罗拉"/>
+      </imgdir>
+      <imgdir name="1703258">
+        <string name="name" value="寒冰楼阁"/>
+      </imgdir>
+      <imgdir name="1703259">
+        <string name="name" value="血之誓约"/>
+      </imgdir>
+      <imgdir name="1703260">
+        <string name="name" value="无限星团"/>
+      </imgdir>
+      <imgdir name="1703261">
+        <string name="name" value="黎明曙光"/>
+      </imgdir>
+      <imgdir name="1703262">
+        <string name="name" value="星之传令"/>
+      </imgdir>
+      <imgdir name="1703263">
+        <string name="name" value="迷宫烟雾"/>
+      </imgdir>
+      <imgdir name="1703264">
+        <string name="name" value="午夜椰子水"/>
+      </imgdir>
+      <imgdir name="1703265">
+        <string name="name" value="真·天使和梦乡"/>
+      </imgdir>
+      <imgdir name="1703266">
+        <string name="name" value="真·恶魔和梦乡"/>
+      </imgdir>
+      <imgdir name="1703267">
+        <string name="name" value="魔法见习生手杖"/>
+      </imgdir>
+      <imgdir name="1703268">
+        <string name="name" value="管家的逗猫棒"/>
+      </imgdir>
+      <imgdir name="1703269">
+        <string name="name" value="萌动机器兔"/>
+      </imgdir>
+      <imgdir name="1703270">
+        <string name="name" value="炸毛了武器"/>
+      </imgdir>
+      <imgdir name="1703272">
+        <string name="name" value="命运的齿轮"/>
+      </imgdir>
+      <imgdir name="1703273">
+        <string name="name" value="银河乐曲"/>
+      </imgdir>
+      <imgdir name="1703274">
+        <string name="name" value="海盐味恢复糖丸"/>
+      </imgdir>
+      <imgdir name="1703275">
+        <string name="name" value="草莓味恢复糖丸"/>
+      </imgdir>
+      <imgdir name="1703276">
+        <string name="name" value="训民正音"/>
+      </imgdir>
+      <imgdir name="1703277">
+        <string name="name" value="胡桃夹子士兵玩偶"/>
+      </imgdir>
+      <imgdir name="1703278">
+        <string name="name" value="圣诞树枝"/>
+      </imgdir>
+      <imgdir name="1703279">
+        <string name="name" value="趴趴熊熊组合"/>
+      </imgdir>
+      <imgdir name="1703280">
+        <string name="name" value="永恒玫瑰提灯武器"/>
+      </imgdir>
+      <imgdir name="1703281">
+        <string name="name" value="新复古之剑"/>
+      </imgdir>
+      <imgdir name="1703282">
+        <string name="name" value="冒险星系激光枪"/>
+      </imgdir>
+      <imgdir name="1703283">
+        <string name="name" value="枫叶贵族长杖"/>
+      </imgdir>
+      <imgdir name="1703284">
+        <string name="name" value="冒险岛同盟旗帜"/>
+      </imgdir>
+      <imgdir name="1703286">
+        <string name="name" value="魔法喵喵糖罐"/>
+      </imgdir>
+      <imgdir name="1703287">
+        <string name="name" value="精灵匹克"/>
+      </imgdir>
+      <imgdir name="1703288">
+        <string name="name" value="邦尼的臭臭胡萝卜"/>
+      </imgdir>
+      <imgdir name="1703289">
+        <string name="name" value="露珠武器"/>
+      </imgdir>
+      <imgdir name="1703290">
+        <string name="name" value="死亡地狱"/>
+      </imgdir>
+      <imgdir name="1703291">
+        <string name="name" value="黄金镐"/>
+      </imgdir>
+      <imgdir name="1703292">
+        <string name="name" value="钻石镐"/>
+      </imgdir>
+      <imgdir name="1703293">
+        <string name="name" value="白梅誓约"/>
+      </imgdir>
+      <imgdir name="1703294">
+        <string name="name" value="烈焰法杖"/>
+      </imgdir>
+      <imgdir name="1703295">
+        <string name="name" value="暗星千纸鹤武器"/>
+      </imgdir>
+      <imgdir name="1703296">
+        <string name="name" value="昼星千纸鹤武器"/>
+      </imgdir>
+      <imgdir name="1703297">
+        <string name="name" value="受伤的兔兔玩偶"/>
+      </imgdir>
+      <imgdir name="1703298">
+        <string name="name" value="玲珑耀眼蓝宝石"/>
+      </imgdir>
+      <imgdir name="1703299">
+        <string name="name" value="信使公文包"/>
+      </imgdir>
+      <imgdir name="1703300">
+        <string name="name" value="金刚芭比兔"/>
+      </imgdir>
+      <imgdir name="1703301">
+        <string name="name" value="白夜枪刃"/>
+      </imgdir>
+      <imgdir name="1703302">
+        <string name="name" value="幻夜枪刃"/>
+      </imgdir>
+      <imgdir name="1703303">
+        <string name="name" value="毒液枪刃"/>
+      </imgdir>
+      <imgdir name="1703304">
+        <string name="name" value="噩梦枪刃"/>
+      </imgdir>
+      <imgdir name="1703305">
+        <string name="name" value="星际探测器"/>
+      </imgdir>
+      <imgdir name="1703306">
+        <string name="name" value="雪花肉垫"/>
+      </imgdir>
+      <imgdir name="1703307">
+        <string name="name" value="[BLACKPINK] 핑크 베놈"/>
+      </imgdir>
+      <imgdir name="1703308">
+        <string name="name" value="[BLACKPINK] 핑크 아이스"/>
+      </imgdir>
+      <imgdir name="1703309">
+        <string name="name" value="巨型叉子"/>
+      </imgdir>
+      <imgdir name="1703310">
+        <string name="name" value="我的好友温莉"/>
+      </imgdir>
+      <imgdir name="1703311">
+        <string name="name" value="甜蜜炸裂"/>
+      </imgdir>
+      <imgdir name="1703312">
+        <string name="name" value="编织毛线球"/>
+      </imgdir>
+      <imgdir name="1703313">
+        <string name="name" value="波龙精灵魔杖"/>
+      </imgdir>
+      <imgdir name="1703314">
+        <string name="name" value="托德之锤"/>
+      </imgdir>
+      <imgdir name="1703315">
+        <string name="name" value="恐龙考古望远镜"/>
+      </imgdir>
+      <imgdir name="1703316">
+        <string name="name" value="格子手提包"/>
+      </imgdir>
+      <imgdir name="1703317">
+        <string name="name" value="寂静魔剑"/>
+      </imgdir>
+      <imgdir name="1703318">
+        <string name="name" value="宁静祷告"/>
+      </imgdir>
+      <imgdir name="1703319">
+        <string name="name" value="光之风笛"/>
+      </imgdir>
+      <imgdir name="1703320">
+        <string name="name" value="职业偶像话筒"/>
+      </imgdir>
+      <imgdir name="1703321">
+        <string name="name" value="埃普西隆亲卫队环刃"/>
+      </imgdir>
+      <imgdir name="1703322">
+        <string name="name" value="粉红色的回忆"/>
+      </imgdir>
+      <imgdir name="1703323">
+        <string name="name" value="悦耳摇铃"/>
+      </imgdir>
+      <imgdir name="1703324">
+        <string name="name" value="田园树枝"/>
+      </imgdir>
+      <imgdir name="1703325">
+        <string name="name" value="花滑旋律"/>
+      </imgdir>
+      <imgdir name="1703326">
+        <string name="name" value="午后阳伞"/>
+      </imgdir>
+      <imgdir name="1703327">
+        <string name="name" value="霓虹钻戒"/>
+      </imgdir>
+      <imgdir name="1703328">
+        <string name="name" value="可靠的战友"/>
+      </imgdir>
+      <imgdir name="1703329">
+        <string name="name" value="辉夜暗影兔法杖"/>
+      </imgdir>
+      <imgdir name="1703330">
+        <string name="name" value="精锐骑士团双剑"/>
+      </imgdir>
+      <imgdir name="1703331">
+        <string name="name" value="啵啵跳跳柠檬茶"/>
+      </imgdir>
+      <imgdir name="1703332">
+        <string name="name" value="星月锤"/>
+      </imgdir>
+      <imgdir name="1703334">
+        <string name="name" value="甜点模具"/>
+      </imgdir>
+      <imgdir name="1703335">
+        <string name="name" value="次元裂缝"/>
+      </imgdir>
+      <imgdir name="1703336">
+        <string name="name" value="草莓叉子"/>
+      </imgdir>
+      <imgdir name="1703337">
+        <string name="name" value="喵喵拳"/>
+      </imgdir>
+      <imgdir name="1703338">
+        <string name="name" value="秋月冒险岛手杖"/>
+      </imgdir>
+      <imgdir name="1703339">
+        <string name="name" value="遥控玩具车"/>
+      </imgdir>
+      <imgdir name="1703340">
+        <string name="name" value="天空之城丘比特"/>
+      </imgdir>
+      <imgdir name="1703342">
+        <string name="name" value="灵魂闪耀圣剑"/>
+      </imgdir>
+      <imgdir name="1703343">
+        <string name="name" value="冒险岛伞"/>
+      </imgdir>
+      <imgdir name="1703344">
+        <string name="name" value="天空雪板"/>
+      </imgdir>
+      <imgdir name="1703345">
+        <string name="name" value="沧海雪板"/>
+      </imgdir>
+      <imgdir name="1703346">
+        <string name="name" value="银雪板"/>
+      </imgdir>
+      <imgdir name="1703347">
+        <string name="name" value="黄金雪板"/>
+      </imgdir>
+      <imgdir name="1703348">
+        <string name="name" value="黑雪板"/>
+      </imgdir>
+      <imgdir name="1703349">
+        <string name="name" value="赤血雪板"/>
+      </imgdir>
+      <imgdir name="1703350">
+        <string name="name" value="超级滑雪板"/>
+      </imgdir>
+      <imgdir name="1703351">
+        <string name="name" value="枫之雪板"/>
+      </imgdir>
+      <imgdir name="1703352">
+        <string name="name" value="护身用休闲鞋"/>
+      </imgdir>
+      <imgdir name="1703353">
+        <string name="name" value="复仇舞者飞刃"/>
+      </imgdir>
+      <imgdir name="1703354">
+        <string name="name" value="寒冰魔杖"/>
+      </imgdir>
+      <imgdir name="1703355">
+        <string name="name" value="烈焰魔杖"/>
+      </imgdir>
+      <imgdir name="1703356">
+        <string name="name" value="六芒星魔杖"/>
+      </imgdir>
+      <imgdir name="1703358">
+        <string name="name" value="石精灵拯救作战"/>
+      </imgdir>
+      <imgdir name="1703359">
+        <string name="name" value="青蛇武器"/>
+      </imgdir>
+      <imgdir name="1703360">
+        <string name="name" value="比心喵容器"/>
+      </imgdir>
+      <imgdir name="1703361">
+        <string name="name" value="名画鉴定"/>
+      </imgdir>
+      <imgdir name="1703362">
+        <string name="name" value="好好刷牙"/>
+      </imgdir>
+      <imgdir name="1703363">
+        <string name="name" value="后街伙伴"/>
+      </imgdir>
+      <imgdir name="1703364">
+        <string name="name" value="轻食西蓝花武器"/>
+      </imgdir>
+      <imgdir name="1703365">
+        <string name="name" value="(限定)星鲨战戟"/>
+      </imgdir>
+      <imgdir name="1703366">
+        <string name="name" value="天路羽毛笔"/>
+      </imgdir>
+      <imgdir name="1703367">
+        <string name="name" value="今天也要打出好球"/>
+      </imgdir>
+      <imgdir name="1703368">
+        <string name="name" value="爱散步的修狗"/>
+      </imgdir>
+      <imgdir name="1703369">
+        <string name="name" value="仙乐长笛"/>
+      </imgdir>
+      <imgdir name="1703370">
+        <string name="name" value="和白雪人一起冲浪武器"/>
+      </imgdir>
+      <imgdir name="1703371">
+        <string name="name" value="和品克缤一起冲浪武器"/>
+      </imgdir>
+      <imgdir name="1703372">
+        <string name="name" value="和绿水灵一起冲浪武器"/>
+      </imgdir>
+      <imgdir name="1703373">
+        <string name="name" value="病娇绷带熊"/>
+      </imgdir>
+      <imgdir name="1703374">
+        <string name="name" value="沉睡魔法古书"/>
+      </imgdir>
+      <imgdir name="1703375">
+        <string name="name" value="喵星守护者武器"/>
+      </imgdir>
+      <imgdir name="1703376">
+        <string name="name" value="小海獭贝壳"/>
+      </imgdir>
+      <imgdir name="1703377">
+        <string name="name" value="伊登产木制叉枪"/>
+      </imgdir>
+      <imgdir name="1703378">
+        <string name="name" value="伊登产铁制叉枪"/>
+      </imgdir>
+      <imgdir name="1703379">
+        <string name="name" value="伊登产黄金叉枪"/>
+      </imgdir>
+      <imgdir name="1703380">
+        <string name="name" value="绿叶上的小黄鸭"/>
+      </imgdir>
+      <imgdir name="1703381">
+        <string name="name" value="紫色幻影蝴蝶镜"/>
+      </imgdir>
+      <imgdir name="1703382">
+        <string name="name" value="骨型磨牙棒"/>
+      </imgdir>
+      <imgdir name="1703383">
+        <string name="name" value="变形猫猫虫武器"/>
+      </imgdir>
+      <imgdir name="1703384">
+        <string name="name" value="满电掌机"/>
+      </imgdir>
+      <imgdir name="1703385">
+        <string name="name" value="清新绿叶手环"/>
+      </imgdir>
+      <imgdir name="1703386">
+        <string name="name" value="圆满心愿"/>
+      </imgdir>
+      <imgdir name="1703387">
+        <string name="name" value="咖波雨伞"/>
+      </imgdir>
+      <imgdir name="1703388">
+        <string name="name" value="讨厌散步啵"/>
+      </imgdir>
+      <imgdir name="1703389">
+        <string name="name" value="黄金弹弓"/>
+      </imgdir>
+      <imgdir name="1703390">
+        <string name="name" value="钻石弹弓"/>
+      </imgdir>
+      <imgdir name="1703391">
+        <string name="name" value="仲夏夜花篮"/>
+      </imgdir>
+      <imgdir name="1703392">
+        <string name="name" value="呱呱鸭伙伴们"/>
+      </imgdir>
+      <imgdir name="1703393">
+        <string name="name" value="深渊影镰"/>
+      </imgdir>
+      <imgdir name="1703394">
+        <string name="name" value="生人勿进暴力兔"/>
+      </imgdir>
+      <imgdir name="1703395">
+        <string name="name" value="甜酷斗牛犬"/>
+      </imgdir>
+      <imgdir name="1703396">
+        <string name="name" value="梦想之舵"/>
+      </imgdir>
+      <imgdir name="1703397">
+        <string name="name" value="惠惠法杖"/>
+      </imgdir>
+      <imgdir name="1703398">
+        <string name="name" value="雷电破坏神之力"/>
+      </imgdir>
+      <imgdir name="1703399">
+        <string name="name" value="黑狐破坏神之力"/>
+      </imgdir>
+      <imgdir name="1703400">
+        <string name="name" value="魔焰破坏神之力"/>
+      </imgdir>
+      <imgdir name="1703401">
+        <string name="name" value="小小魔法棒"/>
+      </imgdir>
+      <imgdir name="1703402">
+        <string name="name" value="永冻冰霜刀"/>
+      </imgdir>
+      <imgdir name="1703403">
+        <string name="name" value="荣耀岁月吉他"/>
+      </imgdir>
+      <imgdir name="1703404">
+        <string name="name" value="黑猫吉他"/>
+      </imgdir>
+      <imgdir name="1703405">
+        <string name="name" value="梦想演唱会话筒"/>
+      </imgdir>
+      <imgdir name="1703406">
+        <string name="name" value="荒野狩猎弓"/>
+      </imgdir>
+      <imgdir name="1703407">
+        <string name="name" value="强化长龙猫猫虫咖波"/>
+      </imgdir>
+      <imgdir name="1703408">
+        <string name="name" value="强化咖波雨伞"/>
+      </imgdir>
+      <imgdir name="1703409">
+        <string name="name" value="强化讨厌散步啵"/>
+      </imgdir>
+      <imgdir name="1703410">
+        <string name="name" value="米纳尔风车"/>
+      </imgdir>
+      <imgdir name="1703411">
+        <string name="name" value="甜辣棒棒糖"/>
+      </imgdir>
+      <imgdir name="1703412">
+        <string name="name" value="万年雪冰晶魔帚"/>
+      </imgdir>
+      <imgdir name="1703413">
+        <string name="name" value="小黄鸭洗具"/>
+      </imgdir>
+      <imgdir name="1703414">
+        <string name="name" value="小粉鸭洗具"/>
+      </imgdir>
+      <imgdir name="1703415">
+        <string name="name" value="香甜熊熊吐司"/>
+      </imgdir>
+      <imgdir name="1703416">
+        <string name="name" value="黄金蜜罐"/>
+      </imgdir>
+      <imgdir name="1703417">
+        <string name="name" value="钻石蜜罐"/>
+      </imgdir>
+      <imgdir name="1703418">
+        <string name="name" value="神秘玫瑰魂灵"/>
+      </imgdir>
+      <imgdir name="1703419">
+        <string name="name" value="幽灵装扮糖果篮"/>
+      </imgdir>
+      <imgdir name="1703420">
+        <string name="name" value="糖果魔法师扫帚"/>
+      </imgdir>
+      <imgdir name="1703421">
+        <string name="name" value="嘭嘭橙色小兔"/>
+      </imgdir>
+      <imgdir name="1703422">
+        <string name="name" value="约定的时间"/>
+      </imgdir>
+      <imgdir name="1703423">
+        <string name="name" value="甜甜可颂华夫饼"/>
+      </imgdir>
+      <imgdir name="1703424">
+        <string name="name" value="午后甜点"/>
+      </imgdir>
+      <imgdir name="1703425">
+        <string name="name" value="僵尸菇小伙伴"/>
+      </imgdir>
+      <imgdir name="1703426">
+        <string name="name" value="童话王国使者"/>
+      </imgdir>
+      <imgdir name="1703427">
+        <string name="name" value="仙兔"/>
+      </imgdir>
+      <imgdir name="1703428">
+        <string name="name" value="龙吟之刃"/>
+      </imgdir>
+      <imgdir name="1703429">
+        <string name="name" value="夏之岛阳光法杖"/>
+      </imgdir>
+      <imgdir name="1703430">
+        <string name="name" value="冬之岛冰雪法杖"/>
+      </imgdir>
+      <imgdir name="1703431">
+        <string name="name" value="冒险家英雄剑"/>
+      </imgdir>
+      <imgdir name="1703432">
+        <string name="name" value="冒险家圣骑士锤"/>
+      </imgdir>
+      <imgdir name="1703433">
+        <string name="name" value="冒险家黑骑士斧"/>
+      </imgdir>
+      <imgdir name="1703434">
+        <string name="name" value="冒险家火毒魔导师短杖"/>
+      </imgdir>
+      <imgdir name="1703435">
+        <string name="name" value="冒险家主教短杖"/>
+      </imgdir>
+      <imgdir name="1703436">
+        <string name="name" value="冒险家冰雷魔导师长杖"/>
+      </imgdir>
+      <imgdir name="1703437">
+        <string name="name" value="冒险家神射手长弓"/>
+      </imgdir>
+      <imgdir name="1703438">
+        <string name="name" value="冒险家箭神弩枪"/>
+      </imgdir>
+      <imgdir name="1703439">
+        <string name="name" value="冒险家古迹猎人远古弓"/>
+      </imgdir>
+      <imgdir name="1703440">
+        <string name="name" value="冒险家隐士镖"/>
+      </imgdir>
+      <imgdir name="1703441">
+        <string name="name" value="冒险家暗影双刀短刃"/>
+      </imgdir>
+      <imgdir name="1703442">
+        <string name="name" value="冒险家侠盗弯刀"/>
+      </imgdir>
+      <imgdir name="1703443">
+        <string name="name" value="冒险家火炮手火箭筒"/>
+      </imgdir>
+      <imgdir name="1703444">
+        <string name="name" value="冒险家冲锋队长拳甲"/>
+      </imgdir>
+      <imgdir name="1703445">
+        <string name="name" value="冒险家船长短枪"/>
+      </imgdir>
+      <imgdir name="1703447">
+        <string name="name" value="秘密假面舞会"/>
+      </imgdir>
+      <imgdir name="1703448">
+        <string name="name" value="和刺猬一起出游"/>
+      </imgdir>
+      <imgdir name="1703449">
+        <string name="name" value="发狠刺猬"/>
+      </imgdir>
+      <imgdir name="1703451">
+        <string name="name" value="惊魂电锯"/>
+      </imgdir>
+      <imgdir name="1703452">
+        <string name="name" value="燃烧的冰焰刀"/>
+      </imgdir>
+      <imgdir name="1703453">
+        <string name="name" value="繁花树枝"/>
+      </imgdir>
+      <imgdir name="1703454">
+        <string name="name" value="纯白盟誓"/>
+      </imgdir>
+      <imgdir name="1703455">
+        <string name="name" value="超未来电磁炮"/>
+      </imgdir>
+      <imgdir name="1703456">
+        <string name="name" value="熊宝宝是主角"/>
+      </imgdir>
+      <imgdir name="1703457">
+        <string name="name" value="布偶龙娃娃"/>
+      </imgdir>
+      <imgdir name="1703458">
+        <string name="name" value="舞会的主人公"/>
+      </imgdir>
+      <imgdir name="1703459">
+        <string name="name" value="晚安斯乌玩偶兔"/>
+      </imgdir>
+      <imgdir name="1703460">
+        <string name="name" value="晚安奥尔卡玩偶兔"/>
+      </imgdir>
+      <imgdir name="1703461">
+        <string name="name" value="林中魔法师古书"/>
+      </imgdir>
+      <imgdir name="1703462">
+        <string name="name" value="雪鸭子模具"/>
+      </imgdir>
+      <imgdir name="1703463">
+        <string name="name" value="闪耀记忆长杖"/>
+      </imgdir>
+      <imgdir name="1703464">
+        <string name="name" value="网红熊"/>
+      </imgdir>
+      <imgdir name="1703465">
+        <string name="name" value="实现心愿的青龙"/>
+      </imgdir>
+      <imgdir name="1703466">
+        <string name="name" value="暗夜蝴蝶"/>
+      </imgdir>
+      <imgdir name="1703467">
+        <string name="name" value="贴纸小皮箱"/>
+      </imgdir>
+      <imgdir name="1703468">
+        <string name="name" value="魔法利刃"/>
+      </imgdir>
+      <imgdir name="1703469">
+        <string name="name" value="兼职服务生拖把"/>
+      </imgdir>
+      <imgdir name="1703470">
+        <string name="name" value="溢彩烟花棒"/>
+      </imgdir>
+      <imgdir name="1703471">
+        <string name="name" value="虫虫最爱红苹果"/>
+      </imgdir>
+      <imgdir name="1703472">
+        <string name="name" value="森林记忆长杖"/>
+      </imgdir>
+      <imgdir name="1703473">
+        <string name="name" value="大眼蛙蛙雨伞"/>
+      </imgdir>
+      <imgdir name="1703474">
+        <string name="name" value="下午茶宝贝"/>
+      </imgdir>
+      <imgdir name="1703475">
+        <string name="name" value="(限定)海螺利刃"/>
+      </imgdir>
+      <imgdir name="1703476">
+        <string name="name" value="炫彩灯带"/>
+      </imgdir>
+      <imgdir name="1703477">
+        <string name="name" value="守护队对讲机"/>
+      </imgdir>
+      <imgdir name="1703478">
+        <string name="name" value="青青草原短杖"/>
+      </imgdir>
+      <imgdir name="1703479">
+        <string name="name" value="森精灵指引"/>
+      </imgdir>
+      <imgdir name="1703480">
+        <string name="name" value="阳光棉花糖"/>
+      </imgdir>
+      <imgdir name="1703481">
+        <string name="name" value="魔法庆典"/>
+      </imgdir>
+      <imgdir name="1703482">
+        <string name="name" value="刀刃步枪"/>
+      </imgdir>
+      <imgdir name="1703483">
+        <string name="name" value="里世界魔导书"/>
+      </imgdir>
+      <imgdir name="1703484">
+        <string name="name" value="暗夜红炎利刃"/>
+      </imgdir>
+      <imgdir name="1703485">
+        <string name="name" value="萌兔手提书包"/>
+      </imgdir>
+      <imgdir name="1703486">
+        <string name="name" value="黑暗中的仪式"/>
+      </imgdir>
+      <imgdir name="1703487">
+        <string name="name" value="立体环绕声"/>
+      </imgdir>
+      <imgdir name="1703488">
+        <string name="name" value="团扇微风"/>
+      </imgdir>
+      <imgdir name="1703489">
+        <string name="name" value="重金属魅惑键盘"/>
+      </imgdir>
+      <imgdir name="1703490">
+        <string name="name" value="纪念花饰鲁特琴"/>
+      </imgdir>
+      <imgdir name="1703491">
+        <string name="name" value="龙浪祭九杖"/>
+      </imgdir>
+      <imgdir name="1703492">
+        <string name="name" value="金银岛杯应援棒"/>
+      </imgdir>
+      <imgdir name="1703493">
+        <string name="name" value="幸福花束"/>
+      </imgdir>
+      <imgdir name="1703494">
+        <string name="name" value="打工人续命水"/>
+      </imgdir>
+      <imgdir name="1703495">
+        <string name="name" value="时间银河秘钥"/>
+      </imgdir>
+      <imgdir name="1703496">
+        <string name="name" value="深海猎魂刃"/>
+      </imgdir>
+      <imgdir name="1703497">
+        <string name="name" value="海上救援队信号枪"/>
+      </imgdir>
+      <imgdir name="1703498">
+        <string name="name" value="骑士团长米哈尔长剑"/>
+      </imgdir>
+      <imgdir name="1703499">
+        <string name="name" value="骑士团长奥兹长杖"/>
+      </imgdir>
+      <imgdir name="1703500">
+        <string name="name" value="骑士团长伊莉娜弓"/>
+      </imgdir>
+      <imgdir name="1703501">
+        <string name="name" value="骑士团长伊卡尔特飞镖"/>
+      </imgdir>
+      <imgdir name="1703502">
+        <string name="name" value="骑士团长胡克拳甲"/>
+      </imgdir>
+      <imgdir name="1703503">
+        <string name="name" value="谋士南哈特图书"/>
+      </imgdir>
+      <imgdir name="1703504">
+        <string name="name" value="神兽的召唤"/>
+      </imgdir>
+      <imgdir name="1703505">
+        <string name="name" value="英雄战神长矛"/>
+      </imgdir>
+      <imgdir name="1703506">
+        <string name="name" value="英雄隐月拳甲"/>
+      </imgdir>
+      <imgdir name="1703507">
+        <string name="name" value="英雄龙神长杖"/>
+      </imgdir>
+      <imgdir name="1703508">
+        <string name="name" value="英雄夜光法师双头杖"/>
+      </imgdir>
+      <imgdir name="1703509">
+        <string name="name" value="英雄双弩精灵双弩枪"/>
+      </imgdir>
+      <imgdir name="1703510">
+        <string name="name" value="英雄幻影手杖"/>
+      </imgdir>
+      <imgdir name="1703511">
+        <string name="name" value="全息激光剑Ver.3"/>
+      </imgdir>
+      <imgdir name="1703514">
+        <string name="name" value="彩虹色独角兽"/>
+      </imgdir>
+      <imgdir name="1703515">
+        <string name="name" value="星海描绘毛刷"/>
+      </imgdir>
+      <imgdir name="1703516">
+        <string name="name" value="云雀的记录"/>
+      </imgdir>
+      <imgdir name="1703517">
+        <string name="name" value="流星冰河刀"/>
+      </imgdir>
+      <imgdir name="1703518">
+        <string name="name" value="旅行地图"/>
+      </imgdir>
+      <imgdir name="1703519">
+        <string name="name" value="双球冰淇淋"/>
+      </imgdir>
+      <imgdir name="1703520">
+        <string name="name" value="迷幻魔法扑克"/>
+      </imgdir>
+      <imgdir name="1703521">
+        <string name="name" value="好梦兔兔"/>
+      </imgdir>
+      <imgdir name="1703522">
+        <string name="name" value="一手好牌"/>
+      </imgdir>
+      <imgdir name="1703523">
+        <string name="name" value="神圣天使火铳"/>
+      </imgdir>
+      <imgdir name="1703524">
+        <string name="name" value="神圣恩宠"/>
+      </imgdir>
+      <imgdir name="1703525">
+        <string name="name" value="阴郁浣熊小蝙蝠"/>
+      </imgdir>
+      <imgdir name="1703526">
+        <string name="name" value="战斗女仆双刃战斧"/>
+      </imgdir>
+      <imgdir name="1703527">
+        <string name="name" value="品克缤棒球套组"/>
+      </imgdir>
+      <imgdir name="1703528">
+        <string name="name" value="炭治郎的日轮刀"/>
+      </imgdir>
+      <imgdir name="1703529">
+        <string name="name" value="善逸的日轮刀"/>
+      </imgdir>
+      <imgdir name="1703530">
+        <string name="name" value="伊之助的日轮刀"/>
+      </imgdir>
+      <imgdir name="1703532">
+        <string name="name" value="下午茶时间"/>
+      </imgdir>
+      <imgdir name="1703533">
+        <string name="name" value="暗炎长鞭"/>
+      </imgdir>
+      <imgdir name="1703534">
+        <string name="name" value="斩鬼刀"/>
+      </imgdir>
+      <imgdir name="1703535">
+        <string name="name" value="提诺罗蛙工具包"/>
+      </imgdir>
+      <imgdir name="1703536">
+        <string name="name" value="勇猛翻车鱼"/>
+      </imgdir>
+      <imgdir name="1703537">
+        <string name="name" value="通天云梯"/>
+      </imgdir>
+      <imgdir name="1703538">
+        <string name="name" value="喵喵线团"/>
+      </imgdir>
+      <imgdir name="1703540">
+        <string name="name" value="我的朋友白烂猫"/>
+      </imgdir>
+      <imgdir name="1703541">
+        <string name="name" value="那条鱼"/>
+      </imgdir>
+      <imgdir name="1703542">
+        <string name="name" value="勘探队手杖"/>
+      </imgdir>
+      <imgdir name="1703543">
+        <string name="name" value="白色智能手机"/>
+      </imgdir>
+      <imgdir name="1703544">
+        <string name="name" value="粉色智能手机"/>
+      </imgdir>
+      <imgdir name="1703545">
+        <string name="name" value="胖胖萝卜"/>
+      </imgdir>
+      <imgdir name="1703548">
+        <string name="name" value="炭治郎的日轮刀"/>
+      </imgdir>
+      <imgdir name="1703549">
+        <string name="name" value="爱心蝴蝶结手提包"/>
+      </imgdir>
+      <imgdir name="1703550">
+        <string name="name" value="深海灵珠法杖"/>
+      </imgdir>
+      <imgdir name="1703551">
+        <string name="name" value="长柄木勺武器"/>
+      </imgdir>
+      <imgdir name="1703552">
+        <string name="name" value="亡命狙击枪"/>
+      </imgdir>
+      <imgdir name="1703553">
+        <string name="name" value="戴夫装载箱"/>
+      </imgdir>
+      <imgdir name="1703554">
+        <string name="name" value="班乔日式厨刀"/>
+      </imgdir>
+      <imgdir name="1703555">
+        <string name="name" value="梦中相会"/>
+      </imgdir>
+      <imgdir name="1703556">
+        <string name="name" value="睡眠充气锤"/>
+      </imgdir>
+      <imgdir name="1703557">
+        <string name="name" value="冰天使玩偶"/>
+      </imgdir>
+      <imgdir name="1703560">
+        <string name="name" value="梦境之星"/>
+      </imgdir>
+      <imgdir name="1703561">
+        <string name="name" value="诡秘裁缝卷尺"/>
+      </imgdir>
+      <imgdir name="1703562">
+        <string name="name" value="果冻泡泡气球"/>
+      </imgdir>
+      <imgdir name="1703563">
+        <string name="name" value="冰川之主长枪"/>
+      </imgdir>
+      <imgdir name="1703564">
+        <string name="name" value="圣诞魔法铃铛"/>
+      </imgdir>
+      <imgdir name="1703565">
+        <string name="name" value="极光荣耀之剑"/>
+      </imgdir>
+      <imgdir name="1703566">
+        <string name="name" value="次元钟摆"/>
+      </imgdir>
+      <imgdir name="1703567">
+        <string name="name" value="灵蛇双头长枪"/>
+      </imgdir>
+      <imgdir name="1703568">
+        <string name="name" value="巨型熊仔玩偶"/>
+      </imgdir>
+      <imgdir name="1703569">
+        <string name="name" value="古典医师针筒"/>
+      </imgdir>
+      <imgdir name="1703570">
+        <string name="name" value="松软可颂"/>
+      </imgdir>
+      <imgdir name="1703571">
+        <string name="name" value="危险气息手提箱"/>
+      </imgdir>
+      <imgdir name="1703573">
+        <string name="name" value="麦格纳斯的凯瑟利安"/>
+      </imgdir>
+      <imgdir name="1703574">
+        <string name="name" value="阿卡伊勒法杖"/>
+      </imgdir>
+      <imgdir name="1703575">
+        <string name="name" value="黑暗希纳斯神兽"/>
+      </imgdir>
+      <imgdir name="1703576">
+        <string name="name" value="戴米安破灭之剑"/>
+      </imgdir>
+      <imgdir name="1703577">
+        <string name="name" value="威尔的魔导书"/>
+      </imgdir>
+      <imgdir name="1703578">
+        <string name="name" value="觉醒希拉镰刀"/>
+      </imgdir>
+      <imgdir name="1703579">
+        <string name="name" value="敦凯尔双刃大刀"/>
+      </imgdir>
+      <imgdir name="1703580">
+        <string name="name" value="破坏与创造的骑士"/>
+      </imgdir>
+      <imgdir name="1703581">
+        <string name="name" value="圣剑阿索尔"/>
+      </imgdir>
+      <imgdir name="1703582">
+        <string name="name" value="死亡魔掌"/>
+      </imgdir>
+      <imgdir name="1703583">
+        <string name="name" value="极限大脚烈焰"/>
+      </imgdir>
+      <imgdir name="1703584">
+        <string name="name" value="通达的真理"/>
+      </imgdir>
+      <imgdir name="1703588">
+        <string name="name" value="纯白小狗回旋镖"/>
+      </imgdir>
+      <imgdir name="1703589">
+        <string name="name" value="银铃花妖精叶片"/>
+      </imgdir>
+      <imgdir name="1703590">
+        <string name="name" value="害羞的巧克力武器"/>
+      </imgdir>
+      <imgdir name="1703592">
+        <string name="name" value="蛇灵利刃"/>
+      </imgdir>
+      <imgdir name="1703593">
+        <string name="name" value="晶莹彩球"/>
+      </imgdir>
+      <imgdir name="1703594">
+        <string name="name" value="影子剧爱心手杖"/>
+      </imgdir>
+      <imgdir name="1703595">
+        <string name="name" value="晨星宴会之花"/>
+      </imgdir>
+      <imgdir name="1703596">
+        <string name="name" value="蝴蝶风暴剑"/>
+      </imgdir>
+      <imgdir name="1703597">
+        <string name="name" value="春意复苏彩蛋"/>
+      </imgdir>
+      <imgdir name="1703598">
+        <string name="name" value="蜂蜂队采蜜棒"/>
+      </imgdir>
+      <imgdir name="1703599">
+        <string name="name" value="落樱幻舞刃"/>
+      </imgdir>
+      <imgdir name="1703600">
+        <string name="name" value="侍从的素养"/>
+      </imgdir>
+      <imgdir name="1703601">
+        <string name="name" value="彩蛋沙锤"/>
+      </imgdir>
+      <imgdir name="1703602">
+        <string name="name" value="小调皮涂鸦笔"/>
+      </imgdir>
+      <imgdir name="1703603">
+        <string name="name" value="黑兔与白兔"/>
+      </imgdir>
+      <imgdir name="1703604">
+        <string name="name" value="伦娜沙漏"/>
+      </imgdir>
+      <imgdir name="1703605">
+        <string name="name" value="露丝卡长剑"/>
+      </imgdir>
+      <imgdir name="1703606">
+        <string name="name" value="柳德之剑"/>
+      </imgdir>
+      <imgdir name="1703607">
+        <string name="name" value="戌拉的金铃铛"/>
+      </imgdir>
+      <imgdir name="1703608">
+        <string name="name" value="山猫斜挎包"/>
+      </imgdir>
+      <imgdir name="1703609">
+        <string name="name" value="麦吉长剑"/>
+      </imgdir>
+      <imgdir name="1703610">
+        <string name="name" value="五彩月刀"/>
+      </imgdir>
+      <imgdir name="1703612">
+        <string name="name" value="草莓健身跳绳"/>
+      </imgdir>
+      <imgdir name="1703613">
+        <string name="name" value="出现“牛”的尤茨"/>
+      </imgdir>
+      <imgdir name="1703614">
+        <string name="name" value="金光灿烂"/>
+      </imgdir>
+      <imgdir name="1703615">
+        <string name="name" value="奢华黑色手拿包"/>
+      </imgdir>
+      <imgdir name="1703616">
+        <string name="name" value="蒜里蒜气"/>
+      </imgdir>
+      <imgdir name="1703617">
+        <string name="name" value="与鲁提同行"/>
+      </imgdir>
+      <imgdir name="1703618">
+        <string name="name" value="卯娘画轴"/>
+      </imgdir>
+      <imgdir name="1703619">
+        <string name="name" value="我和挚友"/>
+      </imgdir>
+      <imgdir name="1703620">
+        <string name="name" value="狐神守护"/>
+      </imgdir>
+      <imgdir name="1703621">
+        <string name="name" value="火焰鸟"/>
+      </imgdir>
+      <imgdir name="1703622">
+        <string name="name" value="决胜三分球"/>
+      </imgdir>
+      <imgdir name="1703623">
+        <string name="name" value="庆典权杖"/>
+      </imgdir>
+      <imgdir name="1703624">
+        <string name="name" value="玫瑰手捧花"/>
+      </imgdir>
+      <imgdir name="1703625">
+        <string name="name" value="次元穿行者遥控器"/>
+      </imgdir>
+      <imgdir name="1703626">
+        <string name="name" value="白熊裁剪师别针"/>
+      </imgdir>
+      <imgdir name="1703627">
+        <string name="name" value="卡西翁章鱼猎人发射器"/>
+      </imgdir>
+      <imgdir name="1703628">
+        <string name="name" value="美味粽子"/>
+      </imgdir>
+      <imgdir name="1703629">
+        <string name="name" value="黑玫瑰剑"/>
+      </imgdir>
+      <imgdir name="1703630">
+        <string name="name" value="制胜球拍"/>
+      </imgdir>
+      <imgdir name="1703631">
+        <string name="name" value="喜庆灯笼"/>
+      </imgdir>
+      <imgdir name="1703632">
+        <string name="name" value="传统灯笼"/>
+      </imgdir>
+      <imgdir name="1703633">
+        <string name="name" value="理疗师公文包"/>
+      </imgdir>
+      <imgdir name="1703634">
+        <string name="name" value="小恐龙布袋木偶"/>
+      </imgdir>
+      <imgdir name="1703635">
+        <string name="name" value="热烈的助威武器"/>
+      </imgdir>
+      <imgdir name="1703636">
+        <string name="name" value="雷鸣般掌声武器"/>
+      </imgdir>
+      <imgdir name="1703637">
+        <string name="name" value="喵星激光长鞭"/>
+      </imgdir>
+      <imgdir name="1703638">
+        <string name="name" value="圣湖守望长弓"/>
+      </imgdir>
+      <imgdir name="1703639">
+        <string name="name" value="蘑菇王国警卫队长之剑"/>
+      </imgdir>
+      <imgdir name="1703641">
+        <string name="name" value="粉黑笔记本"/>
+      </imgdir>
+      <imgdir name="1703642">
+        <string name="name" value="金鳞逐浪长杖"/>
+      </imgdir>
+      <imgdir name="1703643">
+        <string name="name" value="黑金手杖"/>
+      </imgdir>
+      <imgdir name="1703644">
+        <string name="name" value="绸带羽扇"/>
+      </imgdir>
+      <imgdir name="1703645">
+        <string name="name" value="置身星河武器"/>
+      </imgdir>
+      <imgdir name="1703646">
+        <string name="name" value="永恒智者烈焰"/>
+      </imgdir>
+      <imgdir name="1703647">
+        <string name="name" value="品克缤喇叭"/>
+      </imgdir>
+      <imgdir name="1703648">
+        <string name="name" value="冒险岛大学学生证"/>
+      </imgdir>
+      <imgdir name="1703649">
+        <string name="name" value="萤火点点"/>
+      </imgdir>
+      <imgdir name="1703650">
+        <string name="name" value="月影长戟"/>
+      </imgdir>
+      <imgdir name="1703651">
+        <string name="name" value="什锦烤串"/>
+      </imgdir>
+      <imgdir name="1703652">
+        <string name="name" value="妖精皮克"/>
+      </imgdir>
+      <imgdir name="1703655">
+        <string name="name" value="喵喵咖啡拿铁"/>
+      </imgdir>
+      <imgdir name="1703656">
+        <string name="name" value="软熊茶匙"/>
+      </imgdir>
+      <imgdir name="1703657">
+        <string name="name" value="巧克力郊游"/>
+      </imgdir>
+      <imgdir name="1703658">
+        <string name="name" value="星际滑板"/>
+      </imgdir>
+      <imgdir name="1703659">
+        <string name="name" value="草莓兔biubiu水枪"/>
+      </imgdir>
+      <imgdir name="1703660">
+        <string name="name" value="魔法棒棒糖"/>
+      </imgdir>
+      <imgdir name="1703662">
+        <string name="name" value="全息激光剑Ver.4"/>
+      </imgdir>
+      <imgdir name="1703663">
+        <string name="name" value="涂鸦喷漆罐"/>
+      </imgdir>
+      <imgdir name="1703664">
+        <string name="name" value="跃动篮球"/>
+      </imgdir>
+      <imgdir name="1703666">
+        <string name="name" value="优雅指挥棒"/>
+      </imgdir>
+      <imgdir name="1703667">
+        <string name="name" value="首席乐手小提琴"/>
+      </imgdir>
+      <imgdir name="1703668">
+        <string name="name" value="光辉使者之镰"/>
+      </imgdir>
+      <imgdir name="1703679">
+        <string name="name" value="烈焰刃"/>
+      </imgdir>
+      <imgdir name="1703680">
+        <string name="name" value="冷冻金枪鱼"/>
+      </imgdir>
+      <imgdir name="1703681">
+        <string name="name" value="英雄战剑"/>
+      </imgdir>
+      <imgdir name="1703684">
+        <string name="name" value="墨色鹤舞"/>
+      </imgdir>
+      <imgdir name="1703685">
+        <string name="name" value="墨色熊猫猛攻"/>
+      </imgdir>
+      <imgdir name="1703686">
+        <string name="name" value="量子刃刀"/>
+      </imgdir>
+      <imgdir name="1703687">
+        <string name="name" value="使徒信念武器"/>
+      </imgdir>
+      <imgdir name="1703689">
+        <string name="name" value="恶意激荡"/>
+      </imgdir>
+      <imgdir name="1703715">
+        <string name="name" value="琉璃法器"/>
+      </imgdir>
+      <imgdir name="1703716">
+        <string name="name" value="傀儡术士剪刀"/>
+      </imgdir>
+      <imgdir name="1703717">
+        <string name="name" value="桃心小恶魔"/>
+      </imgdir>
+      <imgdir name="1703718">
+        <string name="name" value="猫猫融化你的心"/>
+      </imgdir>
+      <imgdir name="1703773">
+        <string name="name" value="玄蛇阴阳刃"/>
+      </imgdir>
+      <imgdir name="1712000">
+        <string name="name" value="逆龙咆哮拳"/>
+      </imgdir>
+      <imgdir name="1712001">
+        <string name="name" value="寒木升龙拳"/>
+      </imgdir>
+      <imgdir name="1712002">
+        <string name="name" value="碧水洛龙拳"/>
+      </imgdir>
+      <imgdir name="1712020">
+        <string name="name" value="雷神之锤"/>
+      </imgdir>
+      <imgdir name="1712021">
+        <string name="name" value="金龙轰天锤"/>
+      </imgdir>
+      <imgdir name="1713000">
+        <string name="name" value="魔翼之弓"/>
+      </imgdir>
+      <imgdir name="1713001">
+        <string name="name" value="金龙振翅弓"/>
+      </imgdir>
+      <imgdir name="1713002">
+        <string name="name" value="天鹰弓（白）"/>
+      </imgdir>
+      <imgdir name="1713003">
+        <string name="name" value="天鹰弓（黄）"/>
+      </imgdir>
+      <imgdir name="1713004">
+        <string name="name" value="天鹰弓（黑）"/>
+      </imgdir>
+      <imgdir name="1714000">
+        <string name="name" value="闇黑弩"/>
+      </imgdir>
+      <imgdir name="1714001">
+        <string name="name" value="黄金飞龙弩"/>
+      </imgdir>
+      <imgdir name="1715000">
+        <string name="name" value="三刃雪钩"/>
+      </imgdir>
+      <imgdir name="1715001">
+        <string name="name" value="撕裂者"/>
+      </imgdir>
+      <imgdir name="1716000">
+        <string name="name" value="金枪"/>
+      </imgdir>
+      <imgdir name="1716001">
+        <string name="name" value="枭龙"/>
+      </imgdir>
+      <imgdir name="1717000">
+        <string name="name" value="霸王剑"/>
+      </imgdir>
+      <imgdir name="1717001">
+        <string name="name" value="亚历山大之剑"/>
+      </imgdir>
+      <imgdir name="1717002">
+        <string name="name" value="所罗门之剑"/>
+      </imgdir>
+      <imgdir name="1717003">
+        <string name="name" value="龙背刃"/>
+      </imgdir>
+      <imgdir name="1717004">
+        <string name="name" value="飞龙巨剑"/>
+      </imgdir>
+      <imgdir name="1718000">
+        <string name="name" value="凤凰刃"/>
+      </imgdir>
+      <imgdir name="1718001">
+        <string name="name" value="黑精灵拳刃"/>
+      </imgdir>
+      <imgdir name="1718002">
+        <string name="name" value="飞羽刃"/>
+      </imgdir>
+      <imgdir name="1718003">
+        <string name="name" value="阴风碎魂刃"/>
+      </imgdir>
+      <imgdir name="1718004">
+        <string name="name" value="蝉翼龙牙破"/>
+      </imgdir>
+      <imgdir name="1719000">
+        <string name="name" value="魔灵之翼"/>
+      </imgdir>
+      <imgdir name="1719001">
+        <string name="name" value="死灵法杖"/>
+      </imgdir>
+      <imgdir name="1719002">
+        <string name="name" value="魔灵之魂"/>
+      </imgdir>
+      <imgdir name="1719003">
+        <string name="name" value="冰肌玲珑杖"/>
+      </imgdir>
+      <imgdir name="1719004">
+        <string name="name" value="黑精灵王杖"/>
+      </imgdir>
+      <imgdir name="1719005">
+        <string name="name" value="朱雀长杖"/>
+      </imgdir>
+      <imgdir name="1719006">
+        <string name="name" value="玄武长杖"/>
+      </imgdir>
+      <imgdir name="1719007">
+        <string name="name" value="白虎长杖"/>
+      </imgdir>
+      <imgdir name="1719008">
+        <string name="name" value="青龙长杖"/>
+      </imgdir>
+      <imgdir name="1722000">
+        <string name="name" value="黄龙刀"/>
+      </imgdir>
+      <imgdir name="1722001">
+        <string name="name" value="月神刀"/>
+      </imgdir>
+      <imgdir name="1722002">
+        <string name="name" value="巨灵开山斧"/>
+      </imgdir>
+      <imgdir name="1722003">
+        <string name="name" value="血龙神斧"/>
+      </imgdir>
+      <imgdir name="1722040">
+        <string name="name" value="银龙枪"/>
+      </imgdir>
+      <imgdir name="1722041">
+        <string name="name" value="奥丁手戟"/>
+      </imgdir>
+      <imgdir name="1722042">
+        <string name="name" value="寒冰破魔枪"/>
+      </imgdir>
+      <imgdir name="1722043">
+        <string name="name" value="红莲落神枪"/>
+      </imgdir>
+      <imgdir name="1722044">
+        <string name="name" value="盘龙七冲枪"/>
+      </imgdir>
+      <imgdir name="1723001">
+        <string name="name" value="枫叶刃"/>
+      </imgdir>
+      <imgdir name="1723002">
+        <string name="name" value="枫叶杖"/>
+      </imgdir>
+      <imgdir name="1723003">
+        <string name="name" value="枫叶剑"/>
+      </imgdir>
+      <imgdir name="1723004">
+        <string name="name" value="枫叶锤"/>
+      </imgdir>
+      <imgdir name="1723005">
+        <string name="name" value="枫叶枪"/>
+      </imgdir>
+      <imgdir name="1723006">
+        <string name="name" value="枫叶矛"/>
+      </imgdir>
+      <imgdir name="1723007">
+        <string name="name" value="枫叶弓"/>
+      </imgdir>
+      <imgdir name="1723008">
+        <string name="name" value="枫叶弩"/>
+      </imgdir>
+      <imgdir name="1723009">
+        <string name="name" value="枫叶影"/>
+      </imgdir>
+      <imgdir name="1723010">
+        <string name="name" value="枫叶爪"/>
+      </imgdir>
+      <imgdir name="1723011">
+        <string name="name" value="枫叶短枪"/>
+      </imgdir>
+      <imgdir name="1723012">
+        <string name="name" value="枫叶枭首剑"/>
+      </imgdir>
+      <imgdir name="1723013">
+        <string name="name" value="枫叶锁魄铗"/>
+      </imgdir>
+      <imgdir name="1723014">
+        <string name="name" value="枫叶轰天镗"/>
+      </imgdir>
+      <imgdir name="1723015">
+        <string name="name" value="枫叶钻天枪"/>
+      </imgdir>
+      <imgdir name="1723016">
+        <string name="name" value="枫叶战斧"/>
+      </imgdir>
+      <imgdir name="1723017">
+        <string name="name" value="枫叶HAPPY弓"/>
+      </imgdir>
+      <imgdir name="1723018">
+        <string name="name" value="枫叶击星弩"/>
+      </imgdir>
+      <imgdir name="1723019">
+        <string name="name" value="枫叶定天拳"/>
+      </imgdir>
+      <imgdir name="1723020">
+        <string name="name" value="枫叶金爪"/>
+      </imgdir>
+      <imgdir name="1723021">
+        <string name="name" value="冒险岛加仑手枪"/>
+      </imgdir>
+      <imgdir name="1723022">
+        <string name="name" value="枫叶丹心杖"/>
+      </imgdir>
+      <imgdir name="1723023">
+        <string name="name" value="燃烧的火焰刀"/>
+      </imgdir>
+      <imgdir name="1723024">
+        <string name="name" value="黄金双牙勾"/>
       </imgdir>
     </imgdir>
   </imgdir>
