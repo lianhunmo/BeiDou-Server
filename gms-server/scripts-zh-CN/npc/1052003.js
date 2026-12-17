@@ -1,7 +1,7 @@
 /* Chris
         Victoria Road : Kerning City Repair Shop (103000006)
         
-        Refining NPC: 
+        Refining NPC：
         * Minerals
         * Jewels
         * Special - Iron Hog's Metal Hoof x 100 into Steel Plate

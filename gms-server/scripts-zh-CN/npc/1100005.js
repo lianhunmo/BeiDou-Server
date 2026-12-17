@@ -1,8 +1,8 @@
 /**
  ----------------------------------------------------------------------------------
- Skyferry Between Victoria Island, Ereve and Orbis.
+ Skyferry Between 维多利亚岛, Ereve and Orbis.
 
- 1100005 Kiriru (On boat between Ereve and Victoria Island)
+ 1100005 Kiriru (On boat between Ereve and 维多利亚岛)
 
  Credits to: MapleSanta
  ----------------------------------------------------------------------------------

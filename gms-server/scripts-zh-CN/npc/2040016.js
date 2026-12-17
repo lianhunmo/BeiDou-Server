@@ -23,10 +23,10 @@
 /* Pi
 	Ludibrium Village (220000300)
 	
-	Refining NPC: 
+	Refining NPC：
 	* Minerals
 	* Jewels
-	* Moon/Star Rocks
+	* Moon/星石s
 	* Crystals (minus Dark)
 	* Processed Wood/Screws
 	* Arrows/Bronze Arrows/Steel Arrows

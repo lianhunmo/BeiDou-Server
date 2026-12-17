@@ -1,6 +1,6 @@
 /*
 	QUEST: Recovered Royal Seal.
-	NPC: Violetta
+	NPC：Violetta
 */
 
 var status = -1;

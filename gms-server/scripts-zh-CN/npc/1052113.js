@@ -24,9 +24,9 @@ function action(mode, type, selection) {
             return;
         }
 
-        var selStr = "Would you like to go into the Training Center?";
+        var selStr = ""你想进入训练中心吗？"";
         for (var i = 0; i < num; i++) {
-            selStr += "\r\n#b#L" + i + "#Training Center " + i + " (" + cm.getPlayerCount(map + i) + "/" + maxp + ")#l#k";
+            selStr += "\r\n#b#L" + i + "#训练中心 " + i + " (" + cm.getPlayerCount(map + i) + "/" + maxp + ")#l#k";
         }
         cm.sendSimple(selStr);
     } else if (status == 1) {

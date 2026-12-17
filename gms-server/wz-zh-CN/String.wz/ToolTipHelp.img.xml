@@ -130,7 +130,7 @@
                 <string name="Desc" value="向南港"/>
             </imgdir>
             <imgdir name="3">
-                <string name="Title" value="Amherst"/>
+                <string name="Title" value="阿默斯特"/>
             </imgdir>
         </imgdir>
         <imgdir name="1010000">
@@ -960,18 +960,18 @@
         </imgdir>
         <imgdir name="230020100">
             <imgdir name="0">
-                <string name="Title" value="The Sharp Unknown"/>
+                <string name="Title" value="锋利的未知"/>
             </imgdir>
             <imgdir name="1">
-                <string name="Title" value="Blue Seaweed Road"/>
+                <string name="Title" value="蓝海藻之路"/>
             </imgdir>
         </imgdir>
         <imgdir name="230030000">
             <imgdir name="0">
-                <string name="Title" value="Mushroom Coral Hill"/>
+                <string name="Title" value="蘑菇珊瑚丘"/>
             </imgdir>
             <imgdir name="1">
-                <string name="Title" value="Big Fish Valley"/>
+                <string name="Title" value="大鱼谷"/>
             </imgdir>
         </imgdir>
         <imgdir name="230030200">
@@ -981,7 +981,7 @@
         </imgdir>
         <imgdir name="230020200">
             <imgdir name="0">
-                <string name="Title" value="Mushroom Coral Hill"/>
+                <string name="Title" value="蘑菇珊瑚丘"/>
             </imgdir>
         </imgdir>
         <imgdir name="240000000">
@@ -1321,31 +1321,31 @@
         </imgdir>
         <imgdir name="680000000">
             <imgdir name="0">
-                <string name="Title" value="Amoria Wedding Shop"/>
+                <string name="Title" value="阿莫利亚婚礼商店"/>
             </imgdir>
             <imgdir name="1">
-                <string name="Title" value="Saint Maple Altar"/>
+                <string name="Title" value="圣枫祭坛"/>
             </imgdir>
             <imgdir name="2">
-                <string name="Title" value="Amoria Plastic Surgery "/>
+                <string name="Title" value="阿莫利亚整形外科 "/>
             </imgdir>
             <imgdir name="3">
-                <string name="Title" value="Amoria Hair Salon"/>
+                <string name="Title" value="阿莫利亚理发店"/>
             </imgdir>
             <imgdir name="4">
-                <string name="Title" value="White Wedding Altar"/>
+                <string name="Title" value="白色婚礼祭坛"/>
             </imgdir>
             <imgdir name="5">
-                <string name="Title" value="Amoria"/>
+                <string name="Title" value="阿莫利亚"/>
             </imgdir>
             <imgdir name="6">
-                <string name="Title" value="Purple Plains 1"/>
+                <string name="Title" value="紫色平原 1"/>
             </imgdir>
             <imgdir name="7">
-                <string name="Title" value="Wedding Cathedral"/>
+                <string name="Title" value="婚礼大教堂"/>
             </imgdir>
             <imgdir name="8">
-                <string name="Title" value="Wedding Chapel"/>
+                <string name="Title" value="婚礼小教堂"/>
             </imgdir>
         </imgdir>
         <imgdir name="500020100">
@@ -1706,7 +1706,7 @@
                 <string name="Desc" value="冰峰雪域的猎人制作的小祭坛。\n是为了消去雪山魔女的怒气而制\n作的。据说把雪山打猎获得的战\n利品交给魔女，就可以消去她的\n怒气。"/>
             </imgdir>
             <imgdir name="1">
-                <string name="Title" value="Rider&apos;s Field"/>
+                <string name="Title" value="骑手场地"/>
             </imgdir>
         </imgdir>
         <imgdir name="229010000">
@@ -1804,7 +1804,7 @@
             </imgdir>
         </imgdir>
         <imgdir name="100040105">
-            <string name="quest00" value="Rotten Tree Trail"/>
+            <string name="quest00" value="朽木小径"/>
             <imgdir name="0">
                 <string name="Title" value="巫婆森林II"/>
             </imgdir>
@@ -1881,8 +1881,8 @@
                 <string name="Title" value="老虎山坡"/>
             </imgdir>
             <imgdir name="2">
-                <string name="Title" value="Tower"/>
-                <string name="Desc" value="All those that pass Fox Valley should throw Samiho&apos;s tail from the top of the tower to pay off it&apos;s scores"/>
+                <string name="Title" value="塔"/>
+                <string name="Desc" value="凡是经过狐狸谷的人，都应从塔顶抛下萨米霍的尾巴，以偿还所欠的债"/>
             </imgdir>
         </imgdir>
         <imgdir name="261000000">
@@ -2209,7 +2209,7 @@
                 <string name="Title" value="勇士部落西部(勇士部落方向)"/>
             </imgdir>
             <imgdir name="2">
-                <string name="Title" value="Abandoned Subway Station"/>
+                <string name="Title" value="废弃地铁站"/>
             </imgdir>
         </imgdir>
         <imgdir name="102050000">
@@ -7439,8 +7439,8 @@
     <imgdir name="MTS">
         <imgdir name="Button">
             <imgdir name="Check">
-                <string name="Title" value="Check Points"/>
-                <string name="Desc" value="Checking the remaining points."/>
+                <string name="Title" value="检查点"/>
+                <string name="Desc" value="正在检查剩余点数。"/>
             </imgdir>
         </imgdir>
     </imgdir>
@@ -7559,13 +7559,13 @@
                     <vector name="rb" x="55" y="101"/>
                 </imgdir>
                 <imgdir name="4">
-                    <string name="Title" value="HP(Health Point)"/>
+                    <string name="Title" value="HP（生命值）"/>
                     <string name="Desc" value="表示生命状态的数值，下降到0角色就会死亡\n受到敌人的攻击或者使用特定技能时将消耗\n生命值，最大值为30,000。"/>
                     <vector name="lt" x="8" y="104"/>
                     <vector name="rb" x="55" y="119"/>
                 </imgdir>
                 <imgdir name="5">
-                    <string name="Title" value="MP(Mana Point)"/>
+                    <string name="Title" value="MP（魔力值）"/>
                     <string name="Desc" value="使用多种技能时需要的魔力值\n最大值为30,000点。"/>
                     <vector name="lt" x="8" y="122"/>
                     <vector name="rb" x="55" y="137"/>

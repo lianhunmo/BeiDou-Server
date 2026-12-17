@@ -58,7 +58,7 @@ function end(mode, type, selection) {
 			return;
 		}		
 		if (status == 0) {
-			qm.sendOk("Not coded yet.");
+			qm.sendOk("尚未实现。");
 			qm.dispose();
 		}
 	}

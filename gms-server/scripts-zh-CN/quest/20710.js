@@ -1,7 +1,7 @@
 /*
 	Author: DietStory v1.02 dev team
-	NPC: Matthias
-	Quest: Hidden Inside the Trash Can
+	NPC：Matthias
+	任务：Hidden Inside the Trash Can
 */
 
 

@@ -47,7 +47,7 @@ function action(mode, type, selection) {
             sel = selection;
         }
         if (selection == 0) {
-            var text = "Let's see what you brought...#b";
+            var text = "让我看看你带来了什么……#b";
             for (var i = 0; i < 5; i++) {
                 text += "\r\n#L" + i + "##t" + (3994090 + i) + "#";
             }
@@ -55,7 +55,7 @@ function action(mode, type, selection) {
         } else if (selection == 1) {
             var text = "";
             for (var i = 0; i < 5; i++) {
-                text += "The current market price for #t" + (i + 3994090) + "# is #rNOT DONE#k mesos\r\n";
+                text += "当前 #t 的市场价格为 " + (i + 3994090) + "# 为 #r尚未完成#k 金币\r\n";
             }
             cm.sendNext("抱歉，我无法完成你的要求。");
             cm.dispose();
@@ -76,9 +76,9 @@ function action(mode, type, selection) {
         }
     } else if (status == 2) {
         if (sel == 0) {
-            cm.sendGetNumber("How many would you like to sell?", 0, 0, 200);
+            cm.sendGetNumber("你想出售多少个？", 0, 0, 200);
         } else {
-            cm.sendPrev("Oh, and the prices are subject to change. I can't get the short end of the stick, I have to stay in business! Check back with me frequently, my prices change by the hour!");
+            cm.sendPrev("哦，价格会有所变动。我可不能吃亏，还得做生意呢！常来找我看看，我的价格每小时都在变！");
         }
     } else if (status == 3) {
         if (sel == 0) {

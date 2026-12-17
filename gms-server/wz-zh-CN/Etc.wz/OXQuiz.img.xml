@@ -2,209 +2,209 @@
 <imgdir name="OXQuiz.img">
   <imgdir name="1">
     <imgdir name="1">
-      <string name="q" value="The weakest monster in MapleStory is the BLUE SNAIL."/>
+      <string name="q" value="冒险岛中最弱的怪物是蓝蜗牛。"/>
       <int name="a" value="0"/>
-      <string name="d" value="The weakest monster is the GREEN SNAIL. (LV. 1)"/>
+      <string name="d" value="最弱的怪物是绿蜗牛。（1 级）"/>
     </imgdir>
     <imgdir name="2">
-      <string name="q" value="The most powerful monster in MapleStory is the JR. BALROG."/>
+      <string name="q" value="冒险岛中最强的怪物是小巴洛古。"/>
       <int name="a" value="0"/>
-      <string name="d" value="Currently the most powerful monster is the CRIMSON BALROG."/>
+      <string name="d" value="目前最强的怪物是红巴洛古。"/>
     </imgdir>
     <imgdir name="3">
-      <string name="q" value="RED SNAILS can only be found at the Maple Island, where the beginners play."/>
+      <string name="q" value="红蜗牛只能在初心者活动的枫叶岛上找到。"/>
       <int name="a" value="0"/>
-      <string name="d" value="There&apos;s quite a lot of them at Victoria Island, too."/>
+      <string name="d" value="金银岛上也有很多。"/>
     </imgdir>
     <imgdir name="4">
-      <string name="q" value="You&apos;ll occasionaly obtain [Pig Tail] after defeating the PIG."/>
+      <string name="q" value="击败猪之后偶尔会获得[猪尾巴]。"/>
       <int name="a" value="0"/>
-      <string name="d" value="You&apos;ll occasionally obtain [Pig Head]."/>
+      <string name="d" value="偶尔会获得[猪头]。"/>
     </imgdir>
     <imgdir name="5">
-      <string name="q" value="You&apos;ll obtain [Blue Ribbon] by defeating the RIBBONED PIG."/>
+      <string name="q" value="击败蝴蝶结猪可获得[蓝丝带]。"/>
       <int name="a" value="0"/>
-      <string name="d" value="You&apos;ll obtain [Red Ribbon]."/>
+      <string name="d" value="会获得[红丝带]。"/>
     </imgdir>
     <imgdir name="6">
-      <string name="q" value="The weakest among the mushrooms is the ORANGE MUSHROOM."/>
+      <string name="q" value="蘑菇中最弱的是橙色蘑菇。"/>
       <int name="a" value="0"/>
-      <string name="d" value="The weakest among the mushrooms is the SPORE. (LV. 2)"/>
+      <string name="d" value="蘑菇中最弱的是孢子蘑菇。（2 级）"/>
     </imgdir>
     <imgdir name="7">
-      <string name="q" value="You&apos;ll obtain [Lupin&apos;s Doll] by defeating the cute monkey monster called LUPIN."/>
+      <string name="q" value="击败名为露平的可爱猴子怪物可获得[露平的玩偶]。"/>
       <int name="a" value="1"/>
-      <string name="d" value="You&apos;ll obtain Lupin&apos;s Doll, banana, and others."/>
+      <string name="d" value="会获得露平的玩偶、香蕉等。"/>
     </imgdir>
     <imgdir name="8">
-      <string name="q" value="DRAKE is a monster that lives deep in the Dungeon. You&apos;ll occasionally obtain [Drake&apos;s Toenail] by defeating it."/>
+      <string name="q" value="德雷克是栖息在迷宫深处的怪物。击败它偶尔可获得[德雷克的脚趾甲]。"/>
       <int name="a" value="0"/>
-      <string name="d" value="You&apos;ll obtain [Drake&apos;s Skin]."/>
+      <string name="d" value="会获得[德雷克的皮]。"/>
     </imgdir>
     <imgdir name="9">
-      <string name="q" value="When you defeat the PIG, WILD BOAR, or the HORNED MUSHROOM, you&apos;ll obtain [leather]."/>
+      <string name="q" value="击败猪、野猪或角蘑菇时，会获得[皮革]。"/>
       <int name="a" value="0"/>
-      <string name="d" value="HORNED MUSHROOM does not provide [leather]."/>
+      <string name="d" value="角蘑菇不会掉落[皮革]。"/>
     </imgdir>
     <imgdir name="10">
-      <string name="q" value="The slimes you&apos;ll see often at the beginner&apos;s map or around Ellinia are the BLUE SLIMES."/>
+      <string name="q" value="在初心者地图或魔法密林附近常见的史莱姆是蓝水灵。"/>
       <int name="a" value="0"/>
-      <string name="d" value="At the beginner&apos;s map, you&apos;ll see the GREEN SLIMES."/>
+      <string name="d" value="在初心者地图上看到的是绿水灵。"/>
     </imgdir>
     <imgdir name="11">
-      <string name="q" value="The GREEN MUSHROOM that you&apos;ll see often around the field, forrest, or the construction site has a grey horn on its cap."/>
+      <string name="q" value="在田野、森林或工地附近常见的绿蘑菇，帽子上有一只灰色的角。"/>
       <int name="a" value="0"/>
-      <string name="d" value="GREEN MUSHROOMS do not have horns."/>
+      <string name="d" value="绿蘑菇没有角。"/>
     </imgdir>
     <imgdir name="12">
-      <string name="q" value="The WILD CARGO that lives deep in the Dungeon is very adept at attacking both up-close and long-range."/>
+      <string name="q" value="栖息在迷宫深处的荒野卡戈非常擅长近身与远程攻击。"/>
       <int name="a" value="0"/>
-      <string name="d" value="WILD CARGO only attacks up-close."/>
+      <string name="d" value="荒野卡戈只进行近身攻击。"/>
     </imgdir>
     <imgdir name="13">
-      <string name="q" value="EVIL EYE, CURSE EYE, and COLD EYE all look similar, but only EVIL EYE has two eyes."/>
+      <string name="q" value="邪恶之眼、诅咒之眼与冰寒之眼外形相似，但只有邪恶之眼有两只眼睛。"/>
       <int name="a" value="0"/>
-      <string name="d" value="They all have one eye."/>
+      <string name="d" value="它们都只有一只眼睛。"/>
     </imgdir>
     <imgdir name="14">
-      <string name="q" value="The LIGATORS that live around the swamps look a lot like spiders."/>
+      <string name="q" value="栖息在沼泽附近的鳄鱼怪长得很像蜘蛛。"/>
       <int name="a" value="0"/>
-      <string name="d" value="They resemble alligators."/>
+      <string name="d" value="它们像鳄鱼。"/>
     </imgdir>
     <imgdir name="15">
-      <string name="q" value="The WILD CARGO that live deep in the Dungeon is the mutant version of a cat with a single horn at the center of its head."/>
+      <string name="q" value="栖息在迷宫深处的荒野卡戈是猫的变异体，头顶中央长着一只角。"/>
       <int name="a" value="0"/>
-      <string name="d" value="WILD CARGO has 2 huge horns."/>
+      <string name="d" value="荒野卡戈有两只大角。"/>
     </imgdir>
     <imgdir name="16">
-      <string name="q" value="The JR. BALROG that lives in the cursed altar is a LV. 80 monster."/>
+      <string name="q" value="栖息在诅咒祭坛的小巴洛古是 80 级怪物。"/>
       <int name="a" value="1"/>
-      <string name="d" value="JR. BALROG is a LV. 80 monster."/>
+      <string name="d" value="小巴洛古是 80 级怪物。"/>
     </imgdir>
     <imgdir name="17">
-      <string name="q" value="The fastest monster in MapleStory is the STONE GOLLEM."/>
+      <string name="q" value="冒险岛中速度最快的怪物是石头人。"/>
       <int name="a" value="0"/>
-      <string name="d" value="STONE GOLLEM and DARK STONE GOLLEM is considered the slowest monsters in the game."/>
+      <string name="d" value="石头人与暗黑石头人被认为是游戏中速度最慢的怪物。"/>
     </imgdir>
     <imgdir name="18">
-      <string name="q" value="The nasty ZOMBIE LUPIN&apos;s are made of black magic and the cursed doll through Grendel the Really Old. "/>
+      <string name="q" value="讨厌的僵尸露平是由老格伦德尔的黑魔法与受诅咒的玩偶制成的。"/>
       <int name="a" value="1"/>
-      <string name="d" value="It&apos;s a monster made out of Grendel the Really Old&apos;s black magic."/>
+      <string name="d" value="它是用老格伦德尔的黑魔法制造出来的怪物。"/>
     </imgdir>
     <imgdir name="19">
-      <string name="q" value="MUSHMOM, a humongous mushroom monster, is basically a giant version of the ORANGE MUSHROOM."/>
+      <string name="q" value="巨大蘑菇怪蘑菇妈妈基本上就是橙色蘑菇的巨型版。"/>
       <int name="a" value="1"/>
-      <string name="d" value="MUSHMOM is a giant version of the ORANGE MUSHROOM."/>
+      <string name="d" value="蘑菇妈妈是橙色蘑菇的巨型版。"/>
     </imgdir>
     <imgdir name="20">
-      <string name="q" value="BUBBLINGS that reside in subways attack by firing bubbles from long range."/>
+      <string name="q" value="栖息在地铁的泡泡怪会从远处发射泡泡攻击。"/>
       <int name="a" value="0"/>
-      <string name="d" value="BUBBLINGS only attack up-close."/>
+      <string name="d" value="泡泡怪只进行近身攻击。"/>
     </imgdir>
     <imgdir name="21">
-      <string name="q" value="STIRGE, a flying monster, usually flies around for a long time, and then takes a break by hanging on the ceiling."/>
+      <string name="q" value="飞行怪物蝙蝠怪通常长时间飞来飞去，然后吊在天花板上休息。"/>
       <int name="a" value="0"/>
-      <string name="d" value="They never stop flying."/>
+      <string name="d" value="它们从不停止飞行。"/>
     </imgdir>
     <imgdir name="22">
-      <string name="q" value="You&apos;ll obtain [Jr. Necki&apos;s Skin] by defeating the JR. NECKI, and when eaten, you&apos;ll recover some of your MP."/>
+      <string name="q" value="击败小尼基可获得[小尼基的皮]，食用后能恢复一些 MP。"/>
       <int name="a" value="0"/>
-      <string name="d" value="[Jr. Necki&apos;s Skin] is not edible."/>
+      <string name="d" value="[小尼基的皮]不可食用。"/>
     </imgdir>
     <imgdir name="23">
-      <string name="q" value="JR. WRAITH, a monster that resembles ghost, occasionally offers a [Blue Tablecloth]."/>
+      <string name="q" value="外形像幽灵的小怨灵偶尔会掉落[蓝色桌布]。"/>
       <int name="a" value="0"/>
-      <string name="d" value="They only offer [White Tablecloth]."/>
+      <string name="d" value="它们只会掉落[白色桌布]。"/>
     </imgdir>
     <imgdir name="24">
-      <string name="q" value="LORANG, a crab-resembling monster around Florina Beach, occasionally attacks while jumping."/>
+      <string name="q" value="黄金海滩附近形似螃蟹的洛朗偶尔会跳跃着攻击。"/>
       <int name="a" value="1"/>
-      <string name="d" value="They do resemble crabs, but they do attack while jumping, too."/>
+      <string name="d" value="它们确实像螃蟹，但也确实会跳跃着攻击。"/>
     </imgdir>
     <imgdir name="25">
-      <string name="q" value="LORANG, a crab-resembling monster, digs the sand and hides in there if they are near death."/>
+      <string name="q" value="形似螃蟹的洛朗在濒死时会挖沙躲进去。"/>
       <int name="a" value="0"/>
-      <string name="d" value="They&apos;ll fight til they die. (Bravo...)"/>
+      <string name="d" value="它们会战斗到死。（真勇敢……）"/>
     </imgdir>
     <imgdir name="26">
-      <string name="q" value="UMTI, the monster that resembles a sea turtle, usually attacks long-range with force."/>
+      <string name="q" value="形似海龟的乌姆提通常以强力远程攻击。"/>
       <int name="a" value="1"/>
-      <string name="d" value="UMTI&apos;s attack long-range."/>
+      <string name="d" value="乌姆提会远程攻击。"/>
     </imgdir>
     <imgdir name="27">
-      <string name="q" value="[Iron Hog&apos;s Metal Hoof] is obtainable through IRON HOG, a metal armor-dressed monster that resembles a horse."/>
+      <string name="q" value="[铁猪的铁蹄]可从披着金属铠甲、外形像马的铁猪身上获得。"/>
       <int name="a" value="0"/>
-      <string name="d" value="IRON HOG is a pig."/>
+      <string name="d" value="铁猪是猪。"/>
     </imgdir>
     <imgdir name="28">
-      <string name="q" value="[Medicine with Weird Vibes], an item given by Wraith, will make you really feel weird if consumed."/>
+      <string name="q" value="怨灵给予的[散发怪味的药水]若饮用，会让你感觉非常奇怪。"/>
       <int name="a" value="0"/>
-      <string name="d" value="[Medicine with Weird Vibes] cannot be consumed."/>
+      <string name="d" value="[散发怪味的药水]不可饮用。"/>
     </imgdir>
     <imgdir name="29">
-      <string name="q" value="MALADY, a monster that flies around with the broom, fires away laser beams from far out."/>
+      <string name="q" value="骑着扫帚飞行的怪物玛拉迪会从远处发射激光。"/>
       <int name="a" value="0"/>
-      <string name="d" value="MALADY only attacks up-close."/>
+      <string name="d" value="玛拉迪只进行近身攻击。"/>
     </imgdir>
     <imgdir name="100">
-      <string name="q" value="RED DRAKE is the only Drake that attacks long-range."/>
+      <string name="q" value="红德雷克是唯一会远程攻击的德雷克。"/>
       <int name="a" value="1"/>
-      <string name="d" value="RED DRAKE attacks long-range with force."/>
+      <string name="d" value="红德雷克会强力远程攻击。"/>
     </imgdir>
     <imgdir name="101">
-      <string name="q" value="CROKO, which lives around swamps, is higher leveled than COPPER DRAKE."/>
+      <string name="q" value="栖息在沼泽附近的克罗科等级比铜德雷克高。"/>
       <int name="a" value="1"/>
-      <string name="d" value="CROKO is LV. 52, and COPPER DRAKE is LV. 45."/>
+      <string name="d" value="克罗科是 52 级，铜德雷克是 45 级。"/>
     </imgdir>
     <imgdir name="102">
-      <string name="q" value="COPPER DRAKE can be found near Perion, and is known for attacking from long-range."/>
+      <string name="q" value="铜德雷克可在勇士部落附近找到，以远程攻击著称。"/>
       <int name="a" value="0"/>
-      <string name="d" value="It only attacks from up-close."/>
+      <string name="d" value="它只进行近身攻击。"/>
     </imgdir>
     <imgdir name="103">
-      <string name="q" value="Every monster from El Nath is weak against fire-based attacks."/>
+      <string name="q" value="冰封雪域的所有怪物都惧怕火焰属性攻击。"/>
       <int name="a" value="0"/>
-      <string name="d" value="DARK YETI and DARK PEPE are weak against religious attacks."/>
+      <string name="d" value="暗黑雪人与暗黑佩佩惧怕神圣属性攻击。"/>
     </imgdir>
     <imgdir name="104">
-      <string name="q" value="JR. YETI and the Transforming JR. YETI have the same level and HP."/>
+      <string name="q" value="小雪人与变身小雪人的等级和 HP 相同。"/>
       <int name="a" value="1"/>
-      <string name="d" value="They are both LV. 50 with HP 3700."/>
+      <string name="d" value="两者都是 50 级、HP 3700。"/>
     </imgdir>
     <imgdir name="105">
-      <string name="q" value="CRIMSON BALROG, LV 100, does not get poisoned from posion-based attacks."/>
+      <string name="q" value="100 级的红巴洛古不会因毒属性攻击而中毒。"/>
       <int name="a" value="1"/>
-      <string name="d" value="It cancels out poison-based attacks, but is vulnerable against religious attacks."/>
+      <string name="d" value="它能抵消毒属性攻击，但惧怕神圣属性攻击。"/>
     </imgdir>
     <imgdir name="106">
-      <string name="q" value="MALADY, the monster flying around in broom, is an undead monster."/>
+      <string name="q" value="骑着扫帚飞行的怪物玛拉迪是不死系怪物。"/>
       <int name="a" value="0"/>
-      <string name="d" value="It&apos;s weak against religious attacks, but is NOT an undead monster."/>
+      <string name="d" value="它惧怕神圣属性攻击，但并不是不死系怪物。"/>
     </imgdir>
     <imgdir name="107">
-      <string name="q" value="The monsters that offer [Stiff Feather] are HECTOR, DARK YETI, and LYCANTHROPE."/>
+      <string name="q" value="掉落[坚硬羽毛]的怪物是赫克托、暗黑雪人与狼人。"/>
       <int name="a" value="0"/>
-      <string name="d" value="HECTOR, DARK YETI, and LYCANTHROPE offer [Stiff Feather]."/>
+      <string name="d" value="赫克托、暗黑雪人与狼人掉落[坚硬羽毛]。"/>
     </imgdir>
     <imgdir name="108">
-      <string name="q" value="The monsters that offer [Soft Feather] are YETI, JR. YETI, WHITE FANG, LYCANTHROPE, AND LUPIN."/>
+      <string name="q" value="掉落[柔软羽毛]的怪物是雪人、小雪人、白牙、狼人与露平。"/>
       <int name="a" value="0"/>
-      <string name="d" value="LUPIN offers [Stiff Feather]."/>
+      <string name="d" value="露平掉落[坚硬羽毛]。"/>
     </imgdir>
     <imgdir name="109">
-      <string name="q" value="AXE STUMP is a monster borne of rage towards a lumberjack that forgot to take off the axe from the tree."/>
+      <string name="q" value="斧头树桩是由对忘记把斧头从树上取下的伐木工的愤怒而诞生的怪物。"/>
       <int name="a" value="1"/>
-      <string name="d" value="There&apos;s a legend where AXE STUMP is a monster borne of rage towards a lumberjack that forgot to take off the axe from the tree."/>
+      <string name="d" value="传说斧头树桩是对忘记把斧头从树上取下的伐木工的愤怒所诞生的怪物。"/>
     </imgdir>
     <imgdir name="110">
-      <string name="q" value="WEREWOLF summons its other self to attack."/>
+      <string name="q" value="狼人会召唤另一个自己来攻击。"/>
       <int name="a" value="0"/>
-      <string name="d" value="WEREWOLF does not have its other self."/>
+      <string name="d" value="狼人没有另一个自己。"/>
     </imgdir>
     <imgdir name="111">
-      <string name="q" value="NEPENDEATH and DARK NEPENDEATH are the only monsters that do not move around."/>
+      <string name="q" value="尼彭迪斯与暗黑尼彭迪斯是唯一不会移动的怪物。"/>
       <int name="a" value="1"/>
-      <string name="d" value="NEPENDEATH does not move around and attack."/>
+      <string name="d" value="尼彭迪斯不会移动攻击。"/>
     </imgdir>
     <imgdir name="112">
       <string name="q" value="아랫마을에 등장하는 왕도깨비 중 파란왕도깨비는 돼지고기산적을 이용해서 소환할 수 있다."/>
@@ -217,7 +217,7 @@
       <string name="d" value="노란왕 도깨비 - 돼지고기산적"/>
     </imgdir>
     <imgdir name="114">
-      <string name="q" value="메이플스토리 내에서 가장 약한 몬스터는 &apos;스포아&apos;이다."/>
+      <string name="q" value="冒险岛内最弱的怪物是“孢子蘑菇”。"/>
       <int name="a" value="0"/>
       <string name="d" value="스포아가 아니라 달팽이가 가장 약한 몬스터이다."/>
     </imgdir>
@@ -254,381 +254,381 @@
   </imgdir>
   <imgdir name="2">
     <imgdir name="1">
-      <string name="q" value="You&apos;ll need 15 tree branches to make 1 Processed Wood. "/>
+      <string name="q" value="制作 1 个加工木材需要 15 根树枝。 "/>
       <int name="a" value="0"/>
-      <string name="d" value="10 tree branches is enough."/>
+      <string name="d" value="10 根树枝就够了。"/>
     </imgdir>
     <imgdir name="2">
-      <string name="q" value="You&apos;ll make a set of screws, 15 screws in total, with a Bronze Plate and a Steel Plate."/>
+      <string name="q" value="用一块青铜板和一块钢板可以制作一套螺丝，共 15 个。"/>
       <int name="a" value="1"/>
-      <string name="d" value="Screws are useful for making or upgrading items."/>
+      <string name="d" value="螺丝在制作或升级道具时很有用。"/>
     </imgdir>
     <imgdir name="3">
-      <string name="q" value="Fusion Mace, a one-handed blunt weapon, is only available to Warriors and Magicians."/>
+      <string name="q" value="单手钝器融合锤只有战士和法师可以使用。"/>
       <int name="a" value="1"/>
-      <string name="d" value="It&apos;s only available to Warriors and Magicians."/>
+      <string name="d" value="只有战士和法师可以使用。"/>
     </imgdir>
     <imgdir name="4">
-      <string name="q" value="Mace, a one-handed blunt weapon, is only available to Warriors and Magicians."/>
+      <string name="q" value="单手钝器锤只有战士和法师可以使用。"/>
       <int name="a" value="1"/>
-      <string name="d" value="Mace is only available to Warriors and Magicians."/>
+      <string name="d" value="锤只有战士和法师可以使用。"/>
     </imgdir>
     <imgdir name="5">
-      <string name="q" value="Long Sword, a one-handed sword, is available to everyone BUT the beginners."/>
+      <string name="q" value="单手剑长剑除了初心者之外所有人都可以使用。"/>
       <int name="a" value="0"/>
-      <string name="d" value="Beginners can use it, too."/>
+      <string name="d" value="初心者也可以使用。"/>
     </imgdir>
     <imgdir name="6">
-      <string name="q" value="Balanche, a weapon for Bowman sold at Henesys, has an item option of STR + 2 attached to it."/>
+      <string name="q" value="在射手村出售的弓手武器巴兰奇带有力量 +2 的道具属性。"/>
       <int name="a" value="0"/>
-      <string name="d" value="Balanche has an item option of STR + 1 attached to it."/>
+      <string name="d" value="巴兰奇带有力量 +1 的道具属性。"/>
     </imgdir>
     <imgdir name="7">
-      <string name="q" value="The One-side Only Earring is available through stores, but NOT the Amethyst Earring."/>
+      <string name="q" value="单边耳环可在商店购买，但紫水晶耳环不能。"/>
       <int name="a" value="0"/>
-      <string name="d" value="Amethyst Earring can be purchased at the Henesys Department Store."/>
+      <string name="d" value="紫水晶耳环可在射手村百货商店购买。"/>
     </imgdir>
     <imgdir name="8">
-      <string name="q" value="The Blue Whitebottom Shoes that can be worn from LV. 26 on, is available to everyone, including the beginners."/>
+      <string name="q" value="26 级起可穿的蓝白底鞋包括初心者在内所有人都能使用。"/>
       <int name="a" value="1"/>
-      <string name="d" value="It is available to everyone."/>
+      <string name="d" value="所有人都能使用。"/>
     </imgdir>
     <imgdir name="9">
-      <string name="q" value="The Armor Scroll consists of two types - the one for DEF, and the one for HP."/>
+      <string name="q" value="盔甲卷轴分为两种——防御型和 HP 型。"/>
       <int name="a" value="1"/>
-      <string name="d" value="You can check through the Perion Department Store."/>
+      <string name="d" value="你可以去勇士部落百货商店查看。"/>
     </imgdir>
     <imgdir name="10">
-      <string name="q" value="When purchasing a 100% scroll at the store, the scroll for two-handed weapon is more expensive than the one for one-handed weapon."/>
+      <string name="q" value="在商店购买 100% 卷轴时，双手武器卷轴比单手武器卷轴更贵。"/>
       <int name="a" value="0"/>
-      <string name="d" value="The price for the scrolls for both the two-handed or one-handed weapon are the same."/>
+      <string name="d" value="双手武器与单手武器卷轴的价格相同。"/>
     </imgdir>
     <imgdir name="11">
-      <string name="q" value="The weapon store at Ellinia only sells scrolls for Staff and Wand."/>
+      <string name="q" value="魔法密林的武器店只出售法杖与短杖卷轴。"/>
       <int name="a" value="0"/>
-      <string name="d" value="The scrolls for earrings are also available."/>
+      <string name="d" value="耳环卷轴也有出售。"/>
     </imgdir>
     <imgdir name="12">
-      <string name="q" value="The weapon store at Lith Harbor is the only place without the Subi Throwing-Star."/>
+      <string name="q" value="明珠港的武器店是唯一不出售飞镖苏比的地方。"/>
       <int name="a" value="0"/>
-      <string name="d" value="The Subi Throwing-Star is also available at Lith Harbor."/>
+      <string name="d" value="苏比飞镖在明珠港也有出售。"/>
     </imgdir>
     <imgdir name="13">
-      <string name="q" value="The Stolen Fence is only available at Lith Harbor."/>
+      <string name="q" value="偷来的栅栏只在明珠港有售。"/>
       <int name="a" value="1"/>
-      <string name="d" value="The Square Wooden Shield is available at Lith Harbor."/>
+      <string name="d" value="方形木盾在明珠港有售。"/>
     </imgdir>
     <imgdir name="14">
-      <string name="q" value="The item options for the White &amp; Black Korean Rubber Shoes are diferent."/>
+      <string name="q" value="白色与黑色韩式胶鞋的道具属性不同。"/>
       <int name="a" value="0"/>
-      <string name="d" value="The colors are different, but the options are the same."/>
+      <string name="d" value="颜色不同，但属性相同。"/>
     </imgdir>
     <imgdir name="15">
-      <string name="q" value="If you use the 100% Scroll for Claw for ATT, then the ATT will be +1, as will be the accuracy."/>
+      <string name="q" value="如果使用 100% 拳套攻击卷轴，攻击力会 +1，命中率也会 +1。"/>
       <int name="a" value="0"/>
-      <string name="d" value="Only the ATT goes up by 1. The accuracy stays the same."/>
+      <string name="d" value="只有攻击力提升 1，命中率不变。"/>
     </imgdir>
     <imgdir name="16">
-      <string name="q" value="A single item slot can hold upto 100 ores of same kind at once."/>
+      <string name="q" value="一个道具栏格最多可同时存放 100 块同类矿石。"/>
       <int name="a" value="1"/>
-      <string name="d" value="The ores can be stored up to 100 per slot."/>
+      <string name="d" value="每格最多可存放 100 块矿石。"/>
     </imgdir>
     <imgdir name="17">
-      <string name="q" value="The item that&apos;s dropped onto the field will not disappear, even after a long period of time."/>
+      <string name="q" value="掉落在场上的道具即使过了很久也不会消失。"/>
       <int name="a" value="0"/>
-      <string name="d" value="It disappears after a certain amount of time."/>
+      <string name="d" value="经过一定时间后会消失。"/>
     </imgdir>
     <imgdir name="100">
-      <string name="q" value="To make the Mithril Tower Shield, you&apos;ll need Steel Tower Shield, 10 Mithril Plates, and 50,000 mesos."/>
+      <string name="q" value="制作秘银塔盾需要钢塔盾、10 块秘银板和 50,000 金币。"/>
       <int name="a" value="0"/>
-      <string name="d" value="Not 50,000 mesos, but 100,000 mesos."/>
+      <string name="d" value="不是 50,000 金币，而是 100,000 金币。"/>
     </imgdir>
     <imgdir name="101">
-      <string name="q" value="To make the Moon Rock, you&apos;ll need to take the a Plate of Mithril, Steel, Bronze, Adamantium, Silver, Orihalcon, and Gold each at Arwen the Fairy."/>
+      <string name="q" value="制作月亮石，需要在妖精艾尔文处各交付一块秘银板、钢板、青铜板、精钢板、银板、奥利哈尔康板和黄金板。"/>
       <int name="a" value="0"/>
-      <string name="d" value="You also need 10,000 mesos along with the items."/>
+      <string name="d" value="除了材料之外，还需要 10,000 金币。"/>
     </imgdir>
     <imgdir name="102">
-      <string name="q" value="To make the Mithril Brist, you&apos;ll need Steel Brist, 5 Mithril Plates, and 55,000 mesos."/>
+      <string name="q" value="制作秘银布里斯特需要钢布里斯特、5 块秘银板和 55,000 金币。"/>
       <int name="a" value="1"/>
-      <string name="d" value="Mr. Smith of Perion makes it."/>
+      <string name="d" value="由勇士部落的史密斯先生制作。"/>
     </imgdir>
     <imgdir name="103">
-      <string name="q" value="Steel Pride, a hat for Magicians, has the item option of INT + 1 and LUK + 1"/>
+      <string name="q" value="法师帽子钢之骄傲带有智力 +1 与幸运 +1 的道具属性。"/>
       <int name="a" value="0"/>
-      <string name="d" value="Only INT + 1 is available."/>
+      <string name="d" value="只有智力 +1。"/>
     </imgdir>
     <imgdir name="104">
-      <string name="q" value="To make Steel Trigger, which can be worn at LV. 30 for Warriors, you&apos;ll need 30 pieces of Drake&apos;s Skin."/>
+      <string name="q" value="制作战士 30 级可穿的钢之扳机需要 30 块德雷克的皮。"/>
       <int name="a" value="0"/>
-      <string name="d" value="It&apos;ll take 30 leathers and 20 pieces of Drake&apos;s Skin."/>
+      <string name="d" value="需要 30 块皮革和 20 块德雷克的皮。"/>
     </imgdir>
     <imgdir name="105">
-      <string name="q" value="Green Jack Boots, which is available for Bowman over LV. 25, has the item option of DEX + 2"/>
+      <string name="q" value="25 级以上弓手可穿的绿杰克靴带有敏捷 +2 的道具属性。"/>
       <int name="a" value="0"/>
-      <string name="d" value="An option of DEX + 1 is attached to it."/>
+      <string name="d" value="它带有敏捷 +1 的属性。"/>
     </imgdir>
     <imgdir name="106">
-      <string name="q" value="Blue White-Lined Boots, which is available for thieves over LV. 35, has the item option of LUK + 1 and DEX + 1."/>
+      <string name="q" value="35 级以上盗贼可穿的蓝白线靴带有幸运 +1 与敏捷 +1 的道具属性。"/>
       <int name="a" value="1"/>
-      <string name="d" value="It&apos;s available through Chrishrama of Sleepywood."/>
+      <string name="d" value="可在沉睡森林的克里斯拉玛处购买。"/>
     </imgdir>
     <imgdir name="107">
-      <string name="q" value="To make Metal Koif, a helmet for Warriors, you&apos;ll need a Bronze Koif, a Steel Plate, and 500 mesos."/>
+      <string name="q" value="制作战士头盔金属头巾需要青铜头巾、一块钢板和 500 金币。"/>
       <int name="a" value="1"/>
-      <string name="d" value="Mr. Thunder of Perion makes it."/>
+      <string name="d" value="由勇士部落的雷先生制作。"/>
     </imgdir>
     <imgdir name="108">
-      <string name="q" value="To make Green Diros, a glove for Bowman, you&apos;ll need Red Diros as one of the materials."/>
+      <string name="q" value="制作弓手手套绿迪罗斯，需要红色迪罗斯作为材料之一。"/>
       <int name="a" value="0"/>
-      <string name="d" value="Not Red Diros, but Blue Diros."/>
+      <string name="d" value="不是红色迪罗斯，而是蓝色迪罗斯。"/>
     </imgdir>
     <imgdir name="109">
-      <string name="q" value="To make the Basic Archer Glove, you&apos;ll need 20 leathers."/>
+      <string name="q" value="制作基础弓手手套需要 20 块皮革。"/>
       <int name="a" value="0"/>
-      <string name="d" value="To make the Basic Archer Glove, you&apos;ll need 15 leathers."/>
+      <string name="d" value="制作基础弓手手套需要 15 块皮革。"/>
     </imgdir>
     <imgdir name="110">
-      <string name="q" value="To make Work Glove, a glove for thieves, you&apos;ll need 20 leathers and 1,000 mesos."/>
+      <string name="q" value="制作盗贼手套工作手套，需要 20 块皮革和 1,000 金币。"/>
       <int name="a" value="0"/>
-      <string name="d" value="You need 15 leathers and 1,000 mesos."/>
+      <string name="d" value="需要 15 块皮革和 1,000 金币。"/>
     </imgdir>
     <imgdir name="111">
-      <string name="q" value="To make Dark Wolfskin, a Thief glove, you&apos;ll need Steel Wolfskin as one of the materials."/>
+      <string name="q" value="制作盗贼手套暗黑狼皮，需要钢狼皮作为材料之一。"/>
       <int name="a" value="0"/>
-      <string name="d" value="Not Steel Wolfskin, but Bronze Wolfskin."/>
+      <string name="d" value="不是钢狼皮，而是青铜狼皮。"/>
     </imgdir>
     <imgdir name="112">
-      <string name="q" value="To make Steel Titans, a claw for thieves, you&apos;ll need 5 screws as one of the materials. "/>
+      <string name="q" value="制作盗贼拳套钢泰坦，需要 5 个螺丝作为材料之一。 "/>
       <int name="a" value="1"/>
-      <string name="d" value="JM from tha Streetz of Kerning City makes it."/>
+      <string name="d" value="由废弃都市街头的 JM 制作。"/>
     </imgdir>
     <imgdir name="113">
-      <string name="q" value="To make Steel Igor, a claw for thieves, you&apos;ll need Bronze Igor, 2 Steel Plates, and 3,000 mesos. "/>
+      <string name="q" value="制作盗贼拳套钢伊格尔，需要青铜伊格尔、2 块钢板和 3,000 金币。 "/>
       <int name="a" value="1"/>
-      <string name="d" value="JM from tha Streetz of Kerning City makes it."/>
+      <string name="d" value="由废弃都市街头的 JM 制作。"/>
     </imgdir>
     <imgdir name="114">
-      <string name="q" value="To make Red Lutia, a glove for Magicians, you&apos;ll need 60 leathers."/>
+      <string name="q" value="制作法师手套红色露西亚，需要 60 块皮革。"/>
       <int name="a" value="1"/>
-      <string name="d" value="Francois of Ellinia makes it."/>
+      <string name="d" value="由魔法密林的弗朗索瓦制作。"/>
     </imgdir>
     <imgdir name="115">
-      <string name="q" value="Dark Arten, a glove for Magicians, has the item option of INT + 2 and LUK + 1."/>
+      <string name="q" value="法师手套暗黑亚坦带有智力 +2 与幸运 +1 的道具属性。"/>
       <int name="a" value="0"/>
-      <string name="d" value="The only option attached to it is INT + 3."/>
+      <string name="d" value="它只带有智力 +3 的属性。"/>
     </imgdir>
     <imgdir name="116">
-      <string name="q" value="The level limit for Juno, a glove for Warriors, is 15."/>
+      <string name="q" value="战士手套朱诺的等级限制是 15 级。"/>
       <int name="a" value="0"/>
-      <string name="d" value="The level limit is 10."/>
+      <string name="d" value="等级限制是 10 级。"/>
     </imgdir>
     <imgdir name="117">
-      <string name="q" value="To make Yellow Briggon, a glove for Warriors, you&apos;ll need 2 Topaz&apos;s."/>
+      <string name="q" value="制作战士手套黄色布里冈需要 2 颗黄玉。"/>
       <int name="a" value="0"/>
-      <string name="d" value="Not 2, but 3 Topaz&apos;s"/>
+      <string name="d" value="不是 2 颗，而是 3 颗黄玉。"/>
     </imgdir>
     <imgdir name="118">
-      <string name="q" value="All weapons that can be used by everyone are only limited by levels, not stats."/>
+      <string name="q" value="所有人都能使用的武器只受等级限制，不受属性限制。"/>
       <int name="a" value="0"/>
-      <string name="d" value="There are weapons that are affected by the stats."/>
+      <string name="d" value="有些武器会受到属性影响。"/>
     </imgdir>
     <imgdir name="119">
-      <string name="q" value="To make Bronze Husk, a glove for Warriors, you&apos;ll need 2 Power Crystals as one of the materials."/>
+      <string name="q" value="制作战士手套青铜外壳，需要 2 颗力量水晶作为材料之一。"/>
       <int name="a" value="1"/>
-      <string name="d" value="An option of STR + 2 is attached to it."/>
+      <string name="d" value="它带有力量 +2 的属性。"/>
     </imgdir>
     <imgdir name="120">
-      <string name="q" value="Snowshoes, which enables you not to slip through snow, is available to everyone with the level limit of 30."/>
+      <string name="q" value="能让你在雪地上不打滑的雪地靴，所有人都能使用，等级限制为 30 级。"/>
       <int name="a" value="0"/>
-      <string name="d" value="The boots differ from different jobs."/>
+      <string name="d" value="这些靴子因职业而异。"/>
     </imgdir>
     <imgdir name="121">
-      <string name="q" value="To make a crossbow called Rower, you&apos;ll need 45 screws."/>
+      <string name="q" value="制作名为罗尔的弩，需要 45 个螺丝。"/>
       <int name="a" value="0"/>
-      <string name="d" value="You need 40 screws."/>
+      <string name="d" value="需要 40 个螺丝。"/>
     </imgdir>
     <imgdir name="122">
-      <string name="q" value="The most expensive one to refine is the Star Rock."/>
+      <string name="q" value="精炼费用最贵的是星之石。"/>
       <int name="a" value="0"/>
-      <string name="d" value="The most expensive one to refine is Dark Crystal, which will cost you 50,000 mesos."/>
+      <string name="d" value="精炼费用最贵的是黑暗水晶，需要 50,000 金币。"/>
     </imgdir>
     <imgdir name="123">
-      <string name="q" value="At the Repair Shop, you&apos;ll be able to acquire a Steel Plate with 100 pieces of Iron Hog&apos;s Metal Hoof and 1,000 mesos."/>
+      <string name="q" value="在修理店可以用 100 个铁猪的铁蹄和 1,000 金币换到一块钢板。"/>
       <int name="a" value="1"/>
-      <string name="d" value="The Repair Shop is at Kerning City."/>
+      <string name="d" value="修理店在废弃都市。"/>
     </imgdir>
     <imgdir name="124">
-      <string name="q" value="The Bronze Arrows and Steel Arrows are available through Vicious of Henesys."/>
+      <string name="q" value="青铜箭与钢箭可在射手村的维西斯处获得。"/>
       <int name="a" value="0"/>
-      <string name="d" value="Vicious only makes Bronze Arrows."/>
+      <string name="d" value="维西斯只制作青铜箭。"/>
     </imgdir>
   </imgdir>
   <imgdir name="3">
     <imgdir name="1">
-      <string name="q" value="You get 5 mesos for selling one Mushroom Spore."/>
+      <string name="q" value="出售一个蘑菇孢子可得 5 金币。"/>
       <int name="a" value="0"/>
-      <string name="d" value="You get 3 mesos for selling one Mushroom Spore."/>
+      <string name="d" value="出售一个蘑菇孢子可得 3 金币。"/>
     </imgdir>
     <imgdir name="2">
-      <string name="q" value="Slime Bubble costs more than the Squishy Liquid."/>
+      <string name="q" value="水灵泡泡比柔软液体更贵。"/>
       <int name="a" value="1"/>
-      <string name="d" value="Slime Bubble DOES cost more than the Squishy Liquid."/>
+      <string name="d" value="水灵泡泡确实比柔软液体更贵。"/>
     </imgdir>
     <imgdir name="3">
-      <string name="q" value="You get 100 mesos for selling 1 ore of Bronze."/>
+      <string name="q" value="出售 1 块青铜矿石可得 100 金币。"/>
       <int name="a" value="1"/>
-      <string name="d" value="You get 100 mesos for selling 1 ore of Bronze."/>
+      <string name="d" value="出售 1 块青铜矿石可得 100 金币。"/>
     </imgdir>
     <imgdir name="4">
-      <string name="q" value="Drake&apos;s Skull from Red Drake costs more than the Drake&apos;s Skull of other Drakes."/>
+      <string name="q" value="红德雷克的德雷克头骨比其他德雷克的头骨更贵。"/>
       <int name="a" value="0"/>
-      <string name="d" value="They all cost the same."/>
+      <string name="d" value="它们的价格都一样。"/>
     </imgdir>
     <imgdir name="5">
-      <string name="q" value="To refine one Black Crystal, it&apos;ll cost you 3,000 mesos."/>
+      <string name="q" value="精炼一个黑色水晶需要 3,000 金币。"/>
       <int name="a" value="1"/>
-      <string name="d" value="It costs 3,000 mesos to refine a black crystal."/>
+      <string name="d" value="精炼一个黑色水晶需要 3,000 金币。"/>
     </imgdir>
     <imgdir name="6">
-      <string name="q" value="You get 8 mesos for selling one Orange Mushroom Cap."/>
+      <string name="q" value="出售一个橙色蘑菇帽可得 8 金币。"/>
       <int name="a" value="0"/>
-      <string name="d" value="You get 4 mesos for selling one Orange Mushroom Cap."/>
+      <string name="d" value="出售一个橙色蘑菇帽可得 4 金币。"/>
     </imgdir>
     <imgdir name="7">
-      <string name="q" value="You get 50 mesos for selling 10 tree branches."/>
+      <string name="q" value="出售 10 根树枝可得 50 金币。"/>
       <int name="a" value="0"/>
-      <string name="d" value="You get 4 mesos for selling 1 tree branch."/>
+      <string name="d" value="出售 1 根树枝可得 4 金币。"/>
     </imgdir>
     <imgdir name="8">
-      <string name="q" value="You get 300 mesos for selling 3 leathers."/>
+      <string name="q" value="出售 3 块皮革可得 300 金币。"/>
       <int name="a" value="1"/>
-      <string name="d" value="You get 100 mesos for selling 1 leather."/>
+      <string name="d" value="出售 1 块皮革可得 100 金币。"/>
     </imgdir>
     <imgdir name="9">
-      <string name="q" value="The price of 10 ores of Gold and one Gold Plate is of same price."/>
+      <string name="q" value="10 块黄金矿石与一块金板的价格相同。"/>
       <int name="a" value="0"/>
-      <string name="d" value="You&apos;ll get 3,000 mesos for selling 10 ores of Gold, 1,200 mesos for a Gold Plate."/>
+      <string name="d" value="出售 10 块黄金矿石可得 3,000 金币，出售一块金板可得 1,200 金币。"/>
     </imgdir>
     <imgdir name="10">
-      <string name="q" value="The most expensive Return Scroll is the one to Sleepywood."/>
+      <string name="q" value="最贵的回城卷轴是回沉睡森林的。"/>
       <int name="a" value="1"/>
-      <string name="d" value="The Return Scroll : Sleepywood costs 600 mesos."/>
+      <string name="d" value="回城卷轴：沉睡森林要 600 金币。"/>
     </imgdir>
     <imgdir name="11">
-      <string name="q" value="Sell 5 of Malady&apos;s Experiemental Frogs, buy Arrows for Bow, sell them back to the store, and you&apos;ll get 300 mesos."/>
+      <string name="q" value="卖掉 5 个玛拉迪的实验青蛙，购买弓箭，再把箭卖回商店，你就能得到 300 金币。"/>
       <int name="a" value="0"/>
-      <string name="d" value="You don&apos;t get anything for selling arrows at the store. Doesn&apos;t that blow?"/>
+      <string name="d" value="把箭卖回商店什么也得不到。是不是很郁闷？"/>
     </imgdir>
     <imgdir name="12">
-      <string name="q" value="To purchase [Old Wisconsin], you&apos;ll need 3,000 mesos."/>
+      <string name="q" value="购买[旧威斯康星]需要 3,000 金币。"/>
       <int name="a" value="1"/>
-      <string name="d" value="[Old Wisconsin] is available through the weapon store at Henesys."/>
+      <string name="d" value="[旧威斯康星]可在射手村武器店购买。"/>
     </imgdir>
     <imgdir name="13">
-      <string name="q" value="If you purchase Arrow for Bow at the store, it&apos;ll cost you 1 meso per arrow, but you won&apos;t be able to sell the arrows for any money."/>
+      <string name="q" value="在商店购买弓箭时，每支箭要 1 金币，但把箭卖回去却拿不到任何钱。"/>
       <int name="a" value="1"/>
-      <string name="d" value="Arrow for Bow and Crossbow will not get you any money for selling them at the store."/>
+      <string name="d" value="弓箭和弩箭卖回商店都拿不到任何钱。"/>
     </imgdir>
     <imgdir name="14">
-      <string name="q" value="The Watermelon at MapleStory costs 3,100 mesos."/>
+      <string name="q" value="冒险岛里的西瓜要 3,100 金币。"/>
       <int name="a" value="0"/>
-      <string name="d" value="It costs 3,200 mesos."/>
+      <string name="d" value="要 3,200 金币。"/>
     </imgdir>
     <imgdir name="15">
-      <string name="q" value="The Red Bean Sundae at MapleStory costs 4,000 mesos."/>
+      <string name="q" value="冒险岛里的红豆圣代要 4,000 金币。"/>
       <int name="a" value="1"/>
-      <string name="d" value="You can buy it from an NPC for 4,000 mesos."/>
+      <string name="d" value="可以从 NPC 处以 4,000 金币购买。"/>
     </imgdir>
     <imgdir name="16">
-      <string name="q" value="The Ice Cream Suckers at MapleStory costs 2,100 mesos."/>
+      <string name="q" value="冒险岛里的冰淇淋棒要 2,100 金币。"/>
       <int name="a" value="0"/>
-      <string name="d" value="It costs 2,300 mesos."/>
+      <string name="d" value="要 2,300 金币。"/>
     </imgdir>
     <imgdir name="17">
-      <string name="q" value="The price of 150 Huge Bubbles of Bubbling is LOWER than 200 Slime Bubbles."/>
+      <string name="q" value="150 个泡泡怪的巨大泡泡的价格低于 200 个史莱姆泡泡。"/>
       <int name="a" value="1"/>
-      <string name="d" value="200 Slime Bubbles : 10,000 mesos. 150 Huge Bubbles of Bubbling : 1,500 mesos."/>
+      <string name="d" value="200 个史莱姆泡泡：10,000 金币。150 个泡泡怪的巨大泡泡：1,500 金币。"/>
     </imgdir>
     <imgdir name="100">
-      <string name="q" value="The price of Jr. Neck Skin and Stirge Wing is the same."/>
+      <string name="q" value="小尼基的皮与蝙蝠怪的翅膀价格相同。"/>
       <int name="a" value="1"/>
-      <string name="d" value="They both go for 12 mesos."/>
+      <string name="d" value="两者都卖 12 金币。"/>
     </imgdir>
     <imgdir name="101">
-      <string name="q" value="The price of 2 Jr. Necki skins is LOWER than 1 Ligator skin."/>
+      <string name="q" value="2 张小尼基的皮的价格低于 1 张鳄鱼怪的皮。"/>
       <int name="a" value="1"/>
-      <string name="d" value="2 Jr. Neck Skins = 24 mesos. 1 Ligator Skin = 25 mesos."/>
+      <string name="d" value="2 张小尼基的皮 = 24 金币。1 张鳄鱼怪的皮 = 25 金币。"/>
     </imgdir>
     <imgdir name="102">
-      <string name="q" value="Sell 10 Tablecloths from Jr. Wraith, and you&apos;ll be able to buy a Lemon with it."/>
+      <string name="q" value="卖掉 10 块小怨灵的桌布，就能买一个柠檬。"/>
       <int name="a" value="0"/>
-      <string name="d" value="Lemon costs 305 mesos, so you&apos;ll be short of 5 mesos."/>
+      <string name="d" value="柠檬要 305 金币，所以你还差 5 金币。"/>
     </imgdir>
     <imgdir name="103">
-      <string name="q" value="1 Lorang Claw has the same price as 1 Cold Eye Tail."/>
+      <string name="q" value="1 只洛朗的爪与 1 条冰寒之眼的尾巴价格相同。"/>
       <int name="a" value="0"/>
-      <string name="d" value="Lorang Claw = 32 mesos. Cold Eye Tail = 35 mesos."/>
+      <string name="d" value="洛朗的爪 = 32 金币。冰寒之眼的尾巴 = 35 金币。"/>
     </imgdir>
     <imgdir name="104">
-      <string name="q" value="1 Clang Claw has the same price as the price of 5 Blue Mushroom Caps."/>
+      <string name="q" value="1 只叮当的爪与 5 个蓝蘑菇帽的价格相同。"/>
       <int name="a" value="1"/>
-      <string name="d" value="Clang Claw = 60 mesos. Blue Mushroom Cap = 12."/>
+      <string name="d" value="叮当的爪 = 60 金币。蓝蘑菇帽 = 12 金币。"/>
     </imgdir>
     <imgdir name="105">
-      <string name="q" value="The price of Umti Shell and Slime Bubble is the same."/>
+      <string name="q" value="乌姆提的壳与水灵泡泡价格相同。"/>
       <int name="a" value="1"/>
-      <string name="d" value="They both go for 50 mesos."/>
+      <string name="d" value="两者都卖 50 金币。"/>
     </imgdir>
     <imgdir name="106">
-      <string name="q" value="If you sell 100 pieces of Iron Hog&apos;s Metal Hoof, you&apos;ll be able to buy a Dark Moon Conehat."/>
+      <string name="q" value="卖掉 100 个铁猪的铁蹄，就能买一顶暗月锥帽。"/>
       <int name="a" value="1"/>
-      <string name="d" value="100 pieces of Iron Hog&apos;s Metal Hoof = 3,800 mesos. Yes, you can buy Dark Moon Conehat with that."/>
+      <string name="d" value="100 个铁猪的铁蹄 = 3,800 金币。没错，用这些钱就能买到暗月锥帽。"/>
     </imgdir>
     <imgdir name="107">
-      <string name="q" value="The Medicine with Weird Vibes from Wraith will go for the same price as 1 Processed Wood."/>
+      <string name="q" value="怨灵的散发怪味的药水与 1 个加工木材价格相同。"/>
       <int name="a" value="0"/>
-      <string name="d" value="Medicine with Weird Vibes = 50 mesos. Processed Wood = 20 mesos."/>
+      <string name="d" value="散发怪味的药水 = 50 金币。加工木材 = 20 金币。"/>
     </imgdir>
     <imgdir name="108">
-      <string name="q" value="The price of 128 pieces of Croko Skin is 6,500 mesos."/>
+      <string name="q" value="128 块克罗科的皮价格为 6,500 金币。"/>
       <int name="a" value="0"/>
       <string name="d" value="128 x 50 = 6,400, not 6,500."/>
     </imgdir>
     <imgdir name="109">
-      <string name="q" value="If you sell 10 Pig Ribbons to the store, you can buy a Red Potion with those mesos."/>
+      <string name="q" value="如果把 10 条猪丝带卖给商店，用那些金币就能买一瓶红色药水。"/>
       <int name="a" value="1"/>
-      <string name="d" value="10 Pig Ribbons = 50 mesos."/>
+      <string name="d" value="10 条猪丝带 = 50 金币。"/>
     </imgdir>
     <imgdir name="110">
-      <string name="q" value="A Mushmom Spore has the same price as a Tauromacis Horn."/>
+      <string name="q" value="蘑菇妈妈的孢子与牛头怪之角价格相同。"/>
       <int name="a" value="1"/>
-      <string name="d" value="They both go for 100 mesos."/>
+      <string name="d" value="两者都卖 100 金币。"/>
     </imgdir>
     <imgdir name="111">
-      <string name="q" value="If you sell the Star Rock at the store, you&apos;ll get 10,000 mesos per."/>
+      <string name="q" value="如果把星之石卖给商店，每颗可得 10,000 金币。"/>
       <int name="a" value="1"/>
-      <string name="d" value="You&apos;ll get 10,000 mesos per Star Rock."/>
+      <string name="d" value="每颗星之石可得 10,000 金币。"/>
     </imgdir>
     <imgdir name="112">
-      <string name="q" value="If you sell 2 Red Snail Shells, 2 Pig Heads, and 1 Slime Bubble at the store, you&apos;ll get 140 mesos."/>
+      <string name="q" value="如果把 2 个红蜗牛壳、2 个猪头和 1 个水灵泡泡卖给商店，可得 140 金币。"/>
       <int name="a" value="1"/>
-      <string name="d" value="You&apos;ll get 30+60+50=140 mesos."/>
+      <string name="d" value="可得 30+60+50=140 金币。"/>
     </imgdir>
     <imgdir name="113">
-      <string name="q" value="Both the Yellow Umbrella and the Sky-Blue Umbrella will get you 1 meso if you sell them at the stores."/>
+      <string name="q" value="黄色雨伞与天蓝色雨伞卖给商店都只能得到 1 金币。"/>
       <int name="a" value="0"/>
-      <string name="d" value="1 meso for Sky-Blue Umbrella, but 50,000 mesos for Yellow Umbrella. "/>
+      <string name="d" value="天蓝色雨伞 1 金币，黄色雨伞则值 50,000 金币。 "/>
     </imgdir>
     <imgdir name="114">
-      <string name="q" value="It costs the same whereever in MapleStory to refine the ores."/>
+      <string name="q" value="在冒险岛任何地方精炼矿石的费用都相同。"/>
       <int name="a" value="0"/>
-      <string name="d" value="It&apos;s a little bit cheaper at Kerning City."/>
+      <string name="d" value="在废弃都市会稍微便宜一点。"/>
     </imgdir>
     <imgdir name="115">
-      <string name="q" value="If you sell your screws at the store, it&apos;ll fetch you 100 mesos per screw."/>
+      <string name="q" value="把螺丝卖给商店，每个螺丝可得 100 金币。"/>
       <int name="a" value="0"/>
-      <string name="d" value="It goes fo 50 mesos."/>
+      <string name="d" value="每个只卖 50 金币。"/>
     </imgdir>
     <imgdir name="18">
       <string name="q" value="일본 뇌염 백신은 꼭 여름철에 맞아야 한다"/>
@@ -636,7 +636,7 @@
       <string name="d" value="일본 뇌염 백신은 여름철에만 맞는 것이 아니다."/>
     </imgdir>
     <imgdir name="19">
-      <string name="q" value="거북선을 만들어 왜적을 물리친 이순신 장군의 호는 &apos;충무공&apos;이다."/>
+      <string name="q" value="制造龟船击退倭寇的李舜臣将军的号是“忠武公”。"/>
       <int name="a" value="1"/>
       <string name="d" value="이순신 장군의 호는 충무공이다."/>
     </imgdir>
@@ -651,7 +651,7 @@
       <string name="d" value="공기를 가열하면 공기의 부피가 늘어난다. 공기의 부피는 온도에 따라 달라진다."/>
     </imgdir>
     <imgdir name="22">
-      <string name="q" value="색의 3요소 중 &apos;명도&apos;란 색이 맑고 탁한 정도를 말한다."/>
+      <string name="q" value="色彩三要素中的“明度”指的是色彩的清浊程度。"/>
       <int name="a" value="0"/>
       <string name="d" value="색의 밝고 어두운 정도를 명도라하고 맑고 탁한 정도는 채도라 한다."/>
     </imgdir>
@@ -686,9 +686,9 @@
       <string name="d" value="추석의 다른 이름이 중추절이다. 3대 명절은 단오,설,추석이다."/>
     </imgdir>
     <imgdir name="121">
-      <string name="q" value="1876년 황해도 해주에서 태어나 독립운동가로 생을 마감하신 김구 선생님의 호는 &apos;백의&apos;이다."/>
+      <string name="q" value="1876 年出生于黄海道海州、以独立运动家身份度过一生的金九先生的号是“白衣”。"/>
       <int name="a" value="0"/>
-      <string name="d" value="김구선생님의 호는 &apos;백범&apos;이다."/>
+      <string name="d" value="金九先生的号是“白凡”。"/>
     </imgdir>
     <imgdir name="122">
       <string name="q" value="우리나라 동쪽 끝에 있는 섬은 독도이다. 독도의 행정구역은 강원도이다."/>
@@ -706,7 +706,7 @@
       <string name="d" value="새우의 뇌는 머리에 달려 있다."/>
     </imgdir>
     <imgdir name="125">
-      <string name="q" value="홍차의 종류중 &apos;실론티&apos;라는 것이 있다. 이때 실론은 홍차가 많이 나는 인도의 한 마을 이름이다."/>
+      <string name="q" value="红茶中有一种叫“锡兰茶”的。这里的锡兰是印度一个盛产红茶的村庄的名字。"/>
       <int name="a" value="0"/>
       <string name="d" value="실론은 스리랑카의 지명이다"/>
     </imgdir>
@@ -761,7 +761,7 @@
       <string name="d" value="추운날씨로 혈관이 수축되어 압력이 높아지기 때문."/>
     </imgdir>
     <imgdir name="136">
-      <string name="q" value="미국의 대표적 주가지수는 &apos;다우존스지수&apos;이다."/>
+      <string name="q" value="美国的代表性股价指数是“道琼斯指数”。"/>
       <int name="a" value="1"/>
       <string name="d" value="다우존스사에서 매일 발표하는 4종류의 주가 평균을 구해 공표한다"/>
     </imgdir>
@@ -776,12 +776,12 @@
       <string name="d" value="5세기 중국에서 황제의 디저트로 빙과가 처음으로 만들어졌다."/>
     </imgdir>
     <imgdir name="139">
-      <string name="q" value="인쇄술이 발명된 이후 최초로 인쇄되어 나온 신문은 독일의 &apos;플루크블라트&apos;이다."/>
+      <string name="q" value="印刷术发明后最早印刷出版的报纸是德国的《弗卢克布拉特》。"/>
       <int name="a" value="1"/>
       <string name="d" value="독일신문 플루크블라트가 최초의 인쇄된 신문이다."/>
     </imgdir>
     <imgdir name="140">
-      <string name="q" value="우리나라 최초의 여성 신문 기자는 고 &apos;최은희&apos;여사이다."/>
+      <string name="q" value="我国最早的女新闻记者是已故的崔恩熙女士。"/>
       <int name="a" value="1"/>
       <string name="d" value="1922년 조선일보에 입사한 고 최은희 여사가 우리나라 최초의 여성기자이다."/>
     </imgdir>
@@ -791,22 +791,22 @@
       <string name="d" value="반 고흐, 폴 고갱은 모두 대표적인 후기인상파 작가들이다."/>
     </imgdir>
     <imgdir name="142">
-      <string name="q" value="독일의 베게너가 주장한 대륙이동설에서 하나의 큰 대륙을 나타내는 말은 &apos;판게아&apos;이다."/>
+      <string name="q" value="德国魏格纳提出的大陆漂移说中，表示一个巨大大陆的词是“泛大陆”。"/>
       <int name="a" value="1"/>
       <string name="d" value="판게아란 하나의 커다란 대륙을 의미한다."/>
     </imgdir>
     <imgdir name="143">
-      <string name="q" value="세계 최초의 컴퓨터는 미국 펜실베니아 대학에서 만든 애니악(Eniac)이다."/>
+      <string name="q" value="世界最早的计算机是美国宾夕法尼亚大学制造的埃尼阿克（Eniac）。"/>
       <int name="a" value="1"/>
       <string name="d" value="애니악은 1946년에 최초로 만들어진 컴퓨터이다."/>
     </imgdir>
     <imgdir name="144">
-      <string name="q" value="도투락은 순 우리말로 그 뜻은 &apos;색동댕기&apos;이다."/>
+      <string name="q" value="“도투락”是纯韩语词汇，意思是“彩色发带”。"/>
       <int name="a" value="1"/>
       <string name="d" value="도투락은 순 우리말로 색동댕기를 뜻한다."/>
     </imgdir>
     <imgdir name="145">
-      <string name="q" value="애니매이션이란 살아있다라는 의미의 아니마(Anima/라틴어)에 어원을 두고있다."/>
+      <string name="q" value="动画（Animation）一词源自拉丁语 anima，意为“有生命”。"/>
       <int name="a" value="1"/>
       <string name="d" value="각각의 그림들을 연속적으로 보여주어 움직이는 것처럼 느끼게 한다."/>
     </imgdir>
@@ -836,9 +836,9 @@
       <string name="d" value="장마전선을 형성하는 기단은 오호츠크해기단과 북태평양 기단이다."/>
     </imgdir>
     <imgdir name="151">
-      <string name="q" value="여름에 해당하는 절기는 &apos;입하,소만,백로,하지,소서,대서&apos;이다."/>
+      <string name="q" value="属于夏季的节气是“立夏、小满、白露、夏至、小暑、大暑”。"/>
       <int name="a" value="0"/>
-      <string name="d" value="&apos;백로&apos;는 가을에 해당하는 절기이다."/>
+      <string name="d" value="“白露”是属于秋季的节气。"/>
     </imgdir>
     <imgdir name="152">
       <string name="q" value="조선의 6대 왕은 &apos;태조(太租)&apos;이다."/>
@@ -856,12 +856,12 @@
       <string name="d" value="최초의 통상조약은 강화도조약으로 일본에 의해 강제로 맺어졌다."/>
     </imgdir>
     <imgdir name="155">
-      <string name="q" value="조선시대 풍속화의 대가인 단원 김홍도 선생의 유명한 작품들로는 &apos;오륜행실도&apos;, &apos;인왕재색도&apos;등이 있다."/>
+      <string name="q" value="朝鲜时代风俗画大师檀园金弘道的著名作品有《五伦行实图》《仁王霁色图》等。"/>
       <int name="a" value="0"/>
       <string name="d" value="인왕재색도는 정선의 작품이다."/>
     </imgdir>
     <imgdir name="156">
-      <string name="q" value="조선시대의 20번째 왕은 &apos;숙종&apos;이다."/>
+      <string name="q" value="朝鲜时代的第 20 代国王是“肃宗”。"/>
       <int name="a" value="0"/>
       <string name="d" value="조선시대 20번째 왕은 경종이다."/>
     </imgdir>
@@ -871,7 +871,7 @@
       <string name="d" value="옆면은 삼각형이고 바닥은 사각형이다."/>
     </imgdir>
     <imgdir name="158">
-      <string name="q" value="공룡의 이름들을 보면 사우루스(sauros)라는 말이 많이 붙는데 사우르스란 라틴어로 &apos;공포&apos;,&apos;무서움&apos;이란 의미이다."/>
+      <string name="q" value="恐龙的名字中常带有 sauros 一词，sauros 在拉丁语中是“恐惧”“可怕”的意思。"/>
       <int name="a" value="0"/>
       <string name="d" value="사우르스란 라틴어로 큰 도마뱀을 뜻한다."/>
     </imgdir>
@@ -888,12 +888,12 @@
     <imgdir name="161">
       <string name="q" value="프랑스의 유명소설 어린왕자의 저자는 생텍쥐페리 이다."/>
       <int name="a" value="1"/>
-      <string name="d" value="본명 : Antoine Marie Roger De Saint Exupery"/>
+      <string name="d" value="本名：安托万·马里·罗杰·德·圣埃克苏佩里"/>
     </imgdir>
     <imgdir name="162">
       <string name="q" value="1993년 프랑스에서는 어린왕자가 그려진 지폐가 나왔다."/>
       <int name="a" value="1"/>
-      <string name="d" value="생텍쥐페리의 초상을 앞면에, &apos;어린 왕자&apos;의 앙증맞은 캐릭터를 뒷면에 그려 넣었다"/>
+      <string name="d" value="正面画着圣埃克苏佩里的肖像，背面画着《小王子》里可爱的小人儿。"/>
     </imgdir>
     <imgdir name="163">
       <string name="q" value="도스,윈도우 등을 만든 MS(마이크로소프트)의 창업주는 스티븐호킹 박사이다."/>
@@ -906,7 +906,7 @@
       <string name="d" value="5,000원권 지페에 있는 인물은 율곡이이 선생이다."/>
     </imgdir>
     <imgdir name="165">
-      <string name="q" value="&quot;나는 떡을 썰테니 너는 글을 써라&quot;라는 말로 유명한 한석봉의 어머니는 신사임당이다."/>
+      <string name="q" value="以“我切糕，你写字”这句话闻名的韩石峰的母亲是申师任堂。"/>
       <int name="a" value="0"/>
       <string name="d" value="신사임당은 율곡이이 선생의 어머니이다."/>
     </imgdir>
@@ -983,7 +983,7 @@
     <imgdir name="180">
       <string name="q" value="매운 맛을 재는 단위가 있다."/>
       <int name="a" value="1"/>
-      <string name="d" value="고추의 매운맛에 대한 국제적인 기준은 SHU(Scoville Heat Unit)라고 한다."/>
+      <string name="d" value="辣椒辣度的国际标准称为 SHU（斯科维尔辣度单位）。"/>
     </imgdir>
     <imgdir name="181">
       <string name="q" value="공포를 느끼면 체온이 내려간다."/>
@@ -1003,341 +1003,341 @@
   </imgdir>
   <imgdir name="4">
     <imgdir name="1">
-      <string name="q" value="Red Potion increases the HP by 100."/>
+      <string name="q" value="红色药水可恢复 100 点 HP。"/>
       <int name="a" value="0"/>
-      <string name="d" value="Increases the HP by 50."/>
+      <string name="d" value="恢复 50 点 HP。"/>
     </imgdir>
     <imgdir name="2">
-      <string name="q" value="Lemon increases the MP by 150."/>
+      <string name="q" value="柠檬可恢复 150 点 MP。"/>
       <int name="a" value="1"/>
-      <string name="d" value="Increases the MP by 150."/>
+      <string name="d" value="恢复 150 点 MP。"/>
     </imgdir>
     <imgdir name="3">
-      <string name="q" value="The Warrior Potion increases the Weapon ATT by 10 for 3 min."/>
+      <string name="q" value="战士药水可在 3 分钟内提升 10 点物理攻击力。"/>
       <int name="a" value="0"/>
-      <string name="d" value="Increases the Weapon ATT by 5 for 3 min."/>
+      <string name="d" value="3 分钟内提升 5 点物理攻击力。"/>
     </imgdir>
     <imgdir name="4">
-      <string name="q" value="Blue Potion is 8 mesos cheaper at the Ellinia Department Store than other places."/>
+      <string name="q" value="蓝色药水在魔法密林百货商店比其他地方便宜 8 金币。"/>
       <int name="a" value="1"/>
-      <string name="d" value="The Blue Potion is cheaper in Ellinia Department Store."/>
+      <string name="d" value="蓝色药水在魔法密林百货商店更便宜。"/>
     </imgdir>
     <imgdir name="5">
-      <string name="q" value="If you take the Orange Potion, it&apos;ll improve your HP by 150, and it costs 150 mesos at stores."/>
+      <string name="q" value="喝下橙色药水可恢复 150 点 HP，在商店售价 150 金币。"/>
       <int name="a" value="0"/>
-      <string name="d" value="It costs 160 mesos."/>
+      <string name="d" value="售价 160 金币。"/>
     </imgdir>
     <imgdir name="6">
-      <string name="q" value="The Speed Potion will increase your speed for 5 min."/>
+      <string name="q" value="速度药水可提升移动速度，持续 5 分钟。"/>
       <int name="a" value="0"/>
-      <string name="d" value="Increases the speed for 3 min."/>
+      <string name="d" value="提升移动速度，持续 3 分钟。"/>
     </imgdir>
     <imgdir name="7">
-      <string name="q" value="The Wizard Potion will increase your Magic ATT by 10 for 5 min."/>
+      <string name="q" value="巫师药水可在 5 分钟内提升 10 点魔法攻击力。"/>
       <int name="a" value="0"/>
-      <string name="d" value="Increases the Magic ATT by 5 for 3 min."/>
+      <string name="d" value="3 分钟内提升 5 点魔法攻击力。"/>
     </imgdir>
     <imgdir name="8">
-      <string name="q" value="The Sap of an Ancient Tree will increase your Magic ATT by 10 for 5 min."/>
+      <string name="q" value="古树之液可在 5 分钟内提升 10 点魔法攻击力。"/>
       <int name="a" value="1"/>
-      <string name="d" value="Increases the Magic ATT by 10 for 5 min."/>
+      <string name="d" value="5 分钟内提升 10 点魔法攻击力。"/>
     </imgdir>
     <imgdir name="9">
-      <string name="q" value="The Drake&apos;s Meat will increase your Weapon DEF by 10 for 3 min."/>
+      <string name="q" value="德雷克的肉可在 3 分钟内提升 10 点物理防御力。"/>
       <int name="a" value="1"/>
-      <string name="d" value="Increases the Weapon DEF by 10 for 3 min."/>
+      <string name="d" value="3 分钟内提升 10 点物理防御力。"/>
     </imgdir>
     <imgdir name="10">
-      <string name="q" value="Drake&apos;s Blood will increase your Weapon ATT by 10 for 5 min."/>
+      <string name="q" value="德雷克的血可在 5 分钟内提升 10 点物理攻击力。"/>
       <int name="a" value="0"/>
-      <string name="d" value="Increases the Weapon ATT by 8 for 5 min."/>
+      <string name="d" value="5 分钟内提升 8 点物理攻击力。"/>
     </imgdir>
     <imgdir name="11">
-      <string name="q" value="Take one Power Elixir, and it&apos;ll restore your HP and MP back to 100%."/>
+      <string name="q" value="喝下一瓶万能药，可将 HP 与 MP 全部恢复。"/>
       <int name="a" value="1"/>
-      <string name="d" value="Power Elixir recovers all HP and MP."/>
+      <string name="d" value="万能药可完全恢复 HP 与 MP。"/>
     </imgdir>
     <imgdir name="12">
-      <string name="q" value="Meat can be bought at stores for 106 mesos, and it recovers HP 100."/>
+      <string name="q" value="肉在商店售价 106 金币，可恢复 100 点 HP。"/>
       <int name="a" value="1"/>
-      <string name="d" value="Increases the HP by 100."/>
+      <string name="d" value="恢复 100 点 HP。"/>
     </imgdir>
     <imgdir name="100">
-      <string name="q" value="Sniper Potion will increase your accuracy by 5 for 5 min."/>
+      <string name="q" value="狙击手药水可在 5 分钟内提升 5 点命中率。"/>
       <int name="a" value="1"/>
-      <string name="d" value="Increases accuracy by 5 for 5 min."/>
+      <string name="d" value="5 分钟内提升 5 点命中率。"/>
     </imgdir>
     <imgdir name="101">
-      <string name="q" value="Pizza costs 420 mesos, and one slice will recover HP 400."/>
+      <string name="q" value="披萨售价 420 金币，一块可恢复 400 点 HP。"/>
       <int name="a" value="0"/>
-      <string name="d" value="Pizza costs 450 mesos."/>
+      <string name="d" value="披萨售价 450 金币。"/>
     </imgdir>
     <imgdir name="102">
-      <string name="q" value="Cake costs 320 mesos, and one piece will recover HP 100 and MP 100."/>
+      <string name="q" value="蛋糕售价 320 金币，一块可恢复 100 点 HP 与 100 点 MP。"/>
       <int name="a" value="1"/>
-      <string name="d" value="Check the 24 Hr Mobile Store"/>
+      <string name="d" value="请到 24 小时移动商店看看。"/>
     </imgdir>
     <imgdir name="103">
-      <string name="q" value="The Pure Water that can be purchased at 24 Hr Mobile Store costs 1600 mesos and recovers MP 800."/>
+      <string name="q" value="在 24 小时移动商店购买的纯净水售价 1600 金币，可恢复 800 点 MP。"/>
       <int name="a" value="0"/>
-      <string name="d" value="The Pure Water that can be purchased at 24 Hr Mobile Store costs 1650 mesos"/>
+      <string name="d" value="在 24 小时移动商店购买的纯净水售价 1650 金币。"/>
     </imgdir>
     <imgdir name="104">
-      <string name="q" value="Hot Dog costs 320 mesos and one will recover HP 300."/>
+      <string name="q" value="热狗售价 320 金币，一个可恢复 300 点 HP。"/>
       <int name="a" value="1"/>
-      <string name="d" value="Check the 24 Hr Mobile Store"/>
+      <string name="d" value="请到 24 小时移动商店看看。"/>
     </imgdir>
     <imgdir name="105">
-      <string name="q" value="Hamburger costs 430 mesos and one will recover HP 400."/>
+      <string name="q" value="汉堡售价 430 金币，一个可恢复 400 点 HP。"/>
       <int name="a" value="0"/>
-      <string name="d" value="Hamburger costs 450 mesos."/>
+      <string name="d" value="汉堡售价 450 金币。"/>
     </imgdir>
     <imgdir name="106">
-      <string name="q" value="You&apos;ll get 2,750 mesos from the stores if you sell your Power Elixir."/>
+      <string name="q" value="把万能药卖给商店可得 2,750 金币。"/>
       <int name="a" value="0"/>
-      <string name="d" value="It fetches 2,500 mesos."/>
+      <string name="d" value="可卖 2,500 金币。"/>
     </imgdir>
     <imgdir name="107">
-      <string name="q" value="DEX Potion increases your avoidability by 5 for 3 min."/>
+      <string name="q" value="敏捷药水可在 3 分钟内提升 5 点回避率。"/>
       <int name="a" value="1"/>
-      <string name="d" value="Increases the avoidability by 5 for 3 min."/>
+      <string name="d" value="3 分钟内提升 5 点回避率。"/>
     </imgdir>
     <imgdir name="108">
-      <string name="q" value="Sunset Dew recovers MP 5000"/>
+      <string name="q" value="日落露水可恢复 5000 点 MP。"/>
       <int name="a" value="1"/>
-      <string name="d" value="It recovers MP 5,000."/>
+      <string name="d" value="可恢复 5,000 点 MP。"/>
     </imgdir>
     <imgdir name="109">
-      <string name="q" value="Sunrise Dew recovers HP 4000."/>
+      <string name="q" value="日出露水可恢复 4000 点 HP。"/>
       <int name="a" value="0"/>
-      <string name="d" value="It recovers MP 4,000."/>
+      <string name="d" value="可恢复 4,000 点 MP。"/>
     </imgdir>
     <imgdir name="110">
-      <string name="q" value="Sunrise Dew can be sold to the stores for 4,050 mesos."/>
+      <string name="q" value="日出露水卖给商店可得 4,050 金币。"/>
       <int name="a" value="1"/>
-      <string name="d" value="It&apos;s sold for 4,050 mesos."/>
+      <string name="d" value="可卖 4,050 金币。"/>
     </imgdir>
     <imgdir name="111">
-      <string name="q" value="Sunset Dew can be sold to the stores for 5,050 mesos."/>
+      <string name="q" value="日落露水卖给商店可得 5,050 金币。"/>
       <int name="a" value="0"/>
-      <string name="d" value="It&apos;s sold for 5,100 mesos."/>
+      <string name="d" value="可卖 5,100 金币。"/>
     </imgdir>
     <imgdir name="112">
-      <string name="q" value="Pure Water can be bought through 24 Hr Mobile Store, Jane, Valen, Hana, or Mr. Sweatbottom."/>
+      <string name="q" value="纯净水可在 24 小时移动商店、简、瓦伦、哈娜或汗先生处购买。"/>
       <int name="a" value="0"/>
-      <string name="d" value="Hana of El Nath does NOT sell pure water."/>
+      <string name="d" value="冰封雪域的哈娜不卖纯净水。"/>
     </imgdir>
   </imgdir>
   <imgdir name="5">
     <imgdir name="1">
-      <string name="q" value="Once you complete the quest of &quot;Sera and Her Mirror&quot; at the Maple Island, you&apos;ll gain a little bit of EXP and mesos."/>
+      <string name="q" value="完成枫叶岛的“塞拉与她的镜子”任务后，可获得少量经验值和金币。"/>
       <int name="a" value="0"/>
-      <string name="d" value="Only EXP, not mesos."/>
+      <string name="d" value="只有经验值，没有金币。"/>
     </imgdir>
     <imgdir name="2">
-      <string name="q" value="During the quest of &quot;Nina &amp; Sen&apos;s Dinner&quot; at the Maple Island, Sen asks for the Mushroom Soup."/>
+      <string name="q" value="在枫叶岛的“妮娜与森的晚餐”任务中，森想要蘑菇汤。"/>
       <int name="a" value="1"/>
-      <string name="d" value="Sen wants the Mushroom Soup."/>
+      <string name="d" value="森想要蘑菇汤。"/>
     </imgdir>
     <imgdir name="3">
-      <string name="q" value="Once you complete the quest of &quot;Roger and the Apple&quot; at the Maple Island, you&apos;ll get a watermelon from him."/>
+      <string name="q" value="完成枫叶岛的“罗杰与苹果”任务后，他会给你一个西瓜。"/>
       <int name="a" value="0"/>
-      <string name="d" value="Gives away an apple."/>
+      <string name="d" value="给的是苹果。"/>
     </imgdir>
     <imgdir name="4">
-      <string name="q" value="Once you complete the quest of &quot;Deliver the Letter to the Chief&quot; at the Maple Island, you&apos;ll gain Wooden Shield."/>
+      <string name="q" value="完成枫叶岛的“把信交给村长”任务后，可获得木盾。"/>
       <int name="a" value="0"/>
-      <string name="d" value="Gives away a bandana."/>
+      <string name="d" value="给的是头巾。"/>
     </imgdir>
     <imgdir name="5">
-      <string name="q" value="Once you complete the quest of &quot;Biggs&apos; Collection of Items&quot; at the Maple Island, you&apos;ll gain a Wooden Sword."/>
+      <string name="q" value="完成枫叶岛的“比格斯的物品收集”任务后，可获得木剑。"/>
       <int name="a" value="0"/>
-      <string name="d" value="You&apos;ll get either a Fruit Knife or a Razor."/>
+      <string name="d" value="得到的是水果刀或剃刀。"/>
     </imgdir>
     <imgdir name="6">
-      <string name="q" value="The quest of &quot;Fixing Blackbull&apos;s House&quot; at Perion can only be cleared by the ones that have gone through the 1st job adv."/>
+      <string name="q" value="勇士部落的“修理黑牛的家”任务，只有完成第一次转职的人才能完成。"/>
       <int name="a" value="0"/>
-      <string name="d" value="The quest can be completed even without a job adv."/>
+      <string name="d" value="即使不转职也能完成该任务。"/>
     </imgdir>
     <imgdir name="7">
-      <string name="q" value="To clear the quest of &quot;Pia and the Blue Mushroom&quot; at Henesys, you&apos;ll need 60 Horned Mushroom Caps and 60 Blue Mushroom Caps."/>
+      <string name="q" value="要完成射手村的“皮亚与蓝蘑菇”任务，需要 60 个角蘑菇帽和 60 个蓝蘑菇帽。"/>
       <int name="a" value="0"/>
-      <string name="d" value="Not Horned Mushroom Caps, but Green Mushroom Caps."/>
+      <string name="d" value="不是角蘑菇帽，而是绿蘑菇帽。"/>
     </imgdir>
     <imgdir name="8">
-      <string name="q" value="Once you complete the quest of &quot;Jane and the Wild Boar&quot; at Lith Harbor, you&apos;ll gain a Scroll for Armor DEF."/>
+      <string name="q" value="完成里恩港的“简与野猪”任务后，可获得防具防御卷轴。"/>
       <int name="a" value="0"/>
-      <string name="d" value="Not the scroll for armor, but the scroll for weapon."/>
+      <string name="d" value="不是防具卷轴，而是武器卷轴。"/>
     </imgdir>
     <imgdir name="9">
-      <string name="q" value="To clear the quest of &quot;Alex the Runaway Kid&quot; at Kerning City, you&apos;ll need to get a gold watch from Chief Stan and deliver it back to Alex."/>
+      <string name="q" value="要完成废弃都市的“离家出走的少年艾莉克丝”任务，需要从斯坦村长那里拿到金表，并交还给艾莉克丝。"/>
       <int name="a" value="1"/>
-      <string name="d" value="Chief Stan is at Henesys, Alex at Kerning City."/>
+      <string name="d" value="斯坦村长在射手村，艾莉克丝在废弃都市。"/>
     </imgdir>
     <imgdir name="10">
-      <string name="q" value="The quest of &quot;Arwen and the Glass Shoes&quot; at Ellinia can only be completed once."/>
+      <string name="q" value="魔法密林的“阿尔文与玻璃鞋”任务只能完成一次。"/>
       <int name="a" value="0"/>
-      <string name="d" value="The &quot;Glass Shoes&quot; quest can be repeated over and over again."/>
+      <string name="d" value="“玻璃鞋”任务可以反复进行。"/>
     </imgdir>
     <imgdir name="11">
-      <string name="q" value="To clear the quest of &quot;Fixing Blackbull&apos;s House,&quot; you&apos;ll need 50 tree branches and 30 firewoods."/>
+      <string name="q" value="要完成“修理黑牛的家”任务，需要 50 根树枝和 30 块木柴。"/>
       <int name="a" value="0"/>
-      <string name="d" value="You need 30 tree branches and 50 firewoods."/>
+      <string name="d" value="需要 30 根树枝和 50 块木柴。"/>
     </imgdir>
     <imgdir name="12">
-      <string name="q" value="The time limit for Party Quest at Kerning City is 30 min."/>
+      <string name="q" value="废弃都市组队任务的时间限制是 30 分钟。"/>
       <int name="a" value="1"/>
-      <string name="d" value="Has to be cleared within the 30 min. time limit."/>
+      <string name="d" value="必须在 30 分钟时限内完成。"/>
     </imgdir>
     <imgdir name="13">
-      <string name="q" value="If you&apos;re over LV. 40, even without the 2nd job adv., you&apos;ll be able to take on the quest of &quot;Jane the Alchemist&quot;"/>
+      <string name="q" value="只要达到 40 级以上，即使没有进行第二次转职，也能接取“炼金术士简”任务。"/>
       <int name="a" value="0"/>
-      <string name="d" value="You need to have 2nd job adv. in order to take on the quest."/>
+      <string name="d" value="必须完成第二次转职才能接取该任务。"/>
     </imgdir>
     <imgdir name="14">
-      <string name="q" value="You won&apos;t be able to enter the Party Quest at Kerning City if some other party is already in there."/>
+      <string name="q" value="如果已有其他队伍在废弃都市组队任务地图中，你就无法进入。"/>
       <int name="a" value="1"/>
-      <string name="d" value="Only one party can enter the map to take on the Party Quest at a time."/>
+      <string name="d" value="每次只能有一支队伍进入地图进行组队任务。"/>
     </imgdir>
     <imgdir name="15">
-      <string name="q" value="Alex the runaway kid from Kerning City&apos;s father is Mr. Wetbottom of the VIP sauna at Sleepywood."/>
+      <string name="q" value="废弃都市离家出走的少年艾莉克丝的父亲，是沉睡森林高级桑拿的汗先生。"/>
       <int name="a" value="0"/>
-      <string name="d" value="Alex&apos;s father is Chief Stan of Henesys."/>
+      <string name="d" value="艾莉克丝的父亲是射手村的斯坦村长。"/>
     </imgdir>
     <imgdir name="16">
-      <string name="q" value="Once you clear the quest of &quot;John&apos;s Pink Flower Basket,&quot; you&apos;ll receive 30 screws from him as a reward."/>
+      <string name="q" value="完成“约翰的粉色花篮”任务后，可从约翰那里获得 30 个螺丝作为奖励。"/>
       <int name="a" value="1"/>
-      <string name="d" value="You&apos;ll receive 30 screws from John."/>
+      <string name="d" value="可从约翰那里获得 30 个螺丝。"/>
     </imgdir>
     <imgdir name="17">
-      <string name="q" value="Mr. Wetbottom&apos;s Secret Book is blue."/>
+      <string name="q" value="汗先生的秘密书是蓝色的。"/>
       <int name="a" value="0"/>
-      <string name="d" value="It&apos;s in red."/>
+      <string name="d" value="是红色的。"/>
     </imgdir>
     <imgdir name="18">
-      <string name="q" value="The ticket sold at the subway construction site for B1, B2, and B3 all cost 2,000 mesos."/>
+      <string name="q" value="地铁工地出售的 B1、B2、B3 车票都是 2,000 金币。"/>
       <int name="a" value="0"/>
-      <string name="d" value="B1 - 500 mesos. B2 - 1,200 mesos. B3 - 2,000 mesos."/>
+      <string name="d" value="B1 - 500 金币。B2 - 1,200 金币。B3 - 2,000 金币。"/>
     </imgdir>
     <imgdir name="19">
-      <string name="q" value="The level limit for Party Quest at Kerning City is between 20 and 30."/>
+      <string name="q" value="废弃都市组队任务的等级限制是 20 至 30 级。"/>
       <int name="a" value="0"/>
-      <string name="d" value="The level limit is between 21 and 30."/>
+      <string name="d" value="等级限制是 21 至 30 级。"/>
     </imgdir>
     <imgdir name="20">
-      <string name="q" value="To take on the quest of &quot;Building a New House for Blackbull,&quot; your fame level needs to be at least 5."/>
+      <string name="q" value="要接取“为黑牛建新家”任务，名声值至少要达到 5。"/>
       <int name="a" value="0"/>
-      <string name="d" value="The fame level has to be at least 10."/>
+      <string name="d" value="名声值至少要达到 10。"/>
     </imgdir>
     <imgdir name="21">
-      <string name="q" value="Every time you clear Shumi&apos;s quest, your fame level will increase by 1, all 3 times."/>
+      <string name="q" value="每次完成舒米的任务，名声值都会增加 1，3 次任务都能获得。"/>
       <int name="a" value="1"/>
-      <string name="d" value="You&apos;ll earn a total of +3 on fame level through her quests."/>
+      <string name="d" value="通过她的任务总共可获得名声值 +3。"/>
     </imgdir>
     <imgdir name="22">
-      <string name="q" value="Once the quest of &quot;Sabirtrama and the Anti-Aging Medicine&quot; is cleared, you&apos;ll be able to gain either a Star Rock or a Moon Rock."/>
+      <string name="q" value="完成“萨比特拉玛与抗衰老药”任务后，可获得星之石或月亮石之一。"/>
       <int name="a" value="1"/>
-      <string name="d" value="If the items are NOT of the ones Sabitrama requested, you&apos;ll get a Moon Rock instead."/>
+      <string name="d" value="如果提交的不是萨比特拉玛要求的物品，就只能得到月亮石。"/>
     </imgdir>
     <imgdir name="23">
-      <string name="q" value="For the quest of &quot;Sabitrama and the Diet Medicine,&quot; the color of the flowers he asks for are the same throughout."/>
+      <string name="q" value="“萨比特拉玛与减肥药”任务中，他要求的花的颜色每次都是一样的。"/>
       <int name="a" value="0"/>
-      <string name="d" value="The color of flowers differ everytime you ask him."/>
+      <string name="d" value="每次找他时，花的颜色都不一样。"/>
     </imgdir>
     <imgdir name="24">
-      <string name="q" value="The Party Quest of Kerning City consists of 5 stages."/>
+      <string name="q" value="废弃都市组队任务共由 5 个阶段组成。"/>
       <int name="a" value="1"/>
-      <string name="d" value="You need to clear 5 stages. There&apos;s also a bonus stage available."/>
+      <string name="d" value="需要完成 5 个阶段，另外还有奖励阶段。"/>
     </imgdir>
     <imgdir name="25">
-      <string name="q" value="The quest of &quot;Jane the Alchemist&quot; asks for materials 3 different times."/>
+      <string name="q" value="“炼金术士简”任务会分 3 次要求收集材料。"/>
       <int name="a" value="1"/>
-      <string name="d" value="You need to gather up the materials 3 times to clear the quest."/>
+      <string name="d" value="需要 3 次收集齐材料才能完成任务。"/>
     </imgdir>
     <imgdir name="26">
-      <string name="q" value="For the quest of &quot;Sabitrama and the Diet Medicine,&quot; if you clear it without delivering the right herb, you&apos;ll just receive EXP 500."/>
+      <string name="q" value="在“萨比特拉玛与减肥药”任务中，如果没有提交正确的草药就完成，只能获得 500 经验值。"/>
       <int name="a" value="1"/>
-      <string name="d" value="You&apos;ll receive EXP 500 while clearing it."/>
+      <string name="d" value="完成任务过程中可获得 500 经验值。"/>
     </imgdir>
     <imgdir name="100">
-      <string name="q" value="Once you clear the quest of &quot;Jane and the Wild Boar,&quot; you&apos;ll receive a random weapon attack scroll of either 100%, 60%, or 10%."/>
+      <string name="q" value="完成“简与野猪”任务后，会随机获得 100%、60% 或 10% 的武器攻击卷轴。"/>
       <int name="a" value="0"/>
-      <string name="d" value="You&apos;ll receive EXP 500 and a 60% Scroll for Weapon Att."/>
+      <string name="d" value="可获得 500 经验值和 60% 武器攻击卷轴。"/>
     </imgdir>
     <imgdir name="101">
-      <string name="q" value="The Forest of Patience consists of 5 levels."/>
+      <string name="q" value="忍耐森林共由 5 层组成。"/>
       <int name="a" value="1"/>
-      <string name="d" value="Diet Medicine (LV 1, 2). Anti-Aging Medicine (LV 3, 4, 5)"/>
+      <string name="d" value="减肥药（第 1、2 层）。抗衰老药（第 3、4、5 层）"/>
     </imgdir>
     <imgdir name="102">
-      <string name="q" value="Shumi&apos;s quest goes from &lt;Lost Coin - Lots of Money - Sack of Money&gt; "/>
+      <string name="q" value="舒米的任务顺序为<丢失的硬币 - 一大笔钱 - 钱袋> "/>
       <int name="a" value="0"/>
-      <string name="d" value="The 2nd quest is &quot;Shumi and the Lost Bundle of Money&quot;"/>
+      <string name="d" value="第二个任务是“舒米与丢失的一捆钱”。"/>
     </imgdir>
     <imgdir name="103">
-      <string name="q" value="The Unagi Special you&apos;ll need for Mr. Wetbottom&apos;s quests consists of Lupin Banana, Curse Eye Tail, and Pig Head."/>
+      <string name="q" value="汗先生的任务所需的鳗鱼特餐由鲁宾香蕉、诅咒之眼的尾巴和猪头组成。"/>
       <int name="a" value="0"/>
-      <string name="d" value="Lupin Banana does NOT go in the Unagi Special."/>
+      <string name="d" value="鲁宾香蕉并不包含在鳗鱼特餐里。"/>
     </imgdir>
     <imgdir name="104">
-      <string name="q" value="The Deep Forest of Patience consists of 7 levels."/>
+      <string name="q" value="忍耐森林深处共由 7 层组成。"/>
       <int name="a" value="1"/>
-      <string name="d" value="Deep Forest of Patience consists of 7 levels."/>
+      <string name="d" value="忍耐森林深处共由 7 层组成。"/>
     </imgdir>
     <imgdir name="105">
-      <string name="q" value="To clear the quest of &quot;Luke the Security Guy,&quot; you&apos;ll need 100 pieces of Jr. Necki Skin, 10 Stirge Wings, and 1 Pure Water. "/>
+      <string name="q" value="要完成“保安卢克”任务，需要 100 张小尼基的皮、10 个蝙蝠怪的翅膀和 1 瓶纯净水。"/>
       <int name="a" value="0"/>
-      <string name="d" value="1 Bowl of Salad, not Pure Water."/>
+      <string name="d" value="是 1 碗沙拉，不是纯净水。"/>
     </imgdir>
     <imgdir name="106">
-      <string name="q" value="To clear the quest of &quot;Rowen and the Cursed Dolls,&quot; you&apos;ll need a total of 2,300 cursed dolls."/>
+      <string name="q" value="要完成“罗文与被诅咒的娃娃”任务，总共需要 2,300 个被诅咒的娃娃。"/>
       <int name="a" value="1"/>
-      <string name="d" value="You&apos;ll need 100. 200, 400, 600, and 1,000 cursed dolls per quest."/>
+      <string name="d" value="每个任务分别需要 100、200、400、600 和 1,000 个被诅咒的娃娃。"/>
     </imgdir>
     <imgdir name="107">
-      <string name="q" value="To reawaken the Ragged Gladius from the quest of &quot;Manji&apos;s Ragged Gladius,&quot; you&apos;ll need the Moon Rock for it."/>
+      <string name="q" value="要让“曼吉的破旧短剑”任务中的破旧短剑重新觉醒，需要月亮石。"/>
       <int name="a" value="0"/>
-      <string name="d" value="You need the Star Rock."/>
+      <string name="d" value="需要星之石。"/>
     </imgdir>
     <imgdir name="108">
-      <string name="q" value="Once you clear the quest of &quot;Building a New House for Blackbull,&quot; you&apos;ll randomly receive a 10% Scroll for Weapon Att. "/>
+      <string name="q" value="完成“为黑牛建新家”任务后，会随机获得 10% 武器攻击卷轴。"/>
       <int name="a" value="0"/>
-      <string name="d" value="The scrolls can be chosen according to your occupation."/>
+      <string name="d" value="可以按自己的职业选择卷轴。"/>
     </imgdir>
     <imgdir name="109">
-      <string name="q" value="The Deed to the Land you need to clear the quest of &quot;Building a New House for Blackbull&quot; can be obtained through Cold Eye."/>
+      <string name="q" value="完成“为黑牛建新家”任务所需的土地证，可以从冰寒之眼处获得。"/>
       <int name="a" value="0"/>
-      <string name="d" value="The Deed can be obtained through Curse Eye."/>
+      <string name="d" value="土地证可以从诅咒之眼处获得。"/>
     </imgdir>
     <imgdir name="110">
-      <string name="q" value="Once you clear the quest of &quot;Ronnie &amp; the Fairies Building a New House,&quot; you&apos;ll receive EXP 4,000."/>
+      <string name="q" value="完成“罗尼与小精灵建新家”任务后，可获得 4,000 经验值。"/>
       <int name="a" value="0"/>
-      <string name="d" value="You&apos;ll receive EXP 3,900."/>
+      <string name="d" value="可获得 3,900 经验值。"/>
     </imgdir>
     <imgdir name="111">
-      <string name="q" value="Once you clear the quest of &quot;Sabitrama and the Anti-Aging  Medicine,&quot; your fame level will increase by 2."/>
+      <string name="q" value="完成“萨比特拉玛与抗衰老药”任务后，名声值会增加 2。"/>
       <int name="a" value="1"/>
-      <string name="d" value="Your fame level will increase, along with gaining some EXP and items."/>
+      <string name="d" value="名声值会提升，同时还能获得经验值和物品。"/>
     </imgdir>
     <imgdir name="112">
-      <string name="q" value="Once you clear the quest of &quot;Pia&apos;s Present for a Friend,&quot; you&apos;ll receive an overall armor for Thief with the level limit of 60."/>
+      <string name="q" value="完成“皮亚送给朋友的礼物”任务后，可获得 60 级的盗贼套服。"/>
       <int name="a" value="0"/>
-      <string name="d" value="You&apos;ll receive a set of LV. 60 top and bottom."/>
+      <string name="d" value="可获得 60 级的上衣和裤子各一件。"/>
     </imgdir>
     <imgdir name="113">
-      <string name="q" value="The quest of &quot;Trade with Sergeant Charlie&quot; can be done regardless of the level."/>
+      <string name="q" value="“与查理中士交易”任务不受等级限制。"/>
       <int name="a" value="1"/>
-      <string name="d" value="The quest is available even to the beginners."/>
+      <string name="d" value="连初心者也能接取该任务。"/>
     </imgdir>
     <imgdir name="114">
-      <string name="q" value="The NPC&apos;s that you need to see for the quest of &quot;Alpha Platoon&apos;s Network of Communication&quot; are Master Sergeant Fox, Staff Sergeant Bravo, Sergeant Charlie, and Corporal Easy."/>
+      <string name="q" value="“阿尔法小队通讯网”任务需要见到的 NPC 是福克斯上士、布拉沃中士、查理下士和一等兵伊吉。"/>
       <int name="a" value="0"/>
-      <string name="d" value="They are Master Sergeant Fox, Staff Sergeant Bravo, Sergeant Charlie, and Corporal Easy."/>
+      <string name="d" value="就是福克斯上士、布拉沃中士、查理下士和一等兵伊吉。"/>
     </imgdir>
     <imgdir name="115">
-      <string name="q" value="For the quest of &quot;Looking For a Book of Ancient,&quot; all users over LV. 50, regardless of the job, can take part in it."/>
+      <string name="q" value="“寻找古代书籍”任务，50 级以上的所有玩家不论职业都能参加。"/>
       <int name="a" value="0"/>
-      <string name="d" value="All users LV. 55 and over, minus the beginners, can take part in it."/>
+      <string name="d" value="55 级以上、初心者除外的玩家都能参加。"/>
     </imgdir>
     <imgdir name="116">
       <string name="q" value="퀘스트 전리품 중 하나인 마녀풀의 잎사귀는 마녀몬스터 [멜러디]를 잡으면 얻을 수 있다."/>
@@ -1365,7 +1365,7 @@
       <string name="d" value="총 3문제를 맞추면 다음단계로 넘어가게 된다."/>
     </imgdir>
     <imgdir name="121">
-      <string name="q" value="북극곰 푸치가 &apos;비밀의 코카-콜라 원액&apos;을 만들기 위해서는 코카 열매, 캐러멜, 맑은물이 필요하다."/>
+      <string name="q" value="北极熊普奇制作“秘密可乐原液”需要可乐果、焦糖和清水。"/>
       <int name="a" value="0"/>
       <string name="d" value="코카 열매, 캐러멜, 탄산수가 필요하다."/>
     </imgdir>
@@ -1395,318 +1395,318 @@
       <string name="d" value="사이좋은 형제다."/>
     </imgdir>
     <imgdir name="127">
-      <string name="q" value="파티퀘스트인 &apos;월묘의 떡&apos;은 레벨 10이상이 되어야 참가가 가능하다."/>
+      <string name="q" value="组队任务“月妙糕”需要达到 10 级以上才能参加。"/>
       <int name="a" value="1"/>
       <string name="d" value="월묘의 떡 퀘스트는 제한 레벨이 10이상이다."/>
     </imgdir>
     <imgdir name="128">
-      <string name="q" value="&apos;자쿰퀘스트&apos;의 레벨 제한은 70이다."/>
+      <string name="q" value="“扎昆任务”的等级限制是 70 级。"/>
       <int name="a" value="0"/>
       <string name="d" value="자쿰 퀘스트 제한 레벨은 50이다."/>
     </imgdir>
     <imgdir name="129">
-      <string name="q" value="파티퀘스트인 &apos;월묘의 떡&apos;은 헤네시스 공원의 NPC 토미에게 말을 걸면 입장할 수 있다."/>
+      <string name="q" value="组队任务“月妙糕”与射手村公园的 NPC 托米对话即可进入。"/>
       <int name="a" value="0"/>
       <string name="d" value="NPC 토리이다."/>
     </imgdir>
   </imgdir>
   <imgdir name="6">
     <imgdir name="1">
-      <string name="q" value="In order to become a Bowman, beginners need to head over to Bowman Training School."/>
+      <string name="q" value="想成为弓手的初心者需要前往弓手训练所。"/>
       <int name="a" value="0"/>
-      <string name="d" value="The beginners can become bowmen at the Bowman Instructional School."/>
+      <string name="d" value="初心者可以在弓手训练所成为弓手。"/>
     </imgdir>
     <imgdir name="2">
-      <string name="q" value="In order to become a Warrior, beginners need to head over to the Warrior Sanctuary."/>
+      <string name="q" value="想成为战士的初心者需要前往战士圣殿。"/>
       <int name="a" value="1"/>
-      <string name="d" value="The beginners can become Warriors at the Warrior Sanctuary."/>
+      <string name="d" value="初心者可以在战士圣殿成为战士。"/>
     </imgdir>
     <imgdir name="3">
-      <string name="q" value="In order to become a Magician, beginners need to head over to the Magic Library."/>
+      <string name="q" value="想成为法师的初心者需要前往魔法图书馆。"/>
       <int name="a" value="1"/>
-      <string name="d" value="The beginners can become Magicians at the Magic Library."/>
+      <string name="d" value="初心者可以在魔法图书馆成为法师。"/>
     </imgdir>
     <imgdir name="4">
-      <string name="q" value="The item you need to collect to make the 2nd job adv., all 30 of them, is called the Brown Crystal."/>
+      <string name="q" value="进行第二次转职需要收集 30 个的道具叫做棕色水晶。"/>
       <int name="a" value="0"/>
-      <string name="d" value="You need to collect 30 BLACK Crystals."/>
+      <string name="d" value="需要收集 30 个黑色水晶。"/>
     </imgdir>
     <imgdir name="5">
-      <string name="q" value="Once you have collected 30 Black Crystals for the 2nd job adv., you&apos;ll be awarded the &quot;Proof of a Hero.&quot;"/>
+      <string name="q" value="为第二次转职收集齐 30 个黑色水晶后，会获得“英雄的证明”。"/>
       <int name="a" value="1"/>
-      <string name="d" value="Once you have collected 30 Black Crystals for the 2nd job adv., you&apos;ll be awarded the &quot;Proof of a Hero.&quot;"/>
+      <string name="d" value="为第二次转职收集齐 30 个黑色水晶后，会获得“英雄的证明”。"/>
     </imgdir>
     <imgdir name="6">
-      <string name="q" value="For the 2nd job adv., a Warrior can choose between becoming a Fighter, Page, or an Axeman."/>
+      <string name="q" value="战士进行第二次转职时，可以选择成为剑客、准骑士或枪战士。"/>
       <int name="a" value="0"/>
-      <string name="d" value="You can choose between Fighter, Page, or Spearman as your 2nd job adv. as a Warrior. "/>
+      <string name="d" value="战士的第二次转职可以在剑客、准骑士或枪战士中选一个。"/>
     </imgdir>
     <imgdir name="7">
-      <string name="q" value="For the 2nd job adv., a Bowman can choose between becoming a Hunter or a Sniper."/>
+      <string name="q" value="弓手进行第二次转职时，可以选择成为猎人或者弩弓手。"/>
       <int name="a" value="1"/>
-      <string name="d" value="Hunter for the Bowman, Sniper for the crossBowman."/>
+      <string name="d" value="用弓的是猎人，用弩的是弩弓手。"/>
     </imgdir>
     <imgdir name="8">
-      <string name="q" value="For the 2nd job adv., a Thief can choose between becoming an Assassin or a Bandit."/>
+      <string name="q" value="盗贼进行第二次转职时，可以选择成为刺客或者侠盗。"/>
       <int name="a" value="1"/>
-      <string name="d" value="Assassin for the Thief with throwing stars, Bandit for the Thief with daggers."/>
+      <string name="d" value="用飞镖的是刺客，用短刀的是侠盗。"/>
     </imgdir>
     <imgdir name="9">
-      <string name="q" value="For the 2nd job adv., a Magician can choose between becoming a Wizard or a Priest."/>
+      <string name="q" value="法师进行第二次转职时，可以选择成为巫师或者牧师。"/>
       <int name="a" value="0"/>
-      <string name="d" value="You&apos;ll be choosing either Wizard or Cleric."/>
+      <string name="d" value="要在巫师或牧师中选一个。"/>
     </imgdir>
     <imgdir name="10">
-      <string name="q" value="When the beginner is at level 10, he/she can choose to become a Warrior, Magician, Thief, or a Bowman."/>
+      <string name="q" value="初心者达到 10 级时，可以选择成为战士、法师、盗贼或弓手。"/>
       <int name="a" value="0"/>
-      <string name="d" value="You can become a Magician at LV. 8"/>
+      <string name="d" value="法师在 8 级就可以转职。"/>
     </imgdir>
     <imgdir name="11">
-      <string name="q" value="For a beginner to become a Thief, one needs to have at least LUK of 25 or over."/>
+      <string name="q" value="初心者想成为盗贼，幸运至少要达到 25 以上。"/>
       <int name="a" value="0"/>
-      <string name="d" value="You need DEX of 25 or over."/>
+      <string name="d" value="需要敏捷达到 25 以上。"/>
     </imgdir>
     <imgdir name="12">
-      <string name="q" value="To make the 3rd job adv., the user needs be at least at LV. 70 or above."/>
+      <string name="q" value="进行第三次转职，至少需要达到 70 级以上。"/>
       <int name="a" value="1"/>
-      <string name="d" value="The 3rd job adv. will be available to users at LV 70 or over."/>
+      <string name="d" value="70 级以上的玩家可以进行第三次转职。"/>
     </imgdir>
     <imgdir name="13">
-      <string name="q" value="When a beginner makes the first job adv., 1 skill point is awarded."/>
+      <string name="q" value="初心者完成第一次转职时，会获得 1 点技能点。"/>
       <int name="a" value="1"/>
-      <string name="d" value="When a beginner makes the job adv., 1 skill point will be awarded."/>
+      <string name="d" value="初心者转职时会获得 1 点技能点。"/>
     </imgdir>
     <imgdir name="14">
-      <string name="q" value="During the 2nd job adv., you can choose a totally different job for it (ex. Warrior → Bowman)"/>
+      <string name="q" value="第二次转职时，可以选择完全不同的职业（例如战士 → 弓手）。"/>
       <int name="a" value="0"/>
-      <string name="d" value="Can&apos;t change your job into something totally different."/>
+      <string name="d" value="不能转成完全不同的职业。"/>
     </imgdir>
     <imgdir name="15">
-      <string name="q" value="To make the 4th job advancement, you&apos;ll need to be at least at LV. 120, with a 3rd job adv. under your belt."/>
+      <string name="q" value="进行第四次转职，至少需要达到 120 级，并且已经完成第三次转职。"/>
       <int name="a" value="1"/>
-      <string name="d" value="The 4th job adv. will be available to the ones over LV. 120."/>
+      <string name="d" value="120 级以上的玩家可以进行第四次转职。"/>
     </imgdir>
     <imgdir name="16">
-      <string name="q" value="A 1st-level Magician skill, &quot;Improving MP Recovery,&quot; goes up to level 15."/>
+      <string name="q" value="法师技能“提升 MP 恢复”最高可升到 15 级。"/>
       <int name="a" value="0"/>
-      <string name="d" value="The skill goes up to level 16."/>
+      <string name="d" value="该技能最高可升到 16 级。"/>
     </imgdir>
     <imgdir name="100">
-      <string name="q" value="When the Spearman&apos;s skill, &quot;Hyper Body,&quot; is fully mastered, your MaxHP and MaxMP increases by 60%."/>
+      <string name="q" value="枪战士的技能“神圣之火”修满后，最大 HP 和最大 MP 会提升 60%。"/>
       <int name="a" value="1"/>
-      <string name="d" value="If you have mastered the skill, your MaxHP &amp; MaxMP increases 60%."/>
+      <string name="d" value="技能修满后，最大 HP 和最大 MP 会提升 60%。"/>
     </imgdir>
     <imgdir name="101">
-      <string name="q" value="When the Sniper&apos;s skill, &quot;Iron Arrow,&quot; is fully mastered, the damage will increase by 180%."/>
+      <string name="q" value="弩弓手的技能“铁箭”修满后，伤害会提升 180%。"/>
       <int name="a" value="1"/>
-      <string name="d" value="Once you have mastered the Iron Arrow, the damage will increase by 180%."/>
+      <string name="d" value="铁箭修满后，伤害会提升 180%。"/>
     </imgdir>
     <imgdir name="102">
-      <string name="q" value="The Thief has a skill called &quot;Lucky Seven,&quot; which enables you to throw stars in mid-air."/>
+      <string name="q" value="盗贼有名为“幸运七”的技能，可以让你在空中投掷飞镖。"/>
       <int name="a" value="1"/>
-      <string name="d" value="Thieves can use skills while in mid-air."/>
+      <string name="d" value="盗贼可以在空中使用技能。"/>
     </imgdir>
     <imgdir name="103">
-      <string name="q" value="All 2nd-level skills, regardless of the occupation, has a total of 6 sets of skills."/>
+      <string name="q" value="第二次转职的技能不论职业，总共有 6 套。"/>
       <int name="a" value="0"/>
-      <string name="d" value="There are 8 different sets of skills for Warriors."/>
+      <string name="d" value="战士共有 8 套不同的技能。"/>
     </imgdir>
     <imgdir name="104">
-      <string name="q" value="In order to become a Bowman, beginners need to head over to Bowman Training School."/>
+      <string name="q" value="想成为弓手的初心者需要前往弓手训练所。"/>
       <int name="a" value="0"/>
-      <string name="d" value="The beginners can become thieves at the Thieves&apos; Hideout."/>
+      <string name="d" value="初心者可以在盗贼巢穴成为盗贼。"/>
     </imgdir>
     <imgdir name="105">
-      <string name="q" value="Magicians have 3 different types of jobs available for the 4th job adv."/>
+      <string name="q" value="法师在第四次转职时有 3 种不同的职业可选。"/>
       <int name="a" value="0"/>
-      <string name="d" value="Only Warriors have the jobs split 3 ways for the 4th job adv."/>
+      <string name="d" value="只有战士在第四次转职时分成 3 种职业。"/>
     </imgdir>
     <imgdir name="106">
-      <string name="q" value="The order of occupation for the Bowman using the regular bow is that of [Archer → Hunter → Ranger → Bow God]"/>
+      <string name="q" value="使用普通弓的弓手职业顺序是[弓箭手 → 猎人 → 游侠 → 神射手]。"/>
       <int name="a" value="0"/>
-      <string name="d" value="The job order goes like this. [Hunter→Ranger→Bowmaster]. "/>
+      <string name="d" value="职业顺序是这样的：[猎人 → 游侠 → 神射手]。"/>
     </imgdir>
     <imgdir name="107">
-      <string name="q" value="The order of occupation for the Thief with dagger is that of [Rogue → Bandit → Chief Bandit → Night Lord]"/>
+      <string name="q" value="使用短刀的盗贼职业顺序是[盗贼 → 侠盗 → 首席侠盗 → 夜行者]。"/>
       <int name="a" value="0"/>
-      <string name="d" value="The job order goes like this. [Rogue→Bandit→Chief Bandit→Shadower]."/>
+      <string name="d" value="职业顺序是这样的：[盗贼 → 侠盗 → 首席侠盗 → 神偷]。"/>
     </imgdir>
     <imgdir name="108">
-      <string name="q" value="The order of occupation for the Cleric is that of [Mage → Cleric → Priest → Bishop]"/>
+      <string name="q" value="牧师的职业顺序是[法师 → 牧师 → 祭司 → 主教]。"/>
       <int name="a" value="1"/>
-      <string name="d" value="The job order goes like this. [Magician→Cleric→Priest→Bishop]."/>
+      <string name="d" value="职业顺序是这样的：[法师 → 牧师 → 祭司 → 主教]。"/>
     </imgdir>
     <imgdir name="109">
-      <string name="q" value="Add up all the occupations for the 4th job adv., and it adds up to 9."/>
+      <string name="q" value="第四次转职的职业全部加起来是 9 种。"/>
       <int name="a" value="1"/>
-      <string name="d" value="3 for Warriors + 2 for Magicians + 2 for bowmen + 2 for thieves = 9"/>
+      <string name="d" value="战士 3 种 + 法师 2 种 + 弓手 2 种 + 盗贼 2 种 = 9 种。"/>
     </imgdir>
     <imgdir name="110">
-      <string name="q" value="레인저의 &apos;에로우 레인&apos; 스킬을 배우려면 &apos;쓰러스트&apos; 스킬이 레벨3 이상이어야 한다."/>
+      <string name="q" value="想学习游侠的“箭雨”技能，需要“穿刺”技能达到 3 级以上。"/>
       <int name="a" value="0"/>
-      <string name="d" value="모탈 블로우&apos; 스킬이 레벨5 이상이어야 한다."/>
+      <string name="d" value="需要“致命一击”技能达到 5 级以上。"/>
     </imgdir>
     <imgdir name="111">
-      <string name="q" value="프리스트의 &apos;샤이닝 레이&apos; 스킬은 다수의 적을 공격할 수 있다."/>
+      <string name="q" value="祭司的“圣光”技能可以攻击多个敌人。"/>
       <int name="a" value="1"/>
       <string name="d" value="최대 6마리의 몬스터를 공격할 수 있다."/>
     </imgdir>
     <imgdir name="112">
-      <string name="q" value="프리스트의 &apos;둠&apos; 스킬을 성공해도 몬스터의 기본능력치는 변하지 않는다."/>
+      <string name="q" value="即使祭司的“末日”技能成功，怪物的基础能力值也不会改变。"/>
       <int name="a" value="1"/>
       <string name="d" value="기본 능력치는 변함 없다."/>
     </imgdir>
     <imgdir name="113">
-      <string name="q" value="레인저의 &apos;퍼펫&apos; 스킬을 사용하려면 소환의 돌 1개가 필요하다."/>
+      <string name="q" value="使用游侠的“木偶”技能需要 1 个召唤石。"/>
       <int name="a" value="0"/>
       <string name="d" value="소환의 돌 없이 사용할 수 있다."/>
     </imgdir>
     <imgdir name="114">
-      <string name="q" value="메이지의 &apos;아이스 스트라이크&apos; 스킬에 공격당하면 일정시간 결빙 된다."/>
+      <string name="q" value="被法师的“冰之冲击”技能击中后，会在一段时间内被冰冻。"/>
       <int name="a" value="0"/>
       <string name="d" value="명중시 냉기 속성 외의 몬스터는 얼어붙게 되며 한 번에 6마리 이상은 공격할 수 없다."/>
     </imgdir>
     <imgdir name="115">
-      <string name="q" value="초보자스킬 &apos;회복&apos;의 재사용 대기시간은 15분이다."/>
+      <string name="q" value="初心者技能“恢复”的冷却时间是 15 分钟。"/>
       <int name="a" value="0"/>
       <string name="d" value="10분이 지나면 재사용 할 수 있다."/>
     </imgdir>
   </imgdir>
   <imgdir name="7">
     <imgdir name="1">
-      <string name="q" value="After making your new character, the first place you head over to is the [Maple Island]."/>
+      <string name="q" value="创建新角色后，你首先要去的地方是[枫叶岛]。"/>
       <int name="a" value="1"/>
-      <string name="d" value="[Maple Island] is the very first place you end up in MapleStory."/>
+      <string name="d" value="[枫叶岛]是你进入冒险岛后最先到达的地方。"/>
     </imgdir>
     <imgdir name="2">
-      <string name="q" value="When creating a character, you&apos;ll be rolling a dice for the character stats. When you add up the stats for STR, DEX, INT, LUK, it&apos;ll add up to 24."/>
+      <string name="q" value="创建角色时需要掷骰子决定属性。力量、敏捷、智力、幸运四项相加为 24。"/>
       <int name="a" value="0"/>
-      <string name="d" value="It&apos;s a total of 25 points."/>
+      <string name="d" value="总共是 25 点。"/>
     </imgdir>
     <imgdir name="3">
-      <string name="q" value="The first NPC you run into in MapleStory is &quot;Rina.&quot;"/>
+      <string name="q" value="在冒险岛里遇到的第一个 NPC 是“莉娜”。"/>
       <int name="a" value="0"/>
-      <string name="d" value="The first NPC you run into in MapleStory is &quot;Heena.&quot;"/>
+      <string name="d" value="在冒险岛里遇到的第一个 NPC 是“希娜”。"/>
     </imgdir>
     <imgdir name="4">
-      <string name="q" value="Beginners need to pay only 100 mesos, a major discount, to use the cabs that are placed on every town on the island."/>
+      <string name="q" value="初心者乘坐岛上各城镇设置的出租车只需支付 100 金币，折扣很大。"/>
       <int name="a" value="0"/>
-      <string name="d" value="Beginners only need to pay 50 mesos to use the cab."/>
+      <string name="d" value="初心者乘坐出租车只需支付 50 金币。"/>
     </imgdir>
     <imgdir name="5">
-      <string name="q" value="To purchase potions and scrolls at Kerning City, head over to &quot;Famous Pharmacy.&quot;"/>
+      <string name="q" value="在废弃都市购买药水和卷轴，请前往“著名药房”。"/>
       <int name="a" value="1"/>
-      <string name="d" value="To purchase potions at Kerning City, head over to &quot;Famous Pharmacy.&quot;"/>
+      <string name="d" value="在废弃都市购买药水，请前往“著名药房”。"/>
     </imgdir>
     <imgdir name="6">
-      <string name="q" value="In a safe town, you won&apos;t die even if your HP runs out by dropping from a high place."/>
+      <string name="q" value="在安全城镇里，即使从高处掉落导致 HP 归零也不会死亡。"/>
       <int name="a" value="0"/>
-      <string name="d" value="Even in a safe town, if the HP runs out, the character will die."/>
+      <string name="d" value="即使在安全城镇，HP 归零角色也会死亡。"/>
     </imgdir>
     <imgdir name="7">
-      <string name="q" value="To enter the Hidden Street, your character needs to be at least at LV. 10, with the job adv. under its belt."/>
+      <string name="q" value="进入隐藏地图需要角色至少达到 10 级并完成转职。"/>
       <int name="a" value="0"/>
-      <string name="d" value="Anyone can enter the Hidden Street."/>
+      <string name="d" value="任何人都能进入隐藏地图。"/>
     </imgdir>
     <imgdir name="8">
-      <string name="q" value="The VIP Sauna at the Sleepywood Hotel costs 999 mesos to enter."/>
+      <string name="q" value="进入沉睡森林旅馆的高级桑拿需要 999 金币。"/>
       <int name="a" value="1"/>
-      <string name="d" value="The VIP Sauna costs 999 mesos to enter."/>
+      <string name="d" value="进入高级桑拿需要 999 金币。"/>
     </imgdir>
     <imgdir name="9">
-      <string name="q" value="To contact the MapleStory Hotline, dial 1588-7703"/>
+      <string name="q" value="想联系冒险岛热线，请拨打 1588-7703。"/>
       <int name="a" value="1"/>
-      <string name="d" value="To contact the MapleStory Hotline, dial 1588-7703"/>
+      <string name="d" value="想联系冒险岛热线，请拨打 1588-7703。"/>
     </imgdir>
     <imgdir name="10">
-      <string name="q" value="The EXP points needed to level up differ from different jobs."/>
+      <string name="q" value="升级所需的经验值因职业而异。"/>
       <int name="a" value="0"/>
-      <string name="d" value="All EXP points needed for the level-up is equal to that of other jobs."/>
+      <string name="d" value="升级所需的经验值与其他职业相同。"/>
     </imgdir>
     <imgdir name="11">
-      <string name="q" value="The EXP points awarded from the same monster differ from each time out."/>
+      <string name="q" value="击败同一怪物每次获得的经验值都不同。"/>
       <int name="a" value="0"/>
-      <string name="d" value="The EXP points awarded will be the same, if it&apos;s from the same monster."/>
+      <string name="d" value="击败同一怪物获得的经验值都是相同的。"/>
     </imgdir>
     <imgdir name="12">
-      <string name="q" value="The NPC that sells potions at Florina Beach is named &quot;Valen.&quot;"/>
+      <string name="q" value="弗洛里纳海滩卖药水的 NPC 叫“瓦伦”。"/>
       <int name="a" value="1"/>
-      <string name="d" value="The NPC that sells potions there is &quot;Valen.&quot;"/>
+      <string name="d" value="那里卖药水的 NPC 是“瓦伦”。"/>
     </imgdir>
     <imgdir name="13">
-      <string name="q" value="You&apos;ll need EXP 15 to go from LV. 1 to LV. 2."/>
+      <string name="q" value="从 1 级升到 2 级需要 15 经验值。"/>
       <int name="a" value="1"/>
-      <string name="d" value="You&apos;ll need 15 points of EXP to go from LV 1 to LV 2."/>
+      <string name="d" value="从 1 级升到 2 级需要 15 点经验值。"/>
     </imgdir>
     <imgdir name="14">
-      <string name="q" value="You&apos;ll need EXP 34 to go from LV. 2 to LV. 3."/>
+      <string name="q" value="从 2 级升到 3 级需要 34 经验值。"/>
       <int name="a" value="1"/>
-      <string name="d" value="You&apos;ll need 34 points of EXP for that."/>
+      <string name="d" value="需要 34 点经验值。"/>
     </imgdir>
     <imgdir name="15">
-      <string name="q" value="You&apos;ll need EXP 67 to go from LV. 3 to LV. 4."/>
+      <string name="q" value="从 3 级升到 4 级需要 67 经验值。"/>
       <int name="a" value="0"/>
-      <string name="d" value="You&apos;ll need 57 points of EXP for that."/>
+      <string name="d" value="需要 57 点经验值。"/>
     </imgdir>
     <imgdir name="16">
-      <string name="q" value="Any act of dealing/trading cash points will result in heavy punishment."/>
+      <string name="q" value="任何买卖或交易点数的行为都会受到严厉处罚。"/>
       <int name="a" value="1"/>
-      <string name="d" value="It&apos;s against the Terms of Agreement."/>
+      <string name="d" value="这违反了服务条款。"/>
     </imgdir>
     <imgdir name="100">
-      <string name="q" value="You&apos;ll need EXP 92 to go from LV. 4 to LV. 5."/>
+      <string name="q" value="从 4 级升到 5 级需要 92 经验值。"/>
       <int name="a" value="1"/>
-      <string name="d" value="You&apos;ll need 92 points of EXP for that."/>
+      <string name="d" value="需要 92 点经验值。"/>
     </imgdir>
     <imgdir name="101">
-      <string name="q" value="You&apos;ll need EXP 250 to go from LV. 5 to LV. 6."/>
+      <string name="q" value="从 5 级升到 6 级需要 250 经验值。"/>
       <int name="a" value="0"/>
-      <string name="d" value="You&apos;ll need 135 points of EXP for that."/>
+      <string name="d" value="需要 135 点经验值。"/>
     </imgdir>
     <imgdir name="102">
-      <string name="q" value="You can only recharge your NexonCash through the MapleStory website or through the Cash Shop in the game."/>
+      <string name="q" value="只能通过冒险岛官网或游戏内的现金商店充值点数。"/>
       <int name="a" value="0"/>
-      <string name="d" value="It&apos;s impossible to recharge cash points at the website."/>
+      <string name="d" value="无法在官网上充值点数。"/>
     </imgdir>
     <imgdir name="103">
-      <string name="q" value="If you delete a cash item, you&apos;ll receive 35% of it back through MaplePoints."/>
+      <string name="q" value="删除现金道具后，可通过点数返还 35%。"/>
       <int name="a" value="0"/>
-      <string name="d" value="You only receive 30% of it back."/>
+      <string name="d" value="只能返还 30%。"/>
     </imgdir>
     <imgdir name="104">
-      <string name="q" value="All presents received through Cash Item cannot be deleted."/>
+      <string name="q" value="通过现金道具收到的所有礼物都无法删除。"/>
       <int name="a" value="0"/>
-      <string name="d" value="The only item that&apos;s undeletable is that of a &quot;use&quot; cash item."/>
+      <string name="d" value="唯一无法删除的是“使用”类现金道具。"/>
     </imgdir>
     <imgdir name="105">
-      <string name="q" value="You can put upto 8 items of your liking at the wish list of the Cash Shop."/>
+      <string name="q" value="现金商店的收藏夹最多可以放 8 件喜欢的商品。"/>
       <int name="a" value="0"/>
-      <string name="d" value="You can put upto 10 items on wish list."/>
+      <string name="d" value="收藏夹最多可以放 10 件商品。"/>
     </imgdir>
     <imgdir name="106">
-      <string name="q" value="If you make the 2nd job adv. either at LV. 31 or beyond, you won&apos;t be able to receive the bonus SP + 1 that comes with the job adv."/>
+      <string name="q" value="如果在 31 级或更晚才进行第二次转职，就无法获得转职附带的 1 点奖励技能点。"/>
       <int name="a" value="0"/>
-      <string name="d" value="You&apos;ll receive a bonus SP after every job adv. "/>
+      <string name="d" value="每次转职后都会获得奖励技能点。"/>
     </imgdir>
     <imgdir name="107">
-      <string name="q" value="You can buy presents for your friends using MaplePoints."/>
+      <string name="q" value="可以用点数给朋友买礼物。"/>
       <int name="a" value="0"/>
-      <string name="d" value="You can&apos;t buy presents for others with the MaplePoints."/>
+      <string name="d" value="不能用点数给别人买礼物。"/>
     </imgdir>
     <imgdir name="108">
-      <string name="q" value="The Regular Sauna at Sleepywood Hotel costs 490 mesos."/>
+      <string name="q" value="沉睡森林旅馆的普通桑拿需要 490 金币。"/>
       <int name="a" value="0"/>
-      <string name="d" value="The Regular Sauna costs 499 mesos to enter."/>
+      <string name="d" value="进入普通桑拿需要 499 金币。"/>
     </imgdir>
     <imgdir name="109">
-      <string name="q" value="You&apos;ll be able to choose either a sword, a bat, or an axe as your weapon when you first make the character. Out of those weapons, the axe is considered the strongest, and the slowest of the three."/>
+      <string name="q" value="首次创建角色时，可以选择剑、木棍或斧作为武器。其中斧被认为是最强、也是最慢的。"/>
       <int name="a" value="0"/>
-      <string name="d" value="The basic set of weapons you choose from when first creating the character may all look different, but they all consist of the same characteristics."/>
+      <string name="d" value="首次创建角色时可选择的基础武器虽然外观各不相同，但性能完全一样。"/>
     </imgdir>
     <imgdir name="110">
-      <string name="q" value="MapleStory is a 2D side-scrolling online adventure game from Nexon."/>
+      <string name="q" value="冒险岛是 Nexon 出品的 2D 横版网络冒险游戏。"/>
       <int name="a" value="0"/>
-      <string name="d" value="MapleStory is a 2D side-scrolling online adventure game from Wizet."/>
+      <string name="d" value="冒险岛是 Wizet 出品的 2D 横版网络冒险游戏。"/>
     </imgdir>
     <imgdir name="111">
       <string name="q" value="길드의 인원수는 최대 30명까지 늘릴 수 있다."/>
@@ -1739,9 +1739,9 @@
       <string name="d" value="길드마크를 담당하는 NPC는 레아이다."/>
     </imgdir>
     <imgdir name="117">
-      <string name="q" value="마을에 있는 &apos;명예의 전당&apos;에서 길드 랭킹을 확인할 수 있다."/>
+      <string name="q" value="可以在村里的“名人堂”查看公会排名。"/>
       <int name="a" value="0"/>
-      <string name="d" value="명예로운 바위&apos; 에서 길드 랭킹을 확인할 수 있다."/>
+      <string name="d" value="可以在“荣誉之石”查看公会排名。"/>
     </imgdir>
     <imgdir name="118">
       <string name="q" value="퀘스트 알림이에는 퀘스트를 5개까지 등록할 수 있다."/>
@@ -1754,7 +1754,7 @@
       <string name="d" value="총 7단계로 되어 있다."/>
     </imgdir>
     <imgdir name="120">
-      <string name="q" value="길드 대항전의 배경이 되는 옛왕국의 이름은 &apos;루비안&apos;이다."/>
+      <string name="q" value="公会对抗战的背景古王国名叫“鲁比安”。"/>
       <int name="a" value="0"/>
       <string name="d" value="샤레니안 왕국이다."/>
     </imgdir>
@@ -1769,7 +1769,7 @@
       <string name="d" value="산소통이나 공기방울 아이템이 없으면 10초마다 HP가 감소한다."/>
     </imgdir>
     <imgdir name="123">
-      <string name="q" value="아쿠아로드의 바다의 조난자 NPC이름은 &quot;로빈슨크루소&quot;이다."/>
+      <string name="q" value="水下世界海上的遇难者 NPC 名叫“鲁滨逊·克鲁索”。"/>
       <int name="a" value="0"/>
       <string name="d" value="그냥 로빈슨이다."/>
     </imgdir>
@@ -1784,34 +1784,34 @@
       <string name="d" value="불법프로그램은 한번만 써도 영구제재 될 수 있다."/>
     </imgdir>
     <imgdir name="126">
-      <string name="q" value="NPC &apos;듀어&apos;를 통해 다른 유저에게 택배를 보낼 수 있으며. 이용료는 50,000메소이다."/>
+      <string name="q" value="可以通过 NPC“杜尔”向其他玩家寄送快递，费用为 50,000 金币。"/>
       <int name="a" value="0"/>
       <string name="d" value="NPC듀이이며, 이용요금은 5,000메소이다."/>
     </imgdir>
     <imgdir name="127">
-      <string name="q" value="헤네시스 마을에 있는 세계여행가이드의 이름은 &apos;수피넬&apos; 이다."/>
+      <string name="q" value="射手村里的世界旅行向导名叫“斯皮内尔”。"/>
       <int name="a" value="0"/>
-      <string name="d" value="세계여행가이드는 &apos;스피넬&apos;이다."/>
+      <string name="d" value="世界旅行向导是“斯皮内尔”。"/>
     </imgdir>
     <imgdir name="128">
-      <string name="q" value="헤네시스 던전입구의 경비병 &apos;루크&apos;는 오른손으로 창을 들고있다."/>
+      <string name="q" value="射手村副本入口的守卫“卢克”右手拿着长矛。"/>
       <int name="a" value="0"/>
       <string name="d" value="루크는 왼손에 창을 들고 있다."/>
     </imgdir>
     <imgdir name="129">
-      <string name="q" value="페리온마을에 있는 NPC인 &apos;이얀&apos;의 아버지는 &apos;브루스&apos;이다."/>
+      <string name="q" value="勇士部落的 NPC“伊扬”的父亲是“布鲁斯”。"/>
       <int name="a" value="1"/>
       <string name="d" value="NPC 이얀의 아버지는 브루스가 맞다."/>
     </imgdir>
     <imgdir name="130">
-      <string name="q" value="동쪽바위산II에 있는 NPC의 이름은 &apos;전사전직교관&apos;이다."/>
+      <string name="q" value="东边岩石山 II 的 NPC 名叫“战士转职教官”。"/>
       <int name="a" value="0"/>
       <string name="d" value="동쪽바위산ⅱ에 있는 NPC 이름은 윈스턴입니다."/>
     </imgdir>
     <imgdir name="131">
-      <string name="q" value="피아누스가 나오는 맵의 이름은 &apos;피아누스의 심해동굴&apos;이다."/>
+      <string name="q" value="皮亚努斯出没的地图名叫“皮亚努斯的深海洞窟”。"/>
       <int name="a" value="0"/>
-      <string name="d" value="&apos;피아누스의 동굴&apos;이다."/>
+      <string name="d" value="是“皮亚努斯的洞窟”。"/>
     </imgdir>
     <imgdir name="132">
       <string name="q" value="지구방위본부의 로스웰 초원에 있는 원로 그레이는 지팡이를 짚고 있다."/>
@@ -1864,9 +1864,9 @@
       <string name="d" value="아르바이트가 아니고 노점상의 주인이다."/>
     </imgdir>
     <imgdir name="142">
-      <string name="q" value="세계 여행가이드 스피넬이 다니는 여행사는 MAPLE투어이다."/>
+      <string name="q" value="世界旅行向导斯皮内尔所属的旅行社是 MAPLE 旅游公司。"/>
       <int name="a" value="0"/>
-      <string name="d" value="스피넬이 다니는 여행사는 WORLD TOUR이다."/>
+      <string name="d" value="斯皮内尔所属的旅行社是 WORLD TOUR。"/>
     </imgdir>
     <imgdir name="143">
       <string name="q" value="중국 상해와이탄의 사진기사 조씨는 2:8 가르마를 하고 있다."/>
@@ -2153,7 +2153,7 @@
       <string name="d" value="식물의 뿌리에서 흡수된 물은 줄기를 따라 이동한다."/>
     </imgdir>
     <imgdir name="5">
-      <string name="q" value="빛을 내는 물체를 &apos;광원&apos;이라고 한다."/>
+      <string name="q" value="发光的物体称为“光源”。"/>
       <int name="a" value="1"/>
       <string name="d" value="불, 햇빛, 형광등, 햇빛 등이 광원에 속한다."/>
     </imgdir>
@@ -2168,7 +2168,7 @@
       <string name="d" value="수은, 알코올이 들어있는 온도계는 열에 의한 액체의 부피 변화를 이용해 만든 것"/>
     </imgdir>
     <imgdir name="8">
-      <string name="q" value="화산이 분출할 때 내뿜는 액체는 &apos;용암&apos;이다."/>
+      <string name="q" value="火山喷发时喷出的液体是“熔岩”。"/>
       <int name="a" value="1"/>
       <string name="d" value="기체로는 화산가스, 고체는 화산탄, 화산재, 돌덩어리등을 분출한다."/>
     </imgdir>
@@ -2178,7 +2178,7 @@
       <string name="d" value="겨울은 해가 가장 늦게 뜨고 가장 빨리 진다."/>
     </imgdir>
     <imgdir name="10">
-      <string name="q" value="물체에 빛이 비칠 때 나타나는 밝고 어두운 단계를 &apos;명암&apos;이라 한다."/>
+      <string name="q" value="光线照射物体时出现的明暗层次称为“明暗”。"/>
       <int name="a" value="1"/>
       <string name="d" value="명암을 잘 표현하면 대상의 입체감, 양감이 느껴져 실재감이난다."/>
     </imgdir>
@@ -2198,7 +2198,7 @@
       <string name="d" value="실내외의 온도차는 5°C 가 적당하다."/>
     </imgdir>
     <imgdir name="14">
-      <string name="q" value="[이 것이 날자 배 떨어진다]는 속담이 있다. 여기서 &apos;이 것&apos;이란 까마귀를 뜻한다."/>
+      <string name="q" value="有句俗语叫“이 것이 날자 배 떨어진다”，这里的“이 것”指的是乌鸦。"/>
       <int name="a" value="1"/>
       <string name="d" value="연관도 없는 두가지 일이 동시에 일어날때 쓰인다."/>
     </imgdir>
@@ -2238,9 +2238,9 @@
       <string name="d" value="수박에는 수분이 90%이상 함유되어 있다."/>
     </imgdir>
     <imgdir name="22">
-      <string name="q" value="여름을 나타내는 한자는 &apos;春&apos; 이다."/>
+      <string name="q" value="表示夏天的汉字是“春”。"/>
       <int name="a" value="0"/>
-      <string name="d" value="&apos;春&apos;은 봄을 나타내는 한자이다."/>
+      <string name="d" value="“春”是表示春天的汉字。"/>
     </imgdir>
     <imgdir name="23">
       <string name="q" value="여름은 겨울보다 밤의 길이가 길다."/>
@@ -2263,7 +2263,7 @@
       <string name="d" value="1978년까지는 여성이었다가 이후부터는 남자와 여자 이름을 번갈아 사용하였다."/>
     </imgdir>
     <imgdir name="27">
-      <string name="q" value="거북선을 만들어 왜적을 물리친 이순신 장군의 호는 &apos;충무공&apos;이다."/>
+      <string name="q" value="制造龟船击退倭寇的李舜臣将军的号是“忠武公”。"/>
       <int name="a" value="1"/>
       <string name="d" value="이순신 장군의 호는 충무공이다."/>
     </imgdir>
@@ -2293,7 +2293,7 @@
       <string name="d" value="공기를 가열하면 공기의 부피가 늘어난다. 공기의 부피는 온도에 따라 달라진다."/>
     </imgdir>
     <imgdir name="33">
-      <string name="q" value="색의 3요소 중 &apos;명도&apos;란 색이 맑고 탁한 정도를 말한다."/>
+      <string name="q" value="色彩三要素中的“明度”指的是色彩的清浊程度。"/>
       <int name="a" value="0"/>
       <string name="d" value="색의 밝고 어두운 정도를 명도라하고 맑고 탁한 정도는 채도라 한다."/>
     </imgdir>
@@ -2333,7 +2333,7 @@
       <string name="d" value="텔레토비는 KBS에서 방송된 어린이 프로이다."/>
     </imgdir>
     <imgdir name="41">
-      <string name="q" value="거리의 신호등은 대체로 빨강,주황,녹색으로 되어 있다. 이때 주황은 &apos;잠시 대기&apos;라는 신호이다."/>
+      <string name="q" value="街道上的信号灯一般由红、橙、绿组成。其中橙色表示“暂时等待”。"/>
       <int name="a" value="1"/>
       <string name="d" value="신호등의 주황색등은 잠시 대기 등을 나타내는 주의 신호이다."/>
     </imgdir>
@@ -2343,17 +2343,17 @@
       <string name="d" value="이열치열은 열은 열로써 다스린다는 뜻이다."/>
     </imgdir>
     <imgdir name="43">
-      <string name="q" value="동요 옹달샘에서 토끼가 옹달샘에 간 목적은 &apos;물을 마시러&apos;이다."/>
+      <string name="q" value="童谣《清泉》中，兔子去清泉的目的是“喝水”。"/>
       <int name="a" value="0"/>
       <string name="d" value="가사: ...세수하러 왔다가 물만먹고 가지요.. 옹달샘에 온 목적은 세수이다."/>
     </imgdir>
     <imgdir name="44">
-      <string name="q" value="애니매이션 &apos;검정고무신&apos;의 주인공 캐릭터는 &apos;이기영&apos;,&apos;이기철&apos; 형제이다."/>
+      <string name="q" value="动画《黑胶鞋》的主角是李基英、李基哲兄弟。"/>
       <int name="a" value="1"/>
       <string name="d" value="검정 고무신은 동생 이기영과 형 이기철이 주인공인 만화이다."/>
     </imgdir>
     <imgdir name="100">
-      <string name="q" value="우리나라 최초의 우체국은 &apos;우정국&apos;이다."/>
+      <string name="q" value="我国最早的邮局是“邮政局”。"/>
       <int name="a" value="1"/>
       <string name="d" value="우정국은 1884년 3월에 처음 설치된 우리나라 최초의 우체국이다."/>
     </imgdir>
@@ -2388,22 +2388,22 @@
       <string name="d" value="달라이라마는 티벳지방의 정치,종교의 실질적 지도자이기도 하다."/>
     </imgdir>
     <imgdir name="107">
-      <string name="q" value="[시나브로]란 순 우리말로 &apos;나도 모르게 조금씩&apos;이란 뜻을 가지고 있다."/>
+      <string name="q" value="“시나브로”是纯韩语词，意思是“不知不觉地一点一点”。"/>
       <int name="a" value="1"/>
       <string name="d" value="시나브로는 나도 모르게 조금씩이란 뜻을 가지고 있다."/>
     </imgdir>
     <imgdir name="108">
-      <string name="q" value="인기 그룹 &apos;신화&apos;,&apos;GOD&apos;,&apos;서울시스터즈&apos;의 인원을 모두 합하면 14명 이다."/>
+      <string name="q" value="人气组合“神话”“GOD”“首尔姐妹”的人数加起来是 14 人。"/>
       <int name="a" value="1"/>
       <string name="d" value="신화6명, GOD5명, 서울시스터즈3명 이다."/>
     </imgdir>
     <imgdir name="109">
-      <string name="q" value="우리나라의 화폐단위는 &apos;원&apos;이고 일본의 화폐단위는 &apos;엔&apos;이다. 그리고 중국의 화폐단위는 &apos;위안&apos;이다."/>
+      <string name="q" value="我国的货币单位是“元”，日本是“日元”，中国是“元”。"/>
       <int name="a" value="1"/>
-      <string name="d" value="중국의 화폐단위는 &apos;위안&apos;이다."/>
+      <string name="d" value="中国的货币单位是“元”。"/>
     </imgdir>
     <imgdir name="110">
-      <string name="q" value="서울 지하철 4호선의 &apos;오이도&apos;는 섬이다."/>
+      <string name="q" value="首尔地铁 4 号线的“乌伊岛”是一座岛。"/>
       <int name="a" value="1"/>
       <string name="d" value="오이도는 옥귀도 혹은 오끼섬이라 불리우던 섬이다."/>
     </imgdir>
@@ -2418,9 +2418,9 @@
       <string name="d" value="1896년 처음 독립신문이 창간되었다."/>
     </imgdir>
     <imgdir name="113">
-      <string name="q" value="바다에 사는 불가사리는 생긴것이 별모양을 닮았다 하여 영어로 &apos;Starfish&apos;라 부른다."/>
+      <string name="q" value="生活在海里的海星因为外形像星星，英语里称为 Starfish。"/>
       <int name="a" value="1"/>
-      <string name="d" value="Starfish는 불가사리를 의미한다."/>
+      <string name="d" value="Starfish 就是海星的意思。"/>
     </imgdir>
     <imgdir name="114">
       <string name="q" value="인삼에는 크게 백삼과 홍삼이 있는데 이는 서로 다른 종류의 인삼이 아니라 한 종류를 다르게 가공한 것이다."/>
@@ -2428,7 +2428,7 @@
       <string name="d" value="백삼과 홍삼은 같은 인삼을 다르게 가공하여 만든 것이다."/>
     </imgdir>
     <imgdir name="115">
-      <string name="q" value="현인 선생님의 &apos;신라의 달밤&apos;이란 노래에서 종소리가 나는 곳은 &apos;불국사&apos;이다."/>
+      <string name="q" value="玄仁先生的歌曲《新罗的月夜》中，钟声响起的地方是“佛国寺”。"/>
       <int name="a" value="1"/>
       <string name="d" value="가사 : 아~신라의 밤이여 불국사의 종소리 들리어온다...."/>
     </imgdir>
@@ -2518,14 +2518,14 @@
       <string name="d" value="추석의 다른 이름이 중추절이다. 3대 명절은 단오,설,추석이다."/>
     </imgdir>
     <imgdir name="133">
-      <string name="q" value="2002년 74회 아카데미 시상식에서 여우주연상을 탄 배우는 &apos;물랑루즈&apos;의 &apos;니콜키드만&apos;이다."/>
+      <string name="q" value="2002 年第 74 届奥斯卡颁奖典礼上获得最佳女主角的演员是《红磨坊》的妮可·基德曼。"/>
       <int name="a" value="0"/>
       <string name="d" value="74회 아카데미상 여우주연상은 몬스터볼의 할리베리가 수상하였다."/>
     </imgdir>
     <imgdir name="134">
-      <string name="q" value="1876년 황해도 해주에서 태어나 독립운동가로 생을 마감하신 김구 선생님의 호는 &apos;백의&apos;이다."/>
+      <string name="q" value="1876 年出生于黄海道海州、以独立运动家身份度过一生的金九先生的号是“白衣”。"/>
       <int name="a" value="0"/>
-      <string name="d" value="김구선생님의 호는 &apos;백범&apos;이다."/>
+      <string name="d" value="金九先生的号是“白凡”。"/>
     </imgdir>
     <imgdir name="135">
       <string name="q" value="우리나라 동쪽 끝에 있는 섬은 독도이다. 독도의 행정구역은 강원도이다."/>
@@ -2533,7 +2533,7 @@
       <string name="d" value="독도의 행정소재지는 경상북도이다."/>
     </imgdir>
     <imgdir name="136">
-      <string name="q" value="한국의 대표적 애니매이션중의 하나인 &apos;아기공룡 둘리&apos;는 김수정&apos; 작가님의 작품이다"/>
+      <string name="q" value="韩国代表性动画之一《小恐龙多利》是金水晶作家的作品。"/>
       <int name="a" value="1"/>
       <string name="d" value="아기공룡 둘리의 작가는 김수정님이다."/>
     </imgdir>
@@ -2548,7 +2548,7 @@
       <string name="d" value="새우의 뇌는 머리에 달려 있다."/>
     </imgdir>
     <imgdir name="139">
-      <string name="q" value="홍차의 종류중 &apos;실론티&apos;라는 것이 있다. 이때 실론은 홍차가 많이 나는 인도의 한 마을 이름이다."/>
+      <string name="q" value="红茶中有一种叫“锡兰茶”的。这里的锡兰是印度一个盛产红茶的村庄的名字。"/>
       <int name="a" value="0"/>
       <string name="d" value="실론은 스리랑카의 지명이다"/>
     </imgdir>
@@ -2563,12 +2563,12 @@
       <string name="d" value="세계최초의 핸드폰은 모토로라에서 만든 다이나텍이다"/>
     </imgdir>
     <imgdir name="142">
-      <string name="q" value="조선시대에 있던 &apos;장빙고&apos;는 관리들이 사용할 얼음을 보관하기 위한 창고이다."/>
+      <string name="q" value="朝鲜时代的“藏冰库”是保管官员所用冰块的仓库。"/>
       <int name="a" value="0"/>
       <string name="d" value="장빙고는 관리들이 사용하는 얼음을 관리하는 기관이다"/>
     </imgdir>
     <imgdir name="143">
-      <string name="q" value="조선시대에 있던 &apos;서빙고&apos;는 관리들이 사용할 얼음을 관리하기 위한 기관이다."/>
+      <string name="q" value="朝鲜时代的“西冰库”是管理官员所用冰块的机构。"/>
       <int name="a" value="0"/>
       <string name="d" value="서빙고는 얼음을 보관하는 창고이다"/>
     </imgdir>
@@ -2628,7 +2628,7 @@
       <string name="d" value="추운날씨로 혈관이 수축되어 압력이 높아지기 때문."/>
     </imgdir>
     <imgdir name="155">
-      <string name="q" value="미국의 대표적 주가지수는 &apos;다우존스지수&apos;이다."/>
+      <string name="q" value="美国的代表性股价指数是“道琼斯指数”。"/>
       <int name="a" value="1"/>
       <string name="d" value="다우존스사에서 매일 발표하는 4종류의 주가 평균을 구해 공표한다"/>
     </imgdir>
@@ -2658,12 +2658,12 @@
       <string name="d" value="어린이날은 처음 만들어질 당시 5월 1일이었다."/>
     </imgdir>
     <imgdir name="161">
-      <string name="q" value="인쇄술이 발명된 이후 최초로 인쇄되어 나온 신문은 독일의 &apos;플루크블라트&apos;이다."/>
+      <string name="q" value="印刷术发明后最早印刷出版的报纸是德国的《弗卢克布拉特》。"/>
       <int name="a" value="1"/>
       <string name="d" value="독일신문 플루크블라트가 최초의 인쇄된 신문이다."/>
     </imgdir>
     <imgdir name="162">
-      <string name="q" value="우리나라 최초의 여성 신문 기자는 고 &apos;최은희&apos;여사이다."/>
+      <string name="q" value="我国最早的女新闻记者是已故的崔恩熙女士。"/>
       <int name="a" value="1"/>
       <string name="d" value="1922년 조선일보에 입사한 고 최은희 여사가 우리나라 최초의 여성기자이다."/>
     </imgdir>
@@ -2678,27 +2678,27 @@
       <string name="d" value="코알라는 새끼가 잘못하였을 경우 엉덩이를 때린다."/>
     </imgdir>
     <imgdir name="165">
-      <string name="q" value="주기율표를 보면 여러가지 원소기호들이 나온다. 이때 안티몬의 원소기호는 &apos;Sb&apos;이다."/>
+      <string name="q" value="周期表上有各种元素符号。锑的元素符号是“Sb”。"/>
       <int name="a" value="1"/>
       <string name="d" value="Sb는 준금속으로 5주기 원소에 속한다. 맞추신 분은 정말 대단함. ^^;"/>
     </imgdir>
     <imgdir name="166">
-      <string name="q" value="독일의 베게너가 주장한 대륙이동설에서 하나의 큰 대륙을 나타내는 말은 &apos;판게아&apos;이다."/>
+      <string name="q" value="德国魏格纳提出的大陆漂移说中，表示一个巨大大陆的词是“泛大陆”。"/>
       <int name="a" value="1"/>
       <string name="d" value="판게아란 하나의 커다란 대륙을 의미한다."/>
     </imgdir>
     <imgdir name="167">
-      <string name="q" value="세계 최초의 컴퓨터는 미국 펜실베니아 대학에서 만든 애니악(Eniac)이다."/>
+      <string name="q" value="世界最早的计算机是美国宾夕法尼亚大学制造的埃尼阿克（Eniac）。"/>
       <int name="a" value="1"/>
       <string name="d" value="애니악은 1946년에 최초로 만들어진 컴퓨터이다."/>
     </imgdir>
     <imgdir name="168">
-      <string name="q" value="도투락은 순 우리말로 그 뜻은 &apos;색동댕기&apos;이다."/>
+      <string name="q" value="“도투락”是纯韩语词汇，意思是“彩色发带”。"/>
       <int name="a" value="1"/>
       <string name="d" value="도투락은 순 우리말로 색동댕기를 뜻한다."/>
     </imgdir>
     <imgdir name="169">
-      <string name="q" value="애니매이션이란 살아있다라는 의미의 아니마(Anima/라틴어)에 어원을 두고있다."/>
+      <string name="q" value="动画（Animation）一词源自拉丁语 anima，意为“有生命”。"/>
       <int name="a" value="1"/>
       <string name="d" value="각각의 그림들을 연속적으로 보여주어 움직이는 것처럼 느끼게 한다."/>
     </imgdir>
@@ -2733,9 +2733,9 @@
       <string name="d" value="장마전선을 형성하는 기단은 오호츠크해 기단과 북태평양 기단이다."/>
     </imgdir>
     <imgdir name="176">
-      <string name="q" value="여름에 해당하는 절기는 &apos;입하,소만,백로,하지,소서,대서&apos;이다."/>
+      <string name="q" value="属于夏季的节气是“立夏、小满、白露、夏至、小暑、大暑”。"/>
       <int name="a" value="0"/>
-      <string name="d" value="&apos;백로&apos;는 가을에 해당하는 절기이다."/>
+      <string name="d" value="“白露”是属于秋季的节气。"/>
     </imgdir>
     <imgdir name="177">
       <string name="q" value="조선의 6대 왕은 &apos;태조(太租)&apos;이다."/>
@@ -2753,12 +2753,12 @@
       <string name="d" value="최초의 통상조약은 강화도조약으로 일본에 의해 강제로 맺어졌다."/>
     </imgdir>
     <imgdir name="180">
-      <string name="q" value="조선시대 풍속화의 대가인 단원 김홍도 선생의 유명한 작품들로는 &apos;오륜행실도&apos;, &apos;인왕재색도&apos;등이 있다."/>
+      <string name="q" value="朝鲜时代风俗画大师檀园金弘道的著名作品有《五伦行实图》《仁王霁色图》等。"/>
       <int name="a" value="0"/>
       <string name="d" value="인왕재색도는 정선의 작품이다."/>
     </imgdir>
     <imgdir name="181">
-      <string name="q" value="조선시대의 20번째 왕은 &apos;숙종&apos;이다."/>
+      <string name="q" value="朝鲜时代的第 20 代国王是“肃宗”。"/>
       <int name="a" value="0"/>
       <string name="d" value="조선시대 20번째 왕은 경종이다."/>
     </imgdir>
@@ -2768,7 +2768,7 @@
       <string name="d" value="옆면은 삼각형이고 바닥은 사각형이다."/>
     </imgdir>
     <imgdir name="183">
-      <string name="q" value="공룡의 이름들을 보면 사우루스(sauros)라는 말이 많이 붙는데 사우르스란 라틴어로 &apos;공포&apos;,&apos;무서움&apos;이란 의미이다."/>
+      <string name="q" value="恐龙的名字中常带有 sauros 一词，sauros 在拉丁语中是“恐惧”“可怕”的意思。"/>
       <int name="a" value="0"/>
       <string name="d" value="사우르스란 라틴어로 큰 도마뱀을 뜻한다."/>
     </imgdir>

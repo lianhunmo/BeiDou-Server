@@ -41,7 +41,7 @@ function start() {
         "使用刺激剂制作战士武器", "使用刺激剂制作弓箭手武器", "使用刺激剂制作魔法师武器", "使用刺激剂制作盗贼武器", "使用刺激剂制作海盗武器"];
 
     if (cm.isQuestStarted(7301) || cm.isQuestStarted(7303)) {
-        options.push("Make #t4001078#");
+        options.push("制作 #t4001078#");
     }
 
     for (var i = 0; i < options.length; i++) {

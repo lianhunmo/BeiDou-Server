@@ -18,7 +18,7 @@
     along with this program.  If not, see <http://www.gnu.org/licenses/>.
 */
 /* Coco
-        Refining NPC: 
+        Refining NPC：
 	* Chaos scroll SYNTHETIZER (rofl)
         * 
         * @author RonanLana (ronancpl)

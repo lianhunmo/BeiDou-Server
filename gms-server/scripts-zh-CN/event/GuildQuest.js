@@ -72,7 +72,7 @@ function setEventRequirements() {
         reqStr += minLevel;
     }
 
-    reqStr += "\r\n    All members of the same guild";
+    reqStr += "\r\n    所有成员须来自同一公会";
 
     reqStr += "\r\n   时间限制: ";
     reqStr += eventTime + " 分钟";
@@ -253,7 +253,7 @@ function changedMap(eim, player, mapid) {
 
 function afterChangedMap(eim, player, mapid) {
     if (mapid == 990000100) {
-        var texttt = "So, here is the brief. You guys should be warned that, once out on the fortress outskirts, anyone that would not be equipping the #b#t1032033##k will die instantly due to the deteriorated state of the air around there. That being said, once your team moves out, make sure to #bhit the glowing rocks#k in that region and #bequip the dropped item#k before advancing stages. That will protect you thoroughly from the air sickness. Good luck!";
+        var texttt = "那么，这是任务简报。你们要注意：一旦走出要塞外围，任何没有装备 #b#t1032033##k 的人都会因那里空气恶化而当场死亡。话虽如此，队伍出发后，请务必#b敲击那片区域的发光岩石#k，并在推进关卡前#b装备掉落的物品#k。这样就能完全保护你们免受空气病的侵害。祝你们好运！";
         player.getAbstractPlayerInteraction().npcTalk(9040000, texttt);
     }
 }

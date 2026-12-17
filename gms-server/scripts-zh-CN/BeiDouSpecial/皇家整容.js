@@ -56,9 +56,9 @@ function action(mode, type, selection) {
                 if(cm.getMeso() >= price) {
                     cm.gainMeso(-price);
                     cm.gainItem(5152001, 1);
-                    cm.sendOk("Enjoy!");
+                    cm.sendOk("好好享受吧！");
                 } else
-                    cm.sendOk("You don't have enough mesos to buy a coupon!");
+                    cm.sendOk(""你没有足够的金币购买优惠券！"");
                 cm.dispose();
             } else if (selection == 2) {
                 facenew = Array();

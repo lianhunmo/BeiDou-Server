@@ -22,7 +22,7 @@
 /* Fiona
         Phantom Forest - Dead Man's Gorge (610010004)
         
-        Refining NPC: 
+        Refining NPC：
         * Raven Claw items
         * Raven Claw upgrades
         

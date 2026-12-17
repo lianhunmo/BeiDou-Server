@@ -19,7 +19,7 @@
 */
 
 /*
-Vs Pink Bean - Clear stage portal
+Vs 粉红宝贝 - Clear stage portal
 @author Ronan
 */
 

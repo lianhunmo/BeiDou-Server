@@ -66,14 +66,14 @@ function action(mode, type, selection) {
                 cm.dispose();
                 return;
             }
-            var outStr = "Hello, I am the Vote Point exchanger for #rMapleSolaxia#k!\r\n";
-            outStr += "You currently have #r#c" + itemToUse + "##k #t" + itemToUse + "# and #r" + vp + "#k Vote Points.#b\r\n\r\n";
-            outStr += "#L0#I would like to exchange my vote points for Maple Leaves#l\r\n";
-            outStr += "#L1#I would like to exchange 1 #t" + itemToUse + "# for " + nxAmount + " NX Cash#l\r\n";
-            outStr += "#L2#I would like to exchange 1 #t" + itemToUse + "# for " + chairAmount + " Random Chair" + (chairAmount > 1 ? "s" : "") + "#l\r\n";
-            outStr += "#L3#I would like to exchange 1 #t" + itemToUse + "# for " + weaponAmount + " Maple Weapons#l\r\n";
-            outStr += "#L4#I would like to exchange 1 #t" + itemToUse + "# for " + buffAmount + " #t" + buff1ID + "#s and " + buffAmount + " #t" + buff2ID + "#s#l\r\n";
-            outStr += "#L5#I would like to exchange 1 #t" + itemToUse + "# for a " + hiredMerchantLength + " Day Hired Merchant#l\r\n";
+            var outStr = "你好，我是 #rMapleSolaxia#k 的投票点数兑换员！\r\n";
+            outStr += "你目前拥有 #r#c" + itemToUse + "##k 个 #t" + itemToUse + "#，以及 #r" + vp + "#k 点投票点数。#b\r\n\r\n";
+            outStr += "#L0#我想用投票点数兑换枫叶#l\r\n";
+            outStr += "#L1#我想用 1 个 #t" + itemToUse + "# 兑换 " + nxAmount + " NX 现金#l\r\n";
+            outStr += "#L2#我想用 1 个 #t" + itemToUse + "# 兑换 " + chairAmount + "随机椅子" + (chairAmount > 1 ? "s" : "") + "#l\r\n";
+            outStr += "#L3#我想用 1 个 #t" + itemToUse + "# 兑换 " + weaponAmount + " 枫叶武器#l\r\n";
+            outStr += "#L4#我想用 1 个 #t" + itemToUse + "# 兑换 " + buffAmount + " #t" + buff1ID + "#s and " + buffAmount + " #t" + buff2ID + "#s#l\r\n";
+            outStr += "#L5#我想用 1 个 #t" + itemToUse + "# 兑换 " + hiredMerchantLength + " 天的雇佣商人#l\r\n";
             cm.sendSimple(outStr);
         } else if (status == 1) {
             choice = selection;
@@ -140,7 +140,7 @@ function action(mode, type, selection) {
 
                 cm.getPlayer().getCashShop().gainCash(1, nxAmount);
                 const PacketCreator = Java.type('org.gms.util.PacketCreator');
-                cm.getPlayer().sendPacket(PacketCreator.earnTitleMessage("You have earned " + nxAmount + " NX"));
+                cm.getPlayer().sendPacket(PacketCreator.earnTitleMessage("你获得了 " + nxAmount + " NX"));
                 cm.logLeaf(nxAmount + " NX");
                 cm.dispose();
             } else if (choice == 2) {
@@ -159,7 +159,7 @@ function action(mode, type, selection) {
                         cm.gainItem(itemToUse, -1);
                     }
 
-                    cm.logLeaf("Chair ID: " + chairStr);
+                    cm.logLeaf("椅子 ID：" + chairStr);
                     cm.dispose();
                 } else {
                     cm.sendOk("请确保您有足够的空间来存放物品！");
@@ -190,7 +190,7 @@ function action(mode, type, selection) {
                     cm.gainItem(buff1ID, buffAmount, true);
                     cm.gainItem(buff2ID, buffAmount, true);
                     cm.gainItem(itemToUse, -1);
-                    cm.logLeaf(buffAmount + " cheeses and apples");
+                    cm.logLeaf(buffAmount + "奶酪和苹果");
                     cm.dispose();
                 } else {
                     cm.sendOk("请确保您有足够的空间来存放物品！");
@@ -206,7 +206,7 @@ function action(mode, type, selection) {
                             cm.gainItem(itemToUse, -1);
                         }
 
-                        cm.logLeaf(hiredMerchantLength + " day hired merchant");
+                        cm.logLeaf(hiredMerchantLength + " 天雇佣商人");
                         cm.dispose();
                     } else {
                         cm.sendOk("请确保你有足够的空间来存放这些物品！");

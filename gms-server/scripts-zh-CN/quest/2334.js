@@ -1,6 +1,6 @@
 /*
 	QUEST: 公主的身份
-	NPC: 维奥莉塔
+	NPC：维奥莉塔
 */
 
 var status = -1;

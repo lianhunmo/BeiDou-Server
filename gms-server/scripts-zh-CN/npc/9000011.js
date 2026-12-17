@@ -59,9 +59,9 @@ function action(mode, type, selection) {
                 }
                 cm.dispose();
             } else if (selection == 3) {
-                var selStr = "Which Certificate of straight Win do you wish to exchange?";
+                var selStr = "你想兑换哪一种连胜证明？";
                 for (var i = 0; i < quantities.length; i++) {
-                    selStr += "\r\n#b#L" + i + "##t" + (4031332 + i) + "# Exchange(" + quantities[i] + ")#l";
+                    selStr += "\r\n#b#L" + i + "##t" + (4031332 + i) + "# 兑换（" + quantities[i] + ")#l";
                 }
                 cm.sendSimple(selStr);
                 status = 9;

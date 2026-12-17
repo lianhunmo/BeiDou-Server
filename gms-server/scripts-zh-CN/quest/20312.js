@@ -22,7 +22,7 @@
 /* Author: 		ThreeStep
 	NPC Name: 		Oz (1101004)
 	Description: 	Blaze Wizard 3rd job advancement
-	Quest: 			Shinsoo's Teardrop
+	任务：			Shinsoo's Teardrop
 */
 /*
     Author:         Magical-H

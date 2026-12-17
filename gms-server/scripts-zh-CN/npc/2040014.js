@@ -24,7 +24,7 @@
 /* Chico
 	Lidibrium : Ludibrium Village (2040014)
 	
-	Refining NPC: 
+	Refining NPC：
 	* Omok sets - Set 2
 	* Match of cards
 */
@@ -45,7 +45,7 @@ var costSet = [10000, 25000, 25000, 25000, 25000, 25000, 25000];
 
 function start() {
     cm.getPlayer().setCS(true);
-    var selStr = "Hey there! My name is #p2040014#, and I am a specialist in mini-games. What kind of mini-game you want me to make? #b"
+    var selStr = ""你好！我叫 #p2040014#，是迷你游戏专家。你想让我制作哪种迷你游戏？#b""
     var options = ["#i4080100# #t4080100#", "#i4080006# #t4080006#", "#i4080007# #t4080007#", "#i4080008# #t4080008#", "#i4080009# #t4080009#", "#i4080010# #t4080010#", "#i4080011# #t4080011#"];
     for (var i = 0; i < options.length; i++) {
         selStr += "\r\n#L" + i + "# " + options[i] + "#l";
@@ -68,13 +68,13 @@ function action(mode, type, selection) {
         cost = costSet[selectedItem];
         qty = 1;
 
-        var prompt = "So we are going for ";
+        var prompt = ""那么我们要做 "";
         if (qty == 1) {
             prompt += "a #t" + item + "#";
         } else {
             prompt += qty + " #t" + item + "#";
         }
-        prompt += ", right? In that case, I'm going to need specific items from you in order to make it. Make sure you have room in your inventory, though!#b";
+        prompt += ""，对吧？那样的话，我需要你提供一些特定材料。请确保你的物品栏有空位！#b"";
         if (mats instanceof Array) {
             for (var i = 0; i < mats.length; i++) {
                 prompt += "\r\n#i" + mats[i] + "# " + (matQty[i] * qty) + " #t" + mats[i] + "#";

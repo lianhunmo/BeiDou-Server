@@ -53,11 +53,11 @@ function action(mode, type, selection) {
             status = 0;
         }
         if (status == 0) {
-            var prompt = "\r\n#b#L0# What's Sharenian?#l\r\n#b#L1# #t4001024#? What's that?#l\r\n#b#L2# Guild Quest?#l\r\n#b#L3# No, I'm fine now.#l";
+            var prompt = "\r\n#b#L0# 沙雷尼安是什么？#l\r\n#b#L1# #t4001024#？那是什么？#l\r\n#b#L2# 公会任务？#l\r\n#b#L3# 不用了，我现在很好。#l";
             if (selectedOption == -1) {
-                prompt = "We, the Union of Guilds, have been trying to decipher 'Emerald Tablet,' a treasured old relic, for a long time. As a result, we have found out that Sharenian, the mysterious country from the past, lay asleep here. We also found out that clues of #t4001024#, a legendary, mythical jewelry, may be here at the remains of Sharenian. This is why the Union of Guilds have opened Guild Quest to ultimately find #t4001024#." + prompt;
+                prompt = "我们公会联盟长久以来一直在努力解读“翡翠石板”这件珍贵的古老遗物。结果我们发现，过去的那个神秘国度沙雷尼安就沉睡于此。我们还发现，#t4001024#——一件传说中的神话珠宝——的线索可能就在沙雷尼安的遗迹中。正因如此，公会联盟才开启了公会任务，以最终找到 #t4001024#。" + prompt;
             } else {
-                prompt = "Do you have any other questions?" + prompt;
+                prompt = "你还有其他问题吗？" + prompt;
             }
             cm.sendSimple(prompt);
         } else if (status == 1) {

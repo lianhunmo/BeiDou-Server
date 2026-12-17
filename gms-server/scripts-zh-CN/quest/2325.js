@@ -1,6 +1,6 @@
 /*
 QUEST: Jame's Whereabouts (1)
-NPC: James
+NPC：James
  */
 
 var status = -1;

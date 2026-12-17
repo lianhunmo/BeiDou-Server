@@ -17,7 +17,7 @@
     You should have received a copy of the GNU Affero General Public License
     along with this program.  If not, see <http://www.gnu.org/licenses/>.
 */
-/* NPC: MapleTV / Larry
+/* NPC：MapleTV / Larry
 	
 	Exchanger NPC:
 	* Scroll generator
@@ -74,9 +74,9 @@ function action(mode, type, selection) {
             //print("Book: " + sgBookBuckets + " Item: " + sgItemBuckets);
 
             if (sgItemBuckets > 0.0) {
-                sendStr = "With the items you have currently placed, you have #r" + sgBuckets + "#k buckets (#r" + (sgItemBuckets < 1.0 ? sgItemBuckets.toFixed(2) : Math.floor(sgItemBuckets)) + "#k supply buckets) for claiming a prize. Place supplies:";
+                sendStr = "以你目前放置的道具，你拥有 #r" + sgBuckets + "#k 个桶（#r" + (sgItemBuckets < 1.0 ? sgItemBuckets.toFixed(2) : Math.floor(sgItemBuckets)) + "#k 个供给桶）来领取奖励。放置供给物：";
             } else {
-                sendStr = "You have placed no supplies yet. Place supplies:";
+                sendStr = "你还没有放置任何供给物。请放置供给物：";
             }
 
             var listStr = "";
@@ -95,7 +95,7 @@ function action(mode, type, selection) {
             }
             listStr += "#l\r\n";
 
-            cm.sendSimple(sendStr + "\r\n\r\n" + listStr + "#r#L" + (sgItems.length + 2) + "#Retrieve a prize!#l#k\r\n");
+            cm.sendSimple(sendStr + "\r\n\r\n" + listStr + "#r#L" + (sgItems.length + 2) + "#领取奖励！#l#k\r\n");
         } else if (status == 2) {
             if (selection == (sgItems.length + 2)) {
                 if (sgItemBuckets < 1.0) {
@@ -116,9 +116,9 @@ function action(mode, type, selection) {
 
                 curItemSel = selection;
                 if (curItemQty > 0) {
-                    cm.sendGetText("How many " + tickSel + " do you want to provide? (#r" + curItemQty + "#k available)#k");
+                    cm.sendGetText("你想提供多少个 " + tickSel + "？（#r" + curItemQty + "#k 可用）#k");
                 } else {
-                    cm.sendPrev("You have got #rnone#k " + tickSel + " to provide for Scroll Generation. Click '#rBack#k' to return to the main interface.");
+                    cm.sendPrev("你目前没有 #rnone#k" + tickSel + "可用于制作卷轴。点击“#r返回#k”回到主界面。");
                 }
             }
         } else if (status == 3) {
@@ -131,7 +131,7 @@ function action(mode, type, selection) {
                 }
 
                 if (placedQty > curItemQty) {
-                    cm.sendPrev("You cannot insert the given amount of #r" + (curItemSel < sgItems.length ? "#t" + sgItems[curItemSel] + "#" : "mesos") + "#k (#r" + curItemQty + "#k available). Click '#rBack#k' to return to the main interface.");
+                    cm.sendPrev("You cannot insert the given amount of #r" + (curItemSel < sgItems.length ? "#t" + sgItems[curItemSel] + "#" : "mesos") + "#k (#r" + curItemQty + "#k 可用）。点击“#r返回#k”回到主界面。");
                 } else {
                     if (curItemSel < sgItems.length) {
                         sgApplyItem(curItemSel, placedQty);
@@ -139,7 +139,7 @@ function action(mode, type, selection) {
                         sgApplyMeso(placedQty);
                     }
 
-                    cm.sendPrev("Operation succeeded. Click '#rBack#k' to return to the main interface.");
+                    cm.sendPrev("操作成功。点击“#r返回#k”回到主界面。");
                 }
             } catch (err) {
                 cm.sendPrev("You must enter a positive number of supplies to insert. Click '#rBack#k' to return to the main interface.");

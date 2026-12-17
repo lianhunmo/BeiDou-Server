@@ -9,9 +9,9 @@ function start() {
     if (parseInt(cm.getJobId() / 100) == jobType && cm.canSpawnPlayerNpc(GameConstants.getHallOfFameMapid(cm.getJob()))) {
         spawnPnpc = true;
 
-        var sendStr = "You have walked a long way to reach the power, wisdom and courage you hold today, haven't you? What do you say about having right now #ra NPC on the Hall of Fame holding the current image of your character#k? Do you like it?";
+        var sendStr = "你一路走来，历经磨砺，才拥有了今日的力量、智慧与勇气，不是吗？要不要现在就在#r名人堂#k里立起一座#r展现你当前形象#k的NPC雕像？你觉得如何？";
         if (spawnPnpcFee > 0) {
-            sendStr += " I can do it for you, for the fee of #b " + cm.numberWithCommas(spawnPnpcFee) + " mesos.#k";
+            sendStr += "" 我可以为你办理，费用为 #b "" + cm.numberWithCommas(spawnPnpcFee) + "" 金币。#k"";
         }
 
         cm.sendYesNo(sendStr);

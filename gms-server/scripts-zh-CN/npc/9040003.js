@@ -56,7 +56,7 @@ function action(mode, type, selection) {
         var eim = cm.getPlayer().getEventInstance();
 
         if (eim.getProperty("stage4clear") != null && eim.getProperty("stage4clear") === "true") {
-"After what I thought would be an immortal sleep, I have finally found someone that will save Sharenian. I can truly rest in peace now."
+"在我以为将是永眠的沉睡之后，我终于找到了能拯救沙雷尼安的人。现在我终于可以安息了。"
             cm.dispose();
             return;
         }

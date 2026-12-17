@@ -25,9 +25,9 @@ function start(mode, type, selection) {
     if (status == 0) {
 	qm.sendAcceptDecline("#v1142030# #e#b#z1142030##k\n\r\n\r - 限时: 1 小时\n\r - 为这个村子捐赠最多....#n想要试试能不能获得这枚勋章吗?");
     } else if (status == 1) {
-	qm.sendNext("当前排名 \n\r\n\r1. #bMintLovePep#k : ???,???,??? 金币\n\r2. #bKelviinXD#k : 68,000,000 金币\n\r3. #bxBabyRence#k : 49,999,999 金币\n\r4. #bXxTrIStaArxx#k : 29,999,999 金币n\n\r5. #bxBabyRence#k : 14,000,000 金币\n\r\n\rUnderstand that we cannot divulge the exact number donated by the current King of Donation. \n\rAlso remember that all records will be reset every first of the month...");
+	qm.sendNext("当前排名 \n\r\n\r1. #bMintLovePep#k : ???,???,??? 金币\n\r2. #bKelviinXD#k : 68,000,000 金币\n\r3. #bxBabyRence#k : 49,999,999 金币\n\r4. #bXxTrIStaArxx#k : 29,999,999 金币n\n\r5. #bxBabyRence#k : 14,000,000 金币\n\r\n\r请注意，我们无法透露当前捐款之王的确切捐款数额。 \n\r另外请记住，所有记录会在每月 1 日重置……");
     } else if (status == 2) {
-	qm.sendNextPrev("Best of luck to you. There's no real set date for this, so if you feel like you qualify for this, then feel free to come see me so I can determine whether you qualify for it. And remember that you will not be able to challenge other Titles unless you either forfeit this challenge or complete it...");
+	qm.sendNextPrev("祝你好运。这个并没有固定的日期，所以如果你觉得自己有资格，就随时来找我，我来判断你是否有资格。请记住，除非你放弃或完成这项挑战，否则你无法挑战其他称号……");
 	qm.dispose();
     }
 }

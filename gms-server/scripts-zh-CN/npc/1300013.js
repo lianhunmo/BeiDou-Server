@@ -1,5 +1,5 @@
 /*
-	NPC: Blocked Entrance (portal?)
+	NPC：Blocked Entrance (portal?)
 	MAP: Mushroom Castle - East Castle Tower (106021400)
 */
 

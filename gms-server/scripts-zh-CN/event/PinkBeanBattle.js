@@ -20,7 +20,7 @@
 
 /**
  * @author: Ronan
- * @event: Pink Bean Battle
+ * @event: 粉红宝贝 Battle
  */
 
 var isPq = true;

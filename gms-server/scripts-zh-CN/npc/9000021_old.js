@@ -5,7 +5,7 @@
  */
 
 var status = -1;
-var ask = "Oh, I see you've grown stronger! Do you wish to job advance?";
+var ask = "哦，我看你变强了！你想转职吗？";
 var job;
 var koc = [];
 
@@ -29,7 +29,7 @@ function action(m, t, s) {
                 for (var i = 1; i < 6; i++) {
                     koc.push(cm.getJobId() + 100 * i);
                 }
-                var list = "What class of Cygnus Knight do you wish to advance to?";
+                var list = "你想转职为哪种女皇骑士团的骑士？";
                 for (var k = 0; k < koc.length; k++) {
                     list += "\r\n#L" + k + "#" + cm.getJobName(koc[k]) + "#l";
                 }

@@ -2701,34 +2701,34 @@
         <string name="name" value="蓝蘑菇王"/>
     </imgdir>
     <imgdir name="9400209">
-        <string name="name" value="Minor Zombie(JP)"/>
+        <string name="name" value="小僵尸(JP)"/>
     </imgdir>
     <imgdir name="9400210">
-        <string name="name" value="Coolie Zombie(JP)"/>
+        <string name="name" value="苦力僵尸(JP)"/>
     </imgdir>
     <imgdir name="9400211">
-        <string name="name" value="Dark Stone Golem(JP)"/>
+        <string name="name" value="黑暗石头人(JP)"/>
     </imgdir>
     <imgdir name="9400212">
-        <string name="name" value="Stone Golem(JP)"/>
+        <string name="name" value="石头人(JP)"/>
     </imgdir>
     <imgdir name="9400213">
-        <string name="name" value="Dark Jr. Yeti(JP)"/>
+        <string name="name" value="黑暗小雪人(JP)"/>
     </imgdir>
     <imgdir name="9400214">
-        <string name="name" value="Master Chronos(JP)"/>
+        <string name="name" value="克罗诺斯大师(JP)"/>
     </imgdir>
     <imgdir name="9400215">
-        <string name="name" value="Ultra Gray(JP)"/>
+        <string name="name" value="究极灰狼(JP)"/>
     </imgdir>
     <imgdir name="9400216">
-        <string name="name" value="Zeta Gray(JP)"/>
+        <string name="name" value="泽塔灰狼(JP)"/>
     </imgdir>
     <imgdir name="9400217">
-        <string name="name" value="Flyeye(JP)"/>
+        <string name="name" value="苍蝇眼(JP)"/>
     </imgdir>
     <imgdir name="9400218">
-        <string name="name" value="Tauromacis(JP)"/>
+        <string name="name" value="陶洛马西斯(JP)"/>
     </imgdir>
     <imgdir name="9400238">
         <string name="name" value="打鼓兔子"/>
@@ -3268,7 +3268,7 @@
         <string name="name" value="盖福克斯"/>
     </imgdir>
     <imgdir name="9400749">
-        <string name="name" value="Red Eggy Popp"/>
+        <string name="name" value="红色蛋波普"/>
     </imgdir>
     <imgdir name="9409000">
         <string name="name" value="小白雪鬼"/>
@@ -4048,7 +4048,7 @@
         <string name="name" value="未死"/>
     </imgdir>
     <imgdir name="9501015">
-        <string name="name" value="BOSS"/>
+        <string name="name" value="首领"/>
     </imgdir>
     <imgdir name="9501016">
         <string name="name" value="妖怪书测试"/>

@@ -20,5 +20,5 @@
     along with this program.  If not, see <http://www.gnu.org/licenses/>.
 */
 function act() {
-    rm.weakenAreaBoss(6090003, "The grieving Scholar Ghost has been slightly appeased. You may be able to defeat the Scholar Ghost.");
+    rm.weakenAreaBoss(6090003, "悲痛的学者幽灵稍稍平息了。你或许能击败学者幽灵了。");
 }

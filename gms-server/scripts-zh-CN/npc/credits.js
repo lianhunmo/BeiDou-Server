@@ -91,7 +91,7 @@ function writeServerStaff_MoopleDEV() {
 }
 
 function writeServerStaff_BubblesDEV() {
-    addPerson("David!", "开发者");
+    addPerson("大卫！", "开发者");
     addPerson("Moogra", "开发者");
     addPerson("XxOsirisxX", "贡献者");
     addPerson("MrMysterious", "贡献者");
@@ -100,7 +100,7 @@ function writeServerStaff_BubblesDEV() {
 }
 
 function writeServerStaff_MetroMS() {
-    addPerson("David!", "开发者");
+    addPerson("大卫！", "开发者");
     addPerson("XxOsirisxX", "贡献者");
     addPerson("Generic", "贡献者");
 

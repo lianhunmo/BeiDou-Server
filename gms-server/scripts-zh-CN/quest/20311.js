@@ -22,7 +22,7 @@
 /* Author: 		ThreeStep
 	NPC Name: 		Mihile (1101003)
 	Description: 	Dawn Warrior 3rd job advancement
-	Quest: 			Shinsoo's Teardrop
+	任务：			Shinsoo's Teardrop
 */
 /*
     Author:         Magical-H

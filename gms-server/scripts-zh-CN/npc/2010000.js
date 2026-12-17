@@ -214,7 +214,7 @@ function action(mode, type, selection) {
 }
 
 function makeChoices(a) {
-    var result = "Ok! First you need to choose the item that you'll trade with. The better the item, the more likely the chance that I'll give you something much nicer in return.\r\n";
+    var result = "好！首先你需要选择要交换的道具。道具越好，我回赠你更好东西的可能性就越大。\r\n";
     for (var x = 0; x < a.length; x++) {
         result += " #L" + x + "##v" + a[x] + "#  #t" + a[x] + "##l\r\n";
     }

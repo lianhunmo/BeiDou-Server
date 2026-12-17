@@ -20,9 +20,9 @@
     along with this program.  If not, see <http://www.gnu.org/licenses/>.
 */
 /* Francois
-	Victoria Island: Ellinia (101000000)
+	维多利亚岛: Ellinia (101000000)
 	
-	Refining NPC: (magicians)
+	Refining NPC：(magicians)
 	* Gloves
 	* Glove Upgrades
 	* Hats

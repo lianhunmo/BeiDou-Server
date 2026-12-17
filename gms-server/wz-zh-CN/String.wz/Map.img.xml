@@ -2901,8 +2901,8 @@
         <imgdir name="200000000">
             <string name="streetName" value="神秘岛"/>
             <string name="mapName" value="天空之城"/>
-            <string name="help0" value="#e[To Enter the Event]#n\n\n  If there&apos;s a notice posted in #b#ein blue#n#k saying that we&apos;re accepting participants for an event, click on #e[Martin]#n and choose #e[Yeah, let&apos;s go!]#n to enter.\n  If you have already clicked on [Martin] when the event starts, then just click on [Yeah, let&apos;s go!] to enter.\n\n  Please read the event notice before entering.\n  Once the event starts, participants will be accepted as #efirst come, first serve#n until the event is full.\n\n#eYou can&apos;t enter an event more than once within 24 hours.#n\n\n  You won&apos;t be able to enter the event if you don&apos;t have any free slots available on your etc. inventory to receive an &apos;Event Trophy,&apos; so make sure to leave a slot available.\n If you already have a #bSecret Scroll#k, please discard it before entering the event..\n\n#r  If you change channels or enter the #bCash Shop#k during the event, you&apos;ll automatically be disqualified from the event."/>
-            <string name="help1" value="#e[ Monster Attack ]#n\n\n#e#rA BIG MONSTER ALERT!!!#k#n\n\n A force of evil that had been sealed up for ages have recently been let loose, and the evil monsters that have soaked up the force are planning to attack any town of their choice! This is when we all need to gather up and unite as one in defeating the monsters that may endanger the lives of mnay in the area. \nThese monsters are controlled by the force of evil, and are all very powerful.\n\nThe #e#bForce of Evil#k#n that can be collected by defeating all the monsters attacking the village should be taken to the #e#bMaple Administrator#k#n.\nAfter sealing up the monstrous force through spells, the #e#bforce of evil#k#n can then be taken to #e#bNPC The Rememberer#k#n.\nAlright, now please head over to the town where the monsters have attacked, and please save the town from getting totally demolished by these evil monsters!"/>
+            <string name="help0" value="#e[进入活动]#n\n\n  如果 #b#e蓝色#n#k 的公告中写着正在接受活动参加者，请点击 #e[马丁]#n 并选择 #e[好，出发！]#n 进入。\n  如果活动开始时你已经点击过[马丁]，那么直接点击[好，出发！]即可进入。\n\n  进入前请先阅读活动公告。\n  活动开始后，参加者将按 #e先到先得#n 的顺序受理，直到活动人数满员。\n\n#e24 小时内同一活动只能参加一次。#n\n\n  如果你的其他栏背包没有空位领取“活动奖杯”，你将无法进入活动，所以请务必留出一个空位。\n 如果你已经持有 #b秘密卷轴#k，请在进入活动前将其丢弃。\n\n#r  如果你在活动期间更换频道或进入 #b商城#k，将自动被取消活动资格。"/>
+            <string name="help1" value="#e[ 怪物袭击 ]#n\n\n#e#r大型怪物警报！！！#k#n\n\n 被封印了漫长岁月的邪恶力量最近重现世间，吸收了这股力量的邪恶怪物们正计划袭击它们选中的城镇！现在正是我们团结一致、共同击败那些可能危及此地众人性命的怪物的时候。 \n这些怪物受邪恶力量操控，全都非常强大。\n\n击败所有袭击村庄的怪物后收集到的 #e#b邪恶之力#k#n 应交给 #e#b冒险岛管理员#k#n。\n用咒语封印怪物之力后，便可把 #e#b邪恶之力#k#n 交给 #e#bNPC 回忆者#k#n。\n好了，现在请前往遭受怪物袭击的城镇，把城镇从这些邪恶怪物的彻底破坏中拯救出来吧！"/>
             <string name="mapDesc" value="冰峰雪域上面建立的妖精们的城市。可以\n在此乘坐飞往神秘岛各个地方的飞艇。"/>
         </imgdir>
         <imgdir name="200000001">
@@ -3485,8 +3485,8 @@
         <imgdir name="220000000">
             <string name="streetName" value="玩具城"/>
             <string name="mapName" value="玩具城"/>
-            <string name="help0" value="#e[To Enter the Event]#n\n\n  If there&apos;s a notice posted in #b#ein blue#n#k saying that we&apos;re accepting participants for an event, click on #e[Tony]#n and choose #e[Yeah, let&apos;s go!]#n to enter.\n  If you have already clicked on [Tony] when the event starts, then just click on [Yeah, let&apos;s go!] to enter.\n\n  Please read the event notice before entering.\n  Once the event starts, participants will be accepted as #efirst come, first serve#n until the event is full.\n\n#eYou can&apos;t enter an event more than once within 24 hours.#n\n\n  You won&apos;t be able to enter the event if you don&apos;t have any free slots available on your etc. inventory to receive an &apos;Event Trophy,&apos; so make sure to leave a slot available.\n If you already have a #bSecret Scroll#k, please discard it before entering the event..\n\n#r  If you change channels or enter the #bCash Shop#k during the event, you&apos;ll automatically be disqualified from the event."/>
-            <string name="help1" value="#e[ Monster Attack ]#n\n\n#e#rA BIG MONSTER ALERT!!!#k#n\n\n A force of evil that had been sealed up for ages have recently been let loose, and the evil monsters that have soaked up the force are planning to attack any town of their choice! This is when we all need to gather up and unite as one in defeating the monsters that may endanger the lives of mnay in the area. \nThese monsters are controlled by the force of evil, and are all very powerful.\n\nThe #e#bForce of Evil#k#n that can be collected by defeating all the monsters attacking the village should be taken to the #e#bMaple Administrator#k#n.\nAfter sealing up the monstrous force through spells, the #e#bforce of evil#k#n can then be taken to #e#bNPC The Rememberer#k#n.\nAlright, now please head over to the town where the monsters have attacked, and please save the town from getting totally demolished by these evil monsters!"/>
+            <string name="help0" value="#e[进入活动]#n\n\n  如果 #b#e蓝色#n#k 的公告中写着正在接受活动参加者，请点击 #e[托尼]#n 并选择 #e[好，出发！]#n 进入。\n  如果活动开始时你已经点击过[托尼]，那么直接点击[好，出发！]即可进入。\n\n  进入前请先阅读活动公告。\n  活动开始后，参加者将按 #e先到先得#n 的顺序受理，直到活动人数满员。\n\n#e24 小时内同一活动只能参加一次。#n\n\n  如果你的其他栏背包没有空位领取“活动奖杯”，你将无法进入活动，所以请务必留出一个空位。\n 如果你已经持有 #b秘密卷轴#k，请在进入活动前将其丢弃。\n\n#r  如果你在活动期间更换频道或进入 #b商城#k，将自动被取消活动资格。"/>
+            <string name="help1" value="#e[ 怪物袭击 ]#n\n\n#e#r大型怪物警报！！！#k#n\n\n 被封印了漫长岁月的邪恶力量最近重现世间，吸收了这股力量的邪恶怪物们正计划袭击它们选中的城镇！现在正是我们团结一致、共同击败那些可能危及此地众人性命的怪物的时候。 \n这些怪物受邪恶力量操控，全都非常强大。\n\n击败所有袭击村庄的怪物后收集到的 #e#b邪恶之力#k#n 应交给 #e#b冒险岛管理员#k#n。\n用咒语封印怪物之力后，便可把 #e#b邪恶之力#k#n 交给 #e#bNPC 回忆者#k#n。\n好了，现在请前往遭受怪物袭击的城镇，把城镇从这些邪恶怪物的彻底破坏中拯救出来吧！"/>
             <string name="mapDesc" value="位于时间停止之湖的玩具都市，坐落在两\n大时间塔之内。"/>
         </imgdir>
         <imgdir name="220000001">
@@ -6982,16 +6982,16 @@
             <string name="mapName" value="爱琴丽亚整形医院"/>
         </imgdir>
         <imgdir name="680000004">
-            <string name="streetName" value="Amoria"/>
-            <string name="mapName" value="Meet the Parents"/>
+            <string name="streetName" value="阿莫利亚"/>
+            <string name="mapName" value="见家长"/>
         </imgdir>
         <imgdir name="680000100">
-            <string name="streetName" value="Amoria"/>
-            <string name="mapName" value="White Wedding Lounge"/>
+            <string name="streetName" value="阿莫利亚"/>
+            <string name="mapName" value="白色婚礼休息室"/>
         </imgdir>
         <imgdir name="680000110">
-            <string name="streetName" value="Amoria"/>
-            <string name="mapName" value="White Wedding Altar"/>
+            <string name="streetName" value="阿莫利亚"/>
+            <string name="mapName" value="白色婚礼祭坛"/>
         </imgdir>
         <imgdir name="680000200">
             <string name="streetName" value="婚礼村庄"/>
@@ -7026,8 +7026,8 @@
             <string name="mapName" value="紫色平原2"/>
         </imgdir>
         <imgdir name="681000000">
-            <string name="streetName" value="Hidden Street"/>
-            <string name="mapName" value="Shalom Temple"/>
+            <string name="streetName" value="隐藏街道"/>
+            <string name="mapName" value="沙洛姆神殿"/>
         </imgdir>
     </imgdir>
     <imgdir name="MasteriaGL">
@@ -7516,40 +7516,40 @@
     </imgdir>
     <imgdir name="jp">
         <imgdir name="802000601">
-            <string name="streetName" value="Zipangu"/>
-            <string name="mapName" value="2102: Old Fox Flagship Bow"/>
+            <string name="streetName" value="日本"/>
+            <string name="mapName" value="2102：老狐狸旗舰船首"/>
         </imgdir>
         <imgdir name="802000302">
-            <string name="mapName" value="2095: Park Outskirts"/>
-            <string name="streetName" value="Zipangu"/>
+            <string name="mapName" value="2095：公园外围"/>
+            <string name="streetName" value="日本"/>
         </imgdir>
         <imgdir name="802000809">
-            <string name="mapName" value="2102: Roppongi Mall Aftermath"/>
-            <string name="streetName" value="Zipangu"/>
+            <string name="mapName" value="2102：六本木商场废墟"/>
+            <string name="streetName" value="日本"/>
         </imgdir>
         <imgdir name="802000808">
-            <string name="streetName" value="Zipangu"/>
-            <string name="mapName" value="2102: Roppongi Mall Crumbles"/>
+            <string name="streetName" value="日本"/>
+            <string name="mapName" value="2102：六本木商场崩塌"/>
         </imgdir>
         <imgdir name="802000807">
-            <string name="streetName" value="Zipangu"/>
-            <string name="mapName" value="2102: Roppongi Mall Aftermath"/>
+            <string name="streetName" value="日本"/>
+            <string name="mapName" value="2102：六本木商场废墟"/>
         </imgdir>
         <imgdir name="802000806">
-            <string name="streetName" value="Zipangu"/>
-            <string name="mapName" value="2102: Top Floor of Roppongi Mall"/>
+            <string name="streetName" value="日本"/>
+            <string name="mapName" value="2102：六本木商场顶层"/>
         </imgdir>
         <imgdir name="802000701">
-            <string name="streetName" value="Zipangu"/>
-            <string name="mapName" value="2102: Shibuya Encounter"/>
+            <string name="streetName" value="日本"/>
+            <string name="mapName" value="2102：涩谷遭遇"/>
         </imgdir>
         <imgdir name="802000602">
-            <string name="streetName" value="Zipangu"/>
-            <string name="mapName" value="2102: Old Fox Flagship"/>
+            <string name="streetName" value="日本"/>
+            <string name="mapName" value="2102：老狐狸旗舰"/>
         </imgdir>
         <imgdir name="802000301">
-            <string name="mapName" value="2095: Park"/>
-            <string name="streetName" value="Zipangu"/>
+            <string name="mapName" value="2095：公园"/>
+            <string name="streetName" value="日本"/>
         </imgdir>
         <imgdir name="800000000">
             <string name="streetName" value="江戶村"/>
@@ -18317,83 +18317,83 @@
         </imgdir>
         <imgdir name="541000301">
             <string name="streetName" value="新加坡"/>
-            <string name="mapName" value="Remaining Memories of the Ship"/>
+            <string name="mapName" value="船上残留的记忆"/>
         </imgdir>
         <imgdir name="541000302">
             <string name="streetName" value="新加坡"/>
-            <string name="mapName" value="Remaining Memories of the Ship"/>
+            <string name="mapName" value="船上残留的记忆"/>
         </imgdir>
         <imgdir name="541000303">
             <string name="streetName" value="新加坡"/>
-            <string name="mapName" value="Remaining Memories of the Ship"/>
+            <string name="mapName" value="船上残留的记忆"/>
         </imgdir>
         <imgdir name="541000304">
             <string name="streetName" value="新加坡"/>
-            <string name="mapName" value="Remaining Memories of the Ship"/>
+            <string name="mapName" value="船上残留的记忆"/>
         </imgdir>
         <imgdir name="541000305">
             <string name="streetName" value="新加坡"/>
-            <string name="mapName" value="Remaining Memories of the Ship"/>
+            <string name="mapName" value="船上残留的记忆"/>
         </imgdir>
         <imgdir name="541000306">
             <string name="streetName" value="新加坡"/>
-            <string name="mapName" value="Remaining Memories of the Ship"/>
+            <string name="mapName" value="船上残留的记忆"/>
         </imgdir>
         <imgdir name="541000307">
             <string name="streetName" value="新加坡"/>
-            <string name="mapName" value="Remaining Memories of the Ship"/>
+            <string name="mapName" value="船上残留的记忆"/>
         </imgdir>
         <imgdir name="541000308">
             <string name="streetName" value="新加坡"/>
-            <string name="mapName" value="Remaining Memories of the Ship"/>
+            <string name="mapName" value="船上残留的记忆"/>
         </imgdir>
         <imgdir name="541000309">
             <string name="streetName" value="新加坡"/>
-            <string name="mapName" value="Remaining Memories of the Ship"/>
+            <string name="mapName" value="船上残留的记忆"/>
         </imgdir>
         <imgdir name="541000310">
             <string name="streetName" value="新加坡"/>
-            <string name="mapName" value="Remaining Memories of the Ship"/>
+            <string name="mapName" value="船上残留的记忆"/>
         </imgdir>
         <imgdir name="541000311">
             <string name="streetName" value="新加坡"/>
-            <string name="mapName" value="Remaining Memories of the Ship"/>
+            <string name="mapName" value="船上残留的记忆"/>
         </imgdir>
         <imgdir name="541000312">
             <string name="streetName" value="新加坡"/>
-            <string name="mapName" value="Remaining Memories of the Ship"/>
+            <string name="mapName" value="船上残留的记忆"/>
         </imgdir>
         <imgdir name="541000313">
             <string name="streetName" value="新加坡"/>
-            <string name="mapName" value="Remaining Memories of the Ship"/>
+            <string name="mapName" value="船上残留的记忆"/>
         </imgdir>
         <imgdir name="541000314">
             <string name="streetName" value="新加坡"/>
-            <string name="mapName" value="Remaining Memories of the Ship"/>
+            <string name="mapName" value="船上残留的记忆"/>
         </imgdir>
         <imgdir name="541000315">
             <string name="streetName" value="新加坡"/>
-            <string name="mapName" value="Remaining Memories of the Ship"/>
+            <string name="mapName" value="船上残留的记忆"/>
         </imgdir>
         <imgdir name="541000316">
             <string name="streetName" value="新加坡"/>
-            <string name="mapName" value="Remaining Memories of the Ship"/>
+            <string name="mapName" value="船上残留的记忆"/>
         </imgdir>
         <imgdir name="541000317">
             <string name="streetName" value="新加坡"/>
-            <string name="mapName" value="Remaining Memories of the Ship"/>
+            <string name="mapName" value="船上残留的记忆"/>
         </imgdir>
         <imgdir name="541000318">
             <string name="streetName" value="新加坡"/>
-            <string name="mapName" value="Remaining Memories of the Ship"/>
+            <string name="mapName" value="船上残留的记忆"/>
         </imgdir>
         <imgdir name="541000319">
             <string name="streetName" value="新加坡"/>
-            <string name="mapName" value="Remaining Memories of the Ship"/>
+            <string name="mapName" value="船上残留的记忆"/>
         </imgdir>
         <imgdir name="541000320">
             <string name="streetName" value="新加坡"/>
-            <string name="mapName" value="Remaining Memories of the Ship"/>
+            <string name="mapName" value="船上残留的记忆"/>
         </imgdir>
         <imgdir name="541010000">
             <string name="streetName" value="新加坡"/>
@@ -18465,83 +18465,83 @@
         </imgdir>
         <imgdir name="541020620">
             <string name="streetName" value="新加坡"/>
-            <string name="mapName" value="Long Kiss Duku Good Night"/>
+            <string name="mapName" value="长吻杜库，晚安"/>
         </imgdir>
         <imgdir name="541020621">
             <string name="streetName" value="新加坡"/>
-            <string name="mapName" value="Long Kiss Duku Good Night"/>
+            <string name="mapName" value="长吻杜库，晚安"/>
         </imgdir>
         <imgdir name="541020622">
             <string name="streetName" value="新加坡"/>
-            <string name="mapName" value="Long Kiss Duku Good Night"/>
+            <string name="mapName" value="长吻杜库，晚安"/>
         </imgdir>
         <imgdir name="541020623">
             <string name="streetName" value="新加坡"/>
-            <string name="mapName" value="Long Kiss Duku Good Night"/>
+            <string name="mapName" value="长吻杜库，晚安"/>
         </imgdir>
         <imgdir name="541020624">
             <string name="streetName" value="新加坡"/>
-            <string name="mapName" value="Long Kiss Duku Good Night"/>
+            <string name="mapName" value="长吻杜库，晚安"/>
         </imgdir>
         <imgdir name="541020625">
             <string name="streetName" value="新加坡"/>
-            <string name="mapName" value="Long Kiss Duku Good Night"/>
+            <string name="mapName" value="长吻杜库，晚安"/>
         </imgdir>
         <imgdir name="541020626">
             <string name="streetName" value="新加坡"/>
-            <string name="mapName" value="Long Kiss Duku Good Night"/>
+            <string name="mapName" value="长吻杜库，晚安"/>
         </imgdir>
         <imgdir name="541020627">
             <string name="streetName" value="新加坡"/>
-            <string name="mapName" value="Long Kiss Duku Good Night"/>
+            <string name="mapName" value="长吻杜库，晚安"/>
         </imgdir>
         <imgdir name="541020628">
             <string name="streetName" value="新加坡"/>
-            <string name="mapName" value="Long Kiss Duku Good Night"/>
+            <string name="mapName" value="长吻杜库，晚安"/>
         </imgdir>
         <imgdir name="541020629">
             <string name="streetName" value="新加坡"/>
-            <string name="mapName" value="Long Kiss Duku Good Night"/>
+            <string name="mapName" value="长吻杜库，晚安"/>
         </imgdir>
         <imgdir name="541020630">
             <string name="streetName" value="新加坡"/>
-            <string name="mapName" value="Long Kiss Duku Good Night"/>
+            <string name="mapName" value="长吻杜库，晚安"/>
         </imgdir>
         <imgdir name="541020631">
             <string name="streetName" value="新加坡"/>
-            <string name="mapName" value="Long Kiss Duku Good Night"/>
+            <string name="mapName" value="长吻杜库，晚安"/>
         </imgdir>
         <imgdir name="541020632">
             <string name="streetName" value="新加坡"/>
-            <string name="mapName" value="Long Kiss Duku Good Night"/>
+            <string name="mapName" value="长吻杜库，晚安"/>
         </imgdir>
         <imgdir name="541020633">
             <string name="streetName" value="新加坡"/>
-            <string name="mapName" value="Long Kiss Duku Good Night"/>
+            <string name="mapName" value="长吻杜库，晚安"/>
         </imgdir>
         <imgdir name="541020634">
             <string name="streetName" value="新加坡"/>
-            <string name="mapName" value="Long Kiss Duku Good Night"/>
+            <string name="mapName" value="长吻杜库，晚安"/>
         </imgdir>
         <imgdir name="541020635">
             <string name="streetName" value="新加坡"/>
-            <string name="mapName" value="Long Kiss Duku Good Night"/>
+            <string name="mapName" value="长吻杜库，晚安"/>
         </imgdir>
         <imgdir name="541020636">
             <string name="streetName" value="新加坡"/>
-            <string name="mapName" value="Long Kiss Duku Good Night"/>
+            <string name="mapName" value="长吻杜库，晚安"/>
         </imgdir>
         <imgdir name="541020637">
             <string name="streetName" value="新加坡"/>
-            <string name="mapName" value="Long Kiss Duku Good Night"/>
+            <string name="mapName" value="长吻杜库，晚安"/>
         </imgdir>
         <imgdir name="541020638">
             <string name="streetName" value="新加坡"/>
-            <string name="mapName" value="Long Kiss Duku Good Night"/>
+            <string name="mapName" value="长吻杜库，晚安"/>
         </imgdir>
         <imgdir name="541020639">
             <string name="streetName" value="新加坡"/>
-            <string name="mapName" value="Long Kiss Duku Good Night"/>
+            <string name="mapName" value="长吻杜库，晚安"/>
         </imgdir>
         <imgdir name="541020700">
             <string name="streetName" value="新加坡"/>
@@ -18702,128 +18702,128 @@
     </imgdir>
     <imgdir name="event">
         <imgdir name="683000000">
-            <string name="streetName" value="Hidden Street"/>
-            <string name="mapName" value="Sweet Cake Hill Entrance"/>
+            <string name="streetName" value="隐藏街道"/>
+            <string name="mapName" value="甜饼山入口"/>
         </imgdir>
         <imgdir name="683000100">
-            <string name="streetName" value="Mini Dungeon"/>
-            <string name="mapName" value="Sweet Cake Hill 1"/>
+            <string name="streetName" value="迷你副本"/>
+            <string name="mapName" value="甜饼山 1"/>
         </imgdir>
         <imgdir name="683000101">
-            <string name="streetName" value="Mini Dungeon"/>
-            <string name="mapName" value="Sweet Cake Hill 1"/>
+            <string name="streetName" value="迷你副本"/>
+            <string name="mapName" value="甜饼山 1"/>
         </imgdir>
         <imgdir name="683000102">
-            <string name="streetName" value="Mini Dungeon"/>
-            <string name="mapName" value="Sweet Cake Hill 1"/>
+            <string name="streetName" value="迷你副本"/>
+            <string name="mapName" value="甜饼山 1"/>
         </imgdir>
         <imgdir name="683000103">
-            <string name="streetName" value="Mini Dungeon"/>
-            <string name="mapName" value="Sweet Cake Hill 1"/>
+            <string name="streetName" value="迷你副本"/>
+            <string name="mapName" value="甜饼山 1"/>
         </imgdir>
         <imgdir name="683000104">
-            <string name="streetName" value="Mini Dungeon"/>
-            <string name="mapName" value="Sweet Cake Hill 1"/>
+            <string name="streetName" value="迷你副本"/>
+            <string name="mapName" value="甜饼山 1"/>
         </imgdir>
         <imgdir name="683000105">
-            <string name="streetName" value="Mini Dungeon"/>
-            <string name="mapName" value="Sweet Cake Hill 1"/>
+            <string name="streetName" value="迷你副本"/>
+            <string name="mapName" value="甜饼山 1"/>
         </imgdir>
         <imgdir name="683000106">
-            <string name="streetName" value="Mini Dungeon"/>
-            <string name="mapName" value="Sweet Cake Hill 1"/>
+            <string name="streetName" value="迷你副本"/>
+            <string name="mapName" value="甜饼山 1"/>
         </imgdir>
         <imgdir name="683000107">
-            <string name="streetName" value="Mini Dungeon"/>
-            <string name="mapName" value="Sweet Cake Hill 1"/>
+            <string name="streetName" value="迷你副本"/>
+            <string name="mapName" value="甜饼山 1"/>
         </imgdir>
         <imgdir name="683000108">
-            <string name="streetName" value="Mini Dungeon"/>
-            <string name="mapName" value="Sweet Cake Hill 1"/>
+            <string name="streetName" value="迷你副本"/>
+            <string name="mapName" value="甜饼山 1"/>
         </imgdir>
         <imgdir name="683000109">
-            <string name="streetName" value="Mini Dungeon"/>
-            <string name="mapName" value="Sweet Cake Hill 1"/>
+            <string name="streetName" value="迷你副本"/>
+            <string name="mapName" value="甜饼山 1"/>
         </imgdir>
         <imgdir name="683000110">
-            <string name="streetName" value="Mini Dungeon"/>
-            <string name="mapName" value="Sweet Cake Hill 2"/>
+            <string name="streetName" value="迷你副本"/>
+            <string name="mapName" value="甜饼山 2"/>
         </imgdir>
         <imgdir name="683000111">
-            <string name="streetName" value="Mini Dungeon"/>
-            <string name="mapName" value="Sweet Cake Hill 2"/>
+            <string name="streetName" value="迷你副本"/>
+            <string name="mapName" value="甜饼山 2"/>
         </imgdir>
         <imgdir name="683000112">
-            <string name="streetName" value="Mini Dungeon"/>
-            <string name="mapName" value="Sweet Cake Hill 2"/>
+            <string name="streetName" value="迷你副本"/>
+            <string name="mapName" value="甜饼山 2"/>
         </imgdir>
         <imgdir name="683000113">
-            <string name="streetName" value="Mini Dungeon"/>
-            <string name="mapName" value="Sweet Cake Hill 2"/>
+            <string name="streetName" value="迷你副本"/>
+            <string name="mapName" value="甜饼山 2"/>
         </imgdir>
         <imgdir name="683000114">
-            <string name="streetName" value="Mini Dungeon"/>
-            <string name="mapName" value="Sweet Cake Hill 2"/>
+            <string name="streetName" value="迷你副本"/>
+            <string name="mapName" value="甜饼山 2"/>
         </imgdir>
         <imgdir name="683000115">
-            <string name="streetName" value="Mini Dungeon"/>
-            <string name="mapName" value="Sweet Cake Hill 2"/>
+            <string name="streetName" value="迷你副本"/>
+            <string name="mapName" value="甜饼山 2"/>
         </imgdir>
         <imgdir name="683000116">
-            <string name="streetName" value="Mini Dungeon"/>
-            <string name="mapName" value="Sweet Cake Hill 2"/>
+            <string name="streetName" value="迷你副本"/>
+            <string name="mapName" value="甜饼山 2"/>
         </imgdir>
         <imgdir name="683000117">
-            <string name="streetName" value="Mini Dungeon"/>
-            <string name="mapName" value="Sweet Cake Hill 2"/>
+            <string name="streetName" value="迷你副本"/>
+            <string name="mapName" value="甜饼山 2"/>
         </imgdir>
         <imgdir name="683000118">
-            <string name="streetName" value="Mini Dungeon"/>
-            <string name="mapName" value="Sweet Cake Hill 2"/>
+            <string name="streetName" value="迷你副本"/>
+            <string name="mapName" value="甜饼山 2"/>
         </imgdir>
         <imgdir name="683000119">
-            <string name="streetName" value="Mini Dungeon"/>
-            <string name="mapName" value="Sweet Cake Hill 2"/>
+            <string name="streetName" value="迷你副本"/>
+            <string name="mapName" value="甜饼山 2"/>
         </imgdir>
         <imgdir name="683000120">
-            <string name="streetName" value="Mini Dungeon"/>
-            <string name="mapName" value="Sweet Cake Hill 3"/>
+            <string name="streetName" value="迷你副本"/>
+            <string name="mapName" value="甜饼山 3"/>
         </imgdir>
         <imgdir name="683000121">
-            <string name="streetName" value="Mini Dungeon"/>
-            <string name="mapName" value="Sweet Cake Hill 3"/>
+            <string name="streetName" value="迷你副本"/>
+            <string name="mapName" value="甜饼山 3"/>
         </imgdir>
         <imgdir name="683000122">
-            <string name="streetName" value="Mini Dungeon"/>
-            <string name="mapName" value="Sweet Cake Hill 3"/>
+            <string name="streetName" value="迷你副本"/>
+            <string name="mapName" value="甜饼山 3"/>
         </imgdir>
         <imgdir name="683000123">
-            <string name="streetName" value="Mini Dungeon"/>
-            <string name="mapName" value="Sweet Cake Hill 3"/>
+            <string name="streetName" value="迷你副本"/>
+            <string name="mapName" value="甜饼山 3"/>
         </imgdir>
         <imgdir name="683000124">
-            <string name="streetName" value="Mini Dungeon"/>
-            <string name="mapName" value="Sweet Cake Hill 3"/>
+            <string name="streetName" value="迷你副本"/>
+            <string name="mapName" value="甜饼山 3"/>
         </imgdir>
         <imgdir name="683000125">
-            <string name="streetName" value="Mini Dungeon"/>
-            <string name="mapName" value="Sweet Cake Hill 3"/>
+            <string name="streetName" value="迷你副本"/>
+            <string name="mapName" value="甜饼山 3"/>
         </imgdir>
         <imgdir name="683000126">
-            <string name="streetName" value="Mini Dungeon"/>
-            <string name="mapName" value="Sweet Cake Hill 3"/>
+            <string name="streetName" value="迷你副本"/>
+            <string name="mapName" value="甜饼山 3"/>
         </imgdir>
         <imgdir name="683000127">
-            <string name="streetName" value="Mini Dungeon"/>
-            <string name="mapName" value="Sweet Cake Hill 3"/>
+            <string name="streetName" value="迷你副本"/>
+            <string name="mapName" value="甜饼山 3"/>
         </imgdir>
         <imgdir name="683000128">
-            <string name="streetName" value="Mini Dungeon"/>
-            <string name="mapName" value="Sweet Cake Hill 3"/>
+            <string name="streetName" value="迷你副本"/>
+            <string name="mapName" value="甜饼山 3"/>
         </imgdir>
         <imgdir name="683000129">
-            <string name="streetName" value="Mini Dungeon"/>
-            <string name="mapName" value="Sweet Cake Hill 3"/>
+            <string name="streetName" value="迷你副本"/>
+            <string name="mapName" value="甜饼山 3"/>
         </imgdir>
     </imgdir>
     <imgdir name="Episode1GL">
@@ -19108,36 +19108,36 @@
             <string name="mapName" value="皮卡啾派對活動地圖1"/>
         </imgdir>
         <imgdir name="749040004">
-            <string name="mapName" value="House of Dong Dong Chiang"/>
-            <string name="streetName" value="House of Dong Dong Chiang"/>
+            <string name="mapName" value="咚咚锵之家"/>
+            <string name="streetName" value="咚咚锵之家"/>
         </imgdir>
         <imgdir name="749040006">
-            <string name="streetName" value="House of Dong Dong Chiang"/>
-            <string name="mapName" value="Lobby"/>
+            <string name="streetName" value="咚咚锵之家"/>
+            <string name="mapName" value="大厅"/>
         </imgdir>
         <imgdir name="749040007">
-            <string name="streetName" value="House of Dong Dong Chiang"/>
-            <string name="mapName" value="Exit"/>
+            <string name="streetName" value="咚咚锵之家"/>
+            <string name="mapName" value="出口"/>
         </imgdir>
         <imgdir name="749040100">
             <string name="streetName" value="隐藏地图"/>
             <string name="mapName" value="纯净雪人栖息地"/>
         </imgdir>
         <imgdir name="749040008">
-            <string name="streetName" value="House of Dong Dong Chiang"/>
-            <string name="mapName" value="award"/>
+            <string name="streetName" value="咚咚锵之家"/>
+            <string name="mapName" value="奖励"/>
         </imgdir>
         <imgdir name="749040005">
-            <string name="streetName" value="House of Dong Dong Chiang"/>
-            <string name="mapName" value="House of Dong Dong Chiang"/>
+            <string name="streetName" value="咚咚锵之家"/>
+            <string name="mapName" value="咚咚锵之家"/>
         </imgdir>
         <imgdir name="749040003">
-            <string name="streetName" value="House of Dong Dong Chiang"/>
-            <string name="mapName" value="House of Dong Dong Chiang"/>
+            <string name="streetName" value="咚咚锵之家"/>
+            <string name="mapName" value="咚咚锵之家"/>
         </imgdir>
         <imgdir name="749040002">
-            <string name="mapName" value="House of Dong Dong Chiang"/>
-            <string name="streetName" value="House of Dong Dong Chiang"/>
+            <string name="mapName" value="咚咚锵之家"/>
+            <string name="streetName" value="咚咚锵之家"/>
         </imgdir>
         <imgdir name="749030000">
             <string name="streetName" value="隐藏地图"/>
@@ -20185,8 +20185,8 @@
                 <string name="mapName" value="障碍比赛大擂台1"/>
             </imgdir>
             <imgdir name="782000004">
-                <string name="streetName" value="black"/>
-                <string name="mapName" value="black test"/>
+                <string name="streetName" value="黑"/>
+                <string name="mapName" value="黑色测试"/>
             </imgdir>
             <imgdir name="782000001">
                 <string name="streetName" value="东方神州"/>

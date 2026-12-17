@@ -32,7 +32,7 @@ function action(mode, type, selection) {
         var mapobj = cm.getMap();
 
         if (mode == 0 && type > 0) {
-            cm.getPlayer().dropMessage(5, "Eleanor: Oh, lost the Empress and still challenging us? Now you've done it! Prepare yourself!!!");
+            cm.getPlayer().dropMessage(5, ""埃莉诺：哦，失去了女皇还来挑战我们？你已经惹恼我了！做好觉悟吧！！！"");
 
             const LifeFactory = Java.type('org.gms.server.life.LifeFactory');
             const Point = Java.type('java.awt.Point');
@@ -55,7 +55,7 @@ function action(mode, type, selection) {
                 return;
             }
 
-            cm.sendAcceptDecline("Hahahahaha! This place's Empress is already under my domain, that's surely a great advance on the #bBlack Wings#k' overthrow towards Maple World... And you, there? Still wants to face us? Or, better yet, since you seem strong enough to be quite a supplementary reinforcement at our service, #rwill you meet our expectations and fancy joining us#k since there's nothing more you can do?");
+            cm.sendAcceptDecline("哈哈哈哈！这里的女皇已经臣服于我，这无疑是#b黑翼#k推翻冒险岛世界的重大进展……而你，还想与我们对抗吗？或者说，既然你实力不俗、能成为我们有力的援军，#r你愿意接受我们的期待、加入我们吗#k？反正你也无能为力了。");
         } else if (status == 1) {
             cm.sendOk("“哈，懦夫在#r黑魔法师#k的军队中没有立足之地。滚吧！”");
             cm.dispose();

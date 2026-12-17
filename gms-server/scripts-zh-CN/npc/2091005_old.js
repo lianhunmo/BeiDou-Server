@@ -21,7 +21,7 @@
 */
 /*
 * @Author: Moogra, XxOsirisxX
-* @NPC:    2091005
+* @NPC：   2091005
 * @Name:   So Gong
 * @Map(s): Dojo Hall
 */
@@ -44,11 +44,11 @@ function start() {
     }
 
     if (isRestingSpot(cm.getPlayer().getMap().getId())) {
-        var text = "I'm surprised you made it this far! But it won't be easy from here on out. You still want the challenge?\r\n\r\n#b#L0#I want to continue#l\r\n#L1#I want to leave#l\r\n";
+        var text = "我很惊讶你能走到这一步！但接下来的路不会轻松。你还想继续挑战吗？\r\n\r\n#b#L0#我想继续#l\r\n#L1#我想离开#l\r\n";
 
         const GameConstants = Java.type('org.gms.constants.game.GameConstants');
         if (!GameConstants.isDojoPartyArea(cm.getPlayer().getMapId())) {
-            text += "#L2#I want to record my score up to this point#l";
+            text += "#L2#我想记录目前的分数#l";
         }
         cm.sendSimple("抱歉，我无法完成你的要求。");
     } else if (cm.getPlayer().getLevel() >= 25) {
@@ -155,10 +155,10 @@ function action(mode, type, selection) {
                     return;
                 }
                 if (status == 0) {
-                    var selStr = "You have #b" + cm.getPlayer().getDojoPoints() + "#k training points. Master prefers those with great talent. If you obtain more points than the average, you can receive a belt depending on your score.\r\n";
+                    var selStr = "你已获得 #b" + cm.getPlayer().getDojoPoints() + "#k 点修炼点。大师更青睐天赋出众之人。如果你获得的点数超过平均水平，就能根据你的成绩获得一条腰带。\r\n";
                     for (var i = 0; i < belts.length; i++) {
                         if (cm.haveItemWithId(belts[i], true)) {
-                            selStr += "\r\n     #i" + belts[i] + "# #t" + belts[i] + "#(Obtain)";
+                            selStr += "\r\n     #i" + belts[i] + "# #t" + belts[i] + "#（获得）";
                         } else {
                             selStr += "\r\n#L" + i + "##i" + belts[i] + "# #t" + belts[i] + "#l";
                         }
@@ -231,7 +231,7 @@ function action(mode, type, selection) {
             cm.dispose();
         } else if (selectedMenu == 1) { //I want to leave
             if (status == 0) {
-                cm.sendAcceptDecline("So, you're giving up? You're really going to leave?");
+                cm.sendAcceptDecline("那么，你要放弃了吗？你真的要离开吗？");
             } else {
                 if (mode == 1) {
                     cm.warp(925020002, "st00");
@@ -258,7 +258,7 @@ function action(mode, type, selection) {
             cm.sendNext("停止改变主意！很快，你会哭着求我回去的。");
         } else if (mode == 1) {
             cm.warp(925020002, 0);
-            cm.getPlayer().message("Can you make up your mind please?");
+            cm.getPlayer().message("请问你能决定了吗？");
         }
         cm.dispose();
     }

@@ -21,7 +21,7 @@
 */
 status = -1;
 //Need more questions.
-quest = ["Which of these NPC's will you NOT see at Ellinia of Victoria Island#b\r\n#L0#Shane\r\n#L1#Francois\r\n#L2#Grendel the Really Old\r\n#L3#Arwen the Fairy\r\n#L4#Roel", "Which of these monsters will you NOT be facing at Ossyria...?#b\r\n#L0#White Fang\r\n#L1#Croco\r\n#L2#Yeti\r\n#L3#Lycanthrope\r\n#L4#Luster Pixie", "Which of these monsters have the highest level...?#b\r\n#L0#Octopus\r\n#L1#Ribbon Pig\r\n#L2#Green Mushroom\r\n#L3#Axe Stump\r\n#L4#Bubbling", "In MapleStory, which of these pairings of potion/results doesn't match...?#b\r\n#L0#Holy Water - Recover from the state of being cursed or sealed up.\r\n#L1#Sunrise Dew - Recover MP 3000\r\n#L2#Hamburger - Recover HP 400\r\n#L3#Salad - Recover MP 200\r\n#L4#Blue Potion - Recover MP 100", "Which of these NPC's have NOTHING to do with pets...?#b\r\n#L0#Cloy\r\n#L1#Mar the Fairy\r\n#L2#Trainer Frod\r\n#L3#Vicious\r\n#L4#Doofus"];
+quest = ["在维多利亚岛的魔法密林，你不会见到下列哪位NPC？#b\r\n#L0#谢恩\r\n#L1#弗兰索瓦\r\n#L2#汉斯\r\n#L3#妖精艾雯\r\n#L4#罗埃尔", "在奥西利亚（天空之城），你不会遇到下列哪种怪物……？#b\r\n#L0#白狼\r\n#L1#鳄鱼\r\n#L2#雪人\r\n#L3#狼人\r\n#L4#闪亮精灵", "下列哪种怪物等级最高……？#b\r\n#L0#章鱼\r\n#L1#缎带猪\r\n#L2#绿蘑菇\r\n#L3#斧木桩\r\n#L4#泡泡鱼", "在冒险岛中，下列哪组药水与效果不匹配……？#b\r\n#L0#圣水 - 解除诅咒或封印状态。\r\n#L1#日出露水 - 恢复MP 3000\r\n#L2#汉堡 - 恢复HP 400\r\n#L3#沙拉 - 恢复MP 200\r\n#L4#蓝色药水 - 恢复MP 100", "下列哪位NPC与宠物毫无关系……？#b\r\n#L0#克洛伊\r\n#L1#妖精玛尔\r\n#L2#训练师弗洛德\r\n#L3#维希斯\r\n#L4#杜弗斯"];
 ans = [4, 1, 3, 1, 3];
 rand = parseInt(Math.random() * quest.length);
 

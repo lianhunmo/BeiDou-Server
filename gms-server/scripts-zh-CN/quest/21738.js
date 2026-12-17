@@ -38,19 +38,19 @@ function start(mode, type, selection) {
         if (status == 0) {  // thanks ZERO傑洛 for noticing this quest shouldn't need a pw -- GMS-like string data thanks to skycombat
             qm.sendGetText("嗯，你有什么事？");
         } else if (status == 1) {
-            qm.sendNext("(You tell her about Giant Nependeath.)", 3);
+            qm.sendNext("（你告诉她关于巨大食人花的事。）", 3);
         } else if (status == 2) {
-            qm.sendNext("Giant Nependeath? It's definitely a big problem, but I don't think it's enough to really affect Orbis. Wait, where did you say the Giant Nependeath was, again?", 9);
+            qm.sendNext("巨大食人花？这确实是个大问题，但我认为还不至于真正影响天空之城。等等，你刚才说巨大食人花在哪里来着？", 9);
         } else if (status == 3) {
-            qm.sendNext("Neglected Strolling Path.", 3);
+            qm.sendNext("荒废的散步小径。", 3);
         } else if (status == 4) {
-            qm.sendNext("...Neglected Strolling Path? If Giant Nependeath is there, someone is trying to enter Sealed Garden! But why? And more importantly, who?", 9);
+            qm.sendNext("……荒废的散步小径？如果巨大食人花在那里，说明有人想进入封印花园！但为什么呢？更重要的是，是谁？", 9);
         } else if (status == 5) {
-            qm.sendNext("Sealed Garden?", 3);
+            qm.sendNext("封印花园？", 3);
         } else if (status == 6) {
-            qm.sendAcceptDecline("I can't tell you about Sealed Garden. If you want to find out, I must first see whether you are worthy of the information. Do you mind if I look into your fate?", 9);
+            qm.sendAcceptDecline("我不能告诉你封印花园的事。若你想知道，我必须先确认你是否有资格得知这些信息。你介意我看看你的命运吗？", 9);
         } else if (status == 7) {
-            qm.sendOk("Well, now let's look into your fate. Give me a second.");
+            qm.sendOk("好，现在让我们看看你的命运。稍等一下。");
         } else if (status == 8) {
             qm.forceStartQuest();
             qm.dispose();

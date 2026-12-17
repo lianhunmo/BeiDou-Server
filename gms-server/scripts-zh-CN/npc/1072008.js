@@ -1,6 +1,6 @@
 /**
  Author: xQuasar
- NPC: Kyrin - Pirate Job Advancer
+ NPC：Kyrin - Pirate Job Advancer
  Inside Test Room
  **/
 

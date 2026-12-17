@@ -18,7 +18,7 @@
     along with this program.  If not, see <http://www.gnu.org/licenses/>.
 */
 /* 
-	Quest: Meren's Class on the Actual Practice
+	任务：Meren's Class on the Actual Practice
  */
 
 var status = -1;

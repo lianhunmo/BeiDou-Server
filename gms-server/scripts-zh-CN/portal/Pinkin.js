@@ -19,7 +19,7 @@
 */
 
 /*
-Vs Pink Bean - Resurrection stage portal
+Vs 粉红宝贝 - Resurrection stage portal
 @author Ronan
 */
 

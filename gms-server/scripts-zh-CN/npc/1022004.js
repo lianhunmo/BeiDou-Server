@@ -22,7 +22,7 @@
 /* Mr. Smith
 	Victoria Road: Perion (102000000)
 	
-	Refining NPC: 
+	Refining NPC：
 	* 战士 Gloves - 10-60 + upgrades
 	* Processed Wood/Screws
 */

@@ -46,7 +46,7 @@ function action(mode, type, selection) {
             cm.dispose();
         }
     } else if (status == 2) {
-        cm.sendGetNumber("#b#t4031346##k is a precious iteml I cannot give it to you just like that. How about doing me a little favor? Then I'll give it to you. I'll sell the #b#t4031346##k to you for #b30,000 mesos#k each. Are you willing to make the purchase? How many would you like, then?", 0, 0, 99);
+        cm.sendGetNumber("#b#t4031346##k 是件珍贵的物品，我不能就这么给你。帮我个小忙怎么样？然后我就把它给你。我会以每个 #b30,000 金币#k 的价格卖给你 #b#t4031346##k。你愿意买吗？那要买多少个呢？", 0, 0, 99);
     } else if (status == 3) {
         if (selection == 0) {
             cm.sendOk("我不能卖给你0。");

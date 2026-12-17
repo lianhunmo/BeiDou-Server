@@ -99,7 +99,7 @@ function action(mode, type, selection) {
                         cm.sendOk("瞧！这就是马加提亚炼金术研究的顶峰！哈哈哈哈哈哈……");
                     } else if (state == 0) {
                         cm.sendOk("你们真是一群讨厌的家伙，哎。好吧，我向你们展示我的最新武器，由最优秀的炼金术带来，#r弗兰肯罗伊德#k。");
-                        eim.dropMessage(5, "Yulete: I present you my newest weapon, brought by the finest alchemy, Frankenroid!");
+                        eim.dropMessage(5, "尤莱特：献上我的最新武器——由最精妙的炼金术打造的科学怪人！");
 
                         var mapobj = eim.getMapInstance(926100401);
                         var bossobj = LifeFactory.getMonster(9300139);
@@ -111,7 +111,7 @@ function action(mode, type, selection) {
                         eim.setIntProperty("yuletePassed", -1);
                     } else {
                         cm.sendOk("你们这些家伙真是让人头疼，哎。好吧，我向你们展示我的最新武器，由阿尔卡德诺和泽纳米斯最精湛的炼金术结合而成，那些令马加提亚社会中无聊的人们禁止携带的东西，#rmighty Frankenroid#k！");
-                        eim.dropMessage(5, "Yulete: I present you my newest weapon, brought by the finest combined alchemy of Alcadno's and Zenumist's, those that the boring people of Magatia societies have banned to bring along, the mighty Frankenroid!!");
+                        eim.dropMessage(5, "尤莱特：献上我的最新武器——由阿尔卡诺与泽努米斯特最精妙的联合炼金术打造，正是玛加提亚那些无聊社团所禁止携带的、强大的科学怪人！！");
 
                         var mapobj = eim.getMapInstance(926100401);
                         var bossobj = LifeFactory.getMonster(9300140);

@@ -50,7 +50,7 @@ function action(mode, type, selection) {
                 cm.dispose();
                 return;
             }
-            cm.sendStyle("With our specialized service, you can see the way you'll look after the treatment in advance. What kind of a skin-treatment would you like to do? Go ahead and choose the style of your liking...", skin);
+            cm.sendStyle(""通过我们的特色服务，你可以提前看到护理后的模样。你想做哪种皮肤护理？请选择你喜欢的样式……"", skin);
         } else {
             cm.gainItem(5153010, -1);
             cm.setSkin(selection);

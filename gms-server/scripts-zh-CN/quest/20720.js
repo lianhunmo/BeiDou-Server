@@ -1,6 +1,6 @@
 /*
 	QUEST: Before the Mission in Perion Begins
-	NPC: Neinheart
+	NPC：Neinheart
 */
 
 var status = -1;

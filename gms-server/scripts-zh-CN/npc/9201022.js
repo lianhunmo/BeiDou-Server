@@ -19,7 +19,7 @@
     You should have received a copy of the GNU Affero General Public License
     along with this program.  If not, see <http://www.gnu.org/licenses/>.
 */
-/* NPC:     Thomas Swift
+/* NPC：    Thomas Swift
  * Maps:    100000000, 680000000
  * Author:  Moogra
  * Purpose: Amoria warper.

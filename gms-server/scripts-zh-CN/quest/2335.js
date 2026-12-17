@@ -1,6 +1,6 @@
 /*
 	QUEST: 消灭余党
-	NPC: 维奥莉塔
+	NPC：维奥莉塔
 */
 
 var status = -1;

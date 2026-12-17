@@ -21,7 +21,7 @@
 */
 /*
  *@Author:  Moogra
- *@NPC:     4th Job Bowman Advancement NPC
+ *@NPC：    4th Job Bowman Advancement NPC
  *@Purpose: Handles 4th job.
  */
 

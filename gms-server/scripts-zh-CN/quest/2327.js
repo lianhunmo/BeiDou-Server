@@ -1,6 +1,6 @@
 /*
 	QUEST: James's Whereabouts (3)
-	NPC: James
+	NPC：James
 	Why tf does this quest exist?!
 */
 

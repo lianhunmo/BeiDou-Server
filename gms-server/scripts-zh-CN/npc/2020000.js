@@ -23,10 +23,10 @@
 /* Vogen
 	El Nath: El Nath Market (211000100)
 	
-	Refining NPC: 
+	Refining NPC：
 	* Minerals
 	* Jewels
-	* Moon/Star Rocks
+	* Moon/星石s
 	* Crystals (including Dark)
 	* Processed Wood/Screws
 	* Arrows/Bronze Arrows/Steel Arrows

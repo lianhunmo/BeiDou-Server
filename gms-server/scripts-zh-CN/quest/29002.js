@@ -37,7 +37,7 @@ function start(mode, type, selection) {
             status++;
         else
             status--;
-        if (status == 0) {// Picture of Celebrity Medal(+blue text "Celebrity Medal"
+        if (status == 0) {// Picture of 名人勋章(+blue text "名人勋章"
             qm.sendAcceptDecline("#v1142003# #e#b#z1142003##k \r\n- 限时 30 天 \r\n- 需要: 人气提升1000 \r\n#n想要挑战这个头衔吗?");
         } else if (status == 1) {
             qm.sendNext("我会给你30天时间来完成目标.当你完成了回来找我.");

@@ -22,7 +22,7 @@
 /* Vicious
 	Victoria Road : Henesys Market (100000100)
 	
-	Refining NPC: 
+	Refining NPC：
 	* Bows - 10-40
 	* Crossbows - 12-50
 	* Archer Gloves - 10-60 + upgrades

@@ -22,7 +22,7 @@
 /* Author: Xterminator
 	NPC Name: 		Shanks
 	Map(s): 		Maple Road : Southperry (60000)
-	Description: 		Brings you to Victoria Island
+	Description: 		Brings you to 维多利亚岛
 */
 var status = 0;
 

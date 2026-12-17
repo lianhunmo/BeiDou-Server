@@ -1,5 +1,5 @@
 /*
-	NPC: Corner of the Magic Library
+	NPC：Corner of the Magic Library
 	MAP: Hidden Street - Magic Library (910110000)
 	QUEST: Maybe it's Grendel! (20718)
 */

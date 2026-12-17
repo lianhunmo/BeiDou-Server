@@ -22,7 +22,7 @@
 /* Rydole
 	Ludibrium : Toy Factory <Aparatus Room> (220020600)
 	
-	Refining NPC: 
+	Refining NPC：
 	* Level 30-50 weapons - Stimulator allowed
 */
 var status = 0;

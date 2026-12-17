@@ -1,6 +1,6 @@
 /*
 	QUEST: Re-acquiring Alcadno Cape
-	NPC: Maed
+	NPC：Maed
 */
 
 var status = -1;

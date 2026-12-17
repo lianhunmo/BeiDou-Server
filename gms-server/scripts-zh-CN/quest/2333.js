@@ -1,6 +1,6 @@
 /*
 	QUEST: Where's Violetta?
-	NPC: none
+	NPC：none
 */
 
 var status = -1;

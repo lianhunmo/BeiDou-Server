@@ -1,6 +1,6 @@
 /*
 	QUEST: Re-acquiring Zenumist Cape
-	NPC: Carson
+	NPC：Carson
 */
 
 var status = -1;

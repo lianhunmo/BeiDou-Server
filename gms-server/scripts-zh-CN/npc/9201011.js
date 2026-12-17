@@ -151,7 +151,7 @@ function action(mode, type, selection) {
                 var wstg = eim.getIntProperty("weddingStage");
 
                 if (wstg == 2) {
-"Awhoooooooooosh~, the guests have proclaimed their love to y'all. The time has come baby~, #rshould I make you Husband and Wife#k?"
+"呼~~~~，来宾们已经向你们宣告了爱意。时候到了，宝贝~，#r要我宣布你们成为夫妻吗#k？"
                     state = 1;
                 } else if (wstg == 1) {
                     cm.sendOk("哇-等一下，好吗？你的客人们正在给你们表达爱意。让我们来点动感，宝贝~~。");
@@ -179,7 +179,7 @@ function action(mode, type, selection) {
                     cm.sendOk("哇哦！现在这对夫妇的爱就像一个超级大闪亮的心一样！而且它将在这个节日之后继续下去。请准备好参加派对，宝贝~。跟着新婚夫妇的步伐走吧！");
                     cm.dispose();
                 } else {
-"It's now guys... Stay with your eyes and ears keened up! They are about to smooch it all over the place!!!"
+"现在，各位……睁大眼睛、竖起耳朵！他们要开始到处亲亲了！！！"
                     cm.dispose();
                 }
             }
@@ -249,12 +249,12 @@ function action(mode, type, selection) {
 
                                         giveCoupleBlessings(eim, player, partner);
 
-                                        cm.getMap().dropMessage(6, "Wayne: I'll call it out right now, and it shall go on: you guys are the key of the other's lock, a lace of a pendant. That's it, snog yourselves!");
+                                        cm.getMap().dropMessage(6, "韦恩：我现在就宣布，婚礼继续进行：你们彼此就像对方的钥匙与锁，就像吊坠上的系带。就这样，亲吻彼此吧！");
                                         eim.schedule("showMarriedMsg", 2 * 1000);
                                     }
                                 } else {
                                     eim.setIntProperty("confirmedVows", player.getId());
-                                    cm.getMap().dropMessage(6, "Wedding Assistant: " + player.getName() + " has confirmed vows! Alright, one step away to make it official. Tighten your seatbelts!");
+                                    cm.getMap().dropMessage(6, "婚礼助理：" + player.getName() + "已经确认了誓言！好的，只差一步就能正式结为夫妻了。系好安全带！");
                                 }
 
                                 break;

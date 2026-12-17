@@ -1,7 +1,7 @@
 /*
 	Author: Kevin
-	Quest: Zombie Mushroom Signal 3 (2251)
-	NPC: The Rememberer (1061011)
+	任务：Zombie Mushroom Signal 3 (2251)
+	NPC：The Rememberer (1061011)
 	Item: Recording Charm (4032399)
 */
 

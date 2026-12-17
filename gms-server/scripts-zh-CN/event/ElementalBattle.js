@@ -69,7 +69,7 @@ function setEventRequirements() {
         reqStr += minLevel;
     }
 
-    reqStr += "\r\n    For #rmagicians only#k.";
+    reqStr += "\r\n    仅限#r魔法师#k。";
 
     reqStr += "\r\n   时间限制: ";
     reqStr += eventTime + " 分钟";

@@ -85,7 +85,7 @@ function action(mode, type, selection) {
                         cm.dispose();
                     } else {
                         var qsize = em.getQueueSize();
-                        cm.sendYesNo(((qsize > 0) ? "There is currently #r" + qsize + "#k guilds queued on. " : "") + "Do you wish for your guild to join this queue?");
+                        cm.sendYesNo(((qsize > 0) ? "目前有 #r" + qsize + "#k 个公会正在排队。" : "") + "Do you wish for your guild to join this queue?");
                     }
                 }
             } else if (selection == 1) {
@@ -108,12 +108,12 @@ function action(mode, type, selection) {
                 cm.dispose();
             } else {
                 var reqStr = "";
-                reqStr += "\r\n\r\n    Team requirements:\r\n\r\n";
-                reqStr += "     - 1 team member #rbelow or equal level 30#k.\r\n";
-                reqStr += "     - 1 team member who is a #rThief with Dark Sight#k skill and #rmaxed Haste#k.\r\n";
-                reqStr += "     - 1 team member who is a Magician with #rmaxed Teleport#k.\r\n";
-                reqStr += "     - 1 team member who is a #rlong ranged attacker#k like Bowman, Assassin, or Gunslinger.\r\n";
-                reqStr += "     - 1 team member with #rgood jumping skills#k like Assassin with maxed Flash Jump or Gunslinger with Wings.\r\n";
+                reqStr += "\r\n\r\n    队伍要求：\r\n\r\n";
+                reqStr += "     - 1 名等级 #r30 级或以下#k的队员。\r\n";
+                reqStr += "     - 1 名拥有#r暗影斗篷#k技能且#r满级极速#k的#r飞侠#k队员。\r\n";
+                reqStr += "     - 1 名拥有#r满级瞬间移动#k的魔法师队员。\r\n";
+                reqStr += "     - 1 名#r远程攻击#k队员，例如弓箭手、刺客或枪手。\r\n";
+                reqStr += "     - 1 名#r跳跃能力出众#k的队员，例如满级闪跃的刺客或拥有翅膀的枪手。\r\n";
 
                 cm.sendOk("#e#b<公会任务：沙连尼安遗迹>#k#n\r\n与你的公会成员一起合作，试图从骷髅的掌控中夺回鲁比安，通过团队合作克服沙连尼安墓穴内等待的许多谜题和挑战。完成任务实例后可以获得丰厚的奖励，并为你的公会积累公会点数。");
                 cm.dispose();

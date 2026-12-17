@@ -18,7 +18,7 @@
     along with this program.  If not, see <http://www.gnu.org/licenses/>.
 */
 /* 
-	Quest: Hughes the Fuse's Basic of Theory of Science
+	任务：Hughes the Fuse's Basic of Theory of Science
  */
 
 var status = -1;

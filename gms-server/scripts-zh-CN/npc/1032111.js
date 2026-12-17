@@ -1,5 +1,5 @@
 /*
-	NPC: Small Tree Stump
+	NPC：Small Tree Stump
 	MAP: Victoria Road - Top of the Tree That Grew (101010103)
 	QUEST: Maybe it's Arwen! (20716)
 */

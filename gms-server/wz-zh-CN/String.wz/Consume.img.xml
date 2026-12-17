@@ -1,20 +1,20 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <imgdir name="Consume.img">
     <imgdir name="2023000">
-        <string name="name" value="Sharenian Grounds : Fortitude" />
-        <string name="desc" value="From the ancient remains, an unknown blessing grants you fortitude. Increases Weapon Attack &amp; Weapon Defense." />
+        <string name="name" value="沙雷尼安遗迹：坚韧" />
+        <string name="desc" value="来自远古遗迹的未知祝福赋予你坚韧。提升武器攻击力与武器防御力。" />
     </imgdir>
     <imgdir name="2023001">
-        <string name="name" value="Sharenian Grounds : Intellect" />
-        <string name="desc" value="From the ancient remains, an unknown blessing grants you intellect. Increases Magic Attack &amp; Magic Defense." />
+        <string name="name" value="沙雷尼安遗迹：智慧" />
+        <string name="desc" value="来自远古遗迹的未知祝福赋予你智慧。提升魔法攻击力与魔法防御力。" />
     </imgdir>
     <imgdir name="2023002">
-        <string name="name" value="Sharenian Grounds : Endurance" />
-        <string name="desc" value="From the ancient remains, an unknown blessing grants you endurance. Increases Weapon Defense &amp; Magic Defense." />
+        <string name="name" value="沙雷尼安遗迹：耐力" />
+        <string name="desc" value="来自远古遗迹的未知祝福赋予你耐力。提升武器防御力与魔法防御力。" />
     </imgdir>
     <imgdir name="2023003">
-        <string name="name" value="Sharenian Grounds : Swiftness" />
-        <string name="desc" value="From the ancient remains, an unknown blessing grants you swiftness. Increases Accuracy &amp; Avoidability." />
+        <string name="name" value="沙雷尼安遗迹：迅捷" />
+        <string name="desc" value="来自远古遗迹的未知祝福赋予你迅捷。提升命中率与回避率。" />
     </imgdir>
     <imgdir name="2000004">
         <string name="name" value="特殊药水" />
@@ -1188,20 +1188,20 @@
         <string name="desc" value="拥有神秘力量的，蓝色光泽的水\n晶碎片\n5分钟内命中率上升5" />
     </imgdir>
     <imgdir name="2022261">
-        <string name="name" value="Stuffing Scoop" />
-        <string name="desc" value="A delicious scoop of stuffing. This treat comes around only once in a while so eat it up before it gets cold. \n[Restores 600 HP/ 600 MP]" />
+        <string name="name" value="填料一勺" />
+        <string name="desc" value="美味的一勺填料。这种美味可不是常有，趁凉掉前快吃吧。 \n[恢复 600 HP/ 600 MP]" />
     </imgdir>
     <imgdir name="2022262">
-        <string name="name" value="Cranberry Sauce" />
-        <string name="desc" value="This delicious cranberry sauce complements almost any meal! \n[Gives + 30 Magic Attack for 3 minutes]" />
+        <string name="name" value="蔓越莓酱" />
+        <string name="desc" value="这款美味的蔓越莓酱几乎能搭配任何餐点！ \n[3 分钟内魔法攻击力 + 30]" />
     </imgdir>
     <imgdir name="2022263">
-        <string name="name" value="Mashed Potato" />
-        <string name="desc" value="It looks like someone dropped this potato. \n[Restores 800 HP]" />
+        <string name="name" value="土豆泥" />
+        <string name="desc" value="看来有人把这个土豆掉在地上了。 \n[恢复 800 HP]" />
     </imgdir>
     <imgdir name="2022264">
-        <string name="name" value="Gravy" />
-        <string name="desc" value="The only thing better than a gravy boat is a gravy train. \n[Restores 800 MP]" />
+        <string name="name" value="肉汁" />
+        <string name="desc" value="比肉汁船更好的只有肉汁列车。 \n[恢复 800 MP]" />
     </imgdir>
     <imgdir name="2022265">
         <string name="name" value="金鱼面包" />
@@ -1292,32 +1292,32 @@
         <string name="desc" value="15分钟内，物理攻击力上升20，\n魔法攻击力上升30" />
     </imgdir>
     <imgdir name="2022305">
-        <string name="name" value="Taru Face Paint" />
-        <string name="desc" value="This mystical camouflage allows the user to blend into his or her surroundings. [Gives +100 Avoidability for 5 minutes.]" />
+        <string name="name" value="塔鲁面部彩绘" />
+        <string name="desc" value="这种神秘伪装能让使用者融入周围环境。[5 分钟内回避率 +100。]" />
     </imgdir>
     <imgdir name="2022306">
-        <string name="name" value="Primal Brew" />
-        <string name="desc" value="A mixture made from an ancient Taru shaman recipe.  Instills warriors with the primal strength of the Jungle Spirit. [Gives +35 Weapon Attack, +10 Accuracy for 20 minutes.]" />
+        <string name="name" value="原始药剂" />
+        <string name="desc" value="按古代塔鲁萨满的配方调制而成的混合药剂。为战士注入丛林之灵的原始力量。[20 分钟内武器攻击力 +35、命中率 +10。]" />
     </imgdir>
     <imgdir name="2022307">
-        <string name="name" value="Spirit Herbs" />
-        <string name="desc" value="Special incense used by ancient Taru shamans for communion rituals with the Jungle Spirit. [Gives +90 Magic Attack for 20 minutes.]" />
+        <string name="name" value="灵魂香草" />
+        <string name="desc" value="古代塔鲁萨满在与丛林之灵沟通的仪式中使用的特制香料。[20 分钟内魔法攻击力 +90。]" />
     </imgdir>
     <imgdir name="2022308">
-        <string name="name" value="Jungle Juice" />
-        <string name="desc" value="A delicious natural beverage made from a secret blend of jungle fruits, flowers, roots, and vines. The perfect thing to fuel a Taru brave through a long jungle trek!  [Restores 1000 HP and 2000 MP.]" />
+        <string name="name" value="丛林果汁" />
+        <string name="desc" value="由丛林果实、花朵、根茎与藤蔓的秘密配方制成的美味天然饮品。正是让塔鲁勇士支撑过漫长丛林跋涉的完美补给！  [恢复 1000 HP 和 2000 MP。]" />
     </imgdir>
     <imgdir name="2022309">
         <string name="name" value="寻宝便签" />
         <string name="desc" value="为了纪念冒险岛4周年，在世界\n各地撒下的寻宝便签，便签里写\n着奖品的名字" />
     </imgdir>
     <imgdir name="2022310">
-        <string name="name" value="Chocolate Cream Cupcake" />
-        <string name="desc" value="A delicious chocolate cupcake with vanilla cream filling. One taste and you'll be hooked!  [Restores 300 HP &amp; MP, and gives +30 Accuracy, +30 Speed, and +30 Jump for 3 minutes.]" />
+        <string name="name" value="巧克力奶油杯子蛋糕" />
+        <string name="desc" value="内含香草奶油的美味巧克力杯子蛋糕。尝一口就会上瘾！  [恢复 300 HP 与 MP，并在 3 分钟内命中率 +30、移动速度 +30、跳跃力 +30。]" />
     </imgdir>
     <imgdir name="2022311">
-        <string name="name" value="Big Cream Puff" />
-        <string name="desc" value="A rare, tasty dessert. Known as the 'Warrior's Dessert' to some and the 'Fattening Treat' to others. [Gives +30 Weapon Attack for 3 minutes.]" />
+        <string name="name" value="大奶油泡芙" />
+        <string name="desc" value="稀有美味的甜点。有人称它为“战士的甜点”，也有人称它为“增肥小食”。[3 分钟内武器攻击力 +30。]" />
     </imgdir>
     <imgdir name="2022332">
         <string name="name" value="工作人员O的激励" />
@@ -1392,20 +1392,20 @@
         <string name="desc" value="雪精灵送给我的礼物\n15分钟内移动力、跳跃力提高\n10" />
     </imgdir>
     <imgdir name="2022439">
-        <string name="name" value="Elixir of Darkness" />
-        <string name="desc" value="A mysterious concoction of herbs brewed deep within the mountains of El Nath. [Gives +200 Magic Attack, -25 Defense for 5 minutes.]" />
+        <string name="name" value="黑暗万灵药" />
+        <string name="desc" value="在埃纳斯山脉深处熬制的神秘草药配方。[5 分钟内魔法攻击力 +200、防御力 -25。]" />
     </imgdir>
     <imgdir name="2022440">
-        <string name="name" value="Gold Dust" />
-        <string name="desc" value="Ancient dust found long ago by the miners in El Nath. [Gives +20 Defense for 5 minutes.]" />
+        <string name="name" value="金粉" />
+        <string name="desc" value="很久以前由埃纳斯矿工发现的古老粉尘。[5 分钟内防御力 +20。]" />
     </imgdir>
     <imgdir name="2022441">
-        <string name="name" value="Adonis Cauldron" />
-        <string name="desc" value="A rather clumsy attempt at potion creation by Adonis. Still useful in the hands of a skilled warrior. [Gives +40 Weapon Attack, +50 Avoidability, -30 Defense for 10 minutes.]" />
+        <string name="name" value="阿多尼斯坩埚" />
+        <string name="desc" value="阿多尼斯相当笨拙的药水尝试。在熟练战士手中仍然很有用。[10 分钟内武器攻击力 +40、回避率 +50、防御力 -30。]" />
     </imgdir>
     <imgdir name="2022443">
-        <string name="name" value="Fireworks" />
-        <string name="desc" value="The fireworks for celebrating MV's defeat. Speed +5, Physical &amp; Magic Attack +5 for 20 min." />
+        <string name="name" value="烟花" />
+        <string name="desc" value="庆祝 MV 战败的烟花。20 分钟内移动速度 +5、物理与魔法攻击力 +5。" />
     </imgdir>
     <imgdir name="2022444">
         <string name="name" value="米哈尔之祝福" />
@@ -1440,8 +1440,8 @@
         <string name="desc" value="完成冒险骑士团之书，精灵之力\n包围并祝福着我\n10分钟内攻击力提升10、物理防\n御力提升80、移动速度提升5" />
     </imgdir>
     <imgdir name="2022538">
-        <string name="name" value="Red Easter Egg" />
-        <string name="desc" value="A freshly boiled egg colored in red. Recovers 400 HP and MP." />
+        <string name="name" value="红色复活节彩蛋" />
+        <string name="desc" value="刚煮好并染成红色的鸡蛋。恢复 400 HP 和 MP。" />
     </imgdir>
     <imgdir name="2030000">
         <string name="name" value="回城卷轴" />
@@ -4423,20 +4423,20 @@
         <string name="desc" value="召唤怪物入侵第4~~第7阶段的\n怪物各1只。" />
     </imgdir>
     <imgdir name="2109000">
-        <string name="name" value="Monster Marble" />
-        <string name="desc" value="A marble that contains poisoned monsters. Use it to bring out the poisoned monster from the marble." />
+        <string name="name" value="怪物弹珠" />
+        <string name="desc" value="装有中毒怪物的弹珠。使用后可将中毒怪物从弹珠中放出。" />
     </imgdir>
     <imgdir name="2109001">
-        <string name="name" value="1st Monster Marble" />
-        <string name="desc" value="A marble that contains poisoned monsters on the 1st floor. Use it to bring out the poisoned monster from the marble." />
+        <string name="name" value="一层怪物弹珠" />
+        <string name="desc" value="装有 1 层中毒怪物的弹珠。使用后可将中毒怪物从弹珠中放出。" />
     </imgdir>
     <imgdir name="2109002">
-        <string name="name" value="2nd Monster Marble" />
-        <string name="desc" value="A marble that contains poisoned monsters on the 2nd floor. Use it to bring out the poisoned monster from the marble." />
+        <string name="name" value="二层怪物弹珠" />
+        <string name="desc" value="装有 2 层中毒怪物的弹珠。使用后可将中毒怪物从弹珠中放出。" />
     </imgdir>
     <imgdir name="2109003">
-        <string name="name" value="3rd Monster Marble" />
-        <string name="desc" value="A marble that contains poisoned monsters on the 3rd floor. Use it to bring out the poisoned monster from the marble." />
+        <string name="name" value="三层怪物弹珠" />
+        <string name="desc" value="装有 3 层中毒怪物的弹珠。使用后可将中毒怪物从弹珠中放出。" />
     </imgdir>
     <imgdir name="2120000">
         <string name="name" value="宠物食品" />
@@ -4507,12 +4507,12 @@
         <string name="desc" value="因年老的矮人族克隆的秘术暂时\n变成龙的造型。可以飞向天空。" />
     </imgdir>
     <imgdir name="2210032">
-        <string name="name" value="Cody's Picture" />
-        <string name="desc" value="A picture given by Cody of himself.  I get a feeling something fun will happen when I use it." />
+        <string name="name" value="科迪的照片" />
+        <string name="desc" value="科迪送给你的他的照片。总觉得用它会遇到什么有趣的事。" />
     </imgdir>
     <imgdir name="2210033">
-        <string name="name" value="Cake Picture" />
-        <string name="desc" value="A picture of a delicious cake that Cody gave as a gift.  I get a feeling something funny with happen when I use it." />
+        <string name="name" value="蛋糕照片" />
+        <string name="desc" value="科迪作为礼物送的美味蛋糕照片。总觉得用它会遇到什么好玩的事。" />
     </imgdir>
     <imgdir name="2211000">
         <string name="name" value="克里夫的特殊药水" />
@@ -4563,16 +4563,16 @@
         <string name="desc" value="把中毒的怪物装进去，使其得到\n净化的特殊的魔法之珠。" />
     </imgdir>
     <imgdir name="2270005">
-        <string name="name" value="1st Transparent Marble" />
-        <string name="desc" value="A special magic marble that can contain a poisoned monster on the 1st floor." />
+        <string name="name" value="一层透明弹珠" />
+        <string name="desc" value="可收纳 1 层中毒怪物的特殊魔法弹珠。" />
     </imgdir>
     <imgdir name="2270006">
-        <string name="name" value="2nd Transparent Marble" />
-        <string name="desc" value="A special magic marble that can contain a poisoned monster on the 2nd floor." />
+        <string name="name" value="二层透明弹珠" />
+        <string name="desc" value="可收纳 2 层中毒怪物的特殊魔法弹珠。" />
     </imgdir>
     <imgdir name="2270007">
-        <string name="name" value="3rd Transparent Marble" />
-        <string name="desc" value="A special magic marble that can contain a poisoned monster on the 3rd floor." />
+        <string name="name" value="三层透明弹珠" />
+        <string name="desc" value="可收纳 3 层中毒怪物的特殊魔法弹珠。" />
     </imgdir>
     <imgdir name="2280000">
         <string name="name" value="熔岩瓶" />
@@ -6044,16 +6044,16 @@
         <string name="desc" value="答对冒险骑士团有关的问题，可\n以获得幸运。点击即可进行挑战\n。" />
     </imgdir>
     <imgdir name="2022554">
-        <string name="name" value="Independence Day Firecracker 1" />
-        <string name="desc" value="This firecracker has been specially made to celebrate July 4th, 1776, our Independence Day. For 10 minutes, Speed and Jump increase by 5." />
+        <string name="name" value="独立纪念日鞭炮 1" />
+        <string name="desc" value="为庆祝我们的独立纪念日——1776 年 7 月 4 日——特别制作的鞭炮。10 分钟内移动速度与跳跃力提升 5。" />
     </imgdir>
     <imgdir name="2022555">
-        <string name="name" value="Independence Day Firecracker 2" />
-        <string name="desc" value="This firecracker has been specially made to celebrate July 4th, 1776, our Independence Day. For 10 minutes, Attack and Magic increase by 5." />
+        <string name="name" value="独立纪念日鞭炮 2" />
+        <string name="desc" value="为庆祝我们的独立纪念日——1776 年 7 月 4 日——特别制作的鞭炮。10 分钟内攻击力与魔法攻击力提升 5。" />
     </imgdir>
     <imgdir name="2022556">
-        <string name="name" value="Independence Day Firecracker 3" />
-        <string name="desc" value="This firecracker has been specially made to celebrate July 4th, 1776, our Independence Day. For 10 minutes, Def. and Magic Def. increase by 10." />
+        <string name="name" value="独立纪念日鞭炮 3" />
+        <string name="desc" value="为庆祝我们的独立纪念日——1776 年 7 月 4 日——特别制作的鞭炮。10 分钟内防御力与魔法防御力提升 10。" />
     </imgdir>
     <imgdir name="2000020">
         <string name="name" value="高级职业红色药水" />
@@ -6900,16 +6900,16 @@
         <string name="desc" value="为头盔增加生命值属性\n#c成功率100%\n最大HP+15#" />
     </imgdir>
     <imgdir name="2101200">
-        <string name="name" value="GMEvent_Horntail's Left Head" />
-        <string name="desc" value="GMEvent_Horntail's Left Head" />
+        <string name="name" value="GM活动_角龙左头" />
+        <string name="desc" value="GM活动_角龙左头" />
     </imgdir>
     <imgdir name="2101201">
-        <string name="name" value="GMEvent_Horntail's Right Head" />
-        <string name="desc" value="GMEvent_Horntail's Right Head" />
+        <string name="name" value="GM活动_角龙右头" />
+        <string name="desc" value="GM活动_角龙右头" />
     </imgdir>
     <imgdir name="2101202">
-        <string name="name" value="GMEvent_Pink Bean" />
-        <string name="desc" value="GMEvent_Pink Bean" />
+        <string name="name" value="GM活动_粉红熊" />
+        <string name="desc" value="GM活动_粉红熊" />
     </imgdir>
     <imgdir name="2022481">
         <string name="name" value="怦怦跳的心" />
@@ -7472,12 +7472,12 @@
         <string name="desc" value="召唤人偶师" />
     </imgdir>
     <imgdir name="2101110">
-        <string name="name" value="Monster Summoning Sack(Leviathan)" />
-        <string name="desc" value="Summons 1 Leviathan." />
+        <string name="name" value="怪物召唤袋（利维坦）" />
+        <string name="desc" value="召唤 1 只利维坦。" />
     </imgdir>
     <imgdir name="2210004">
-        <string name="name" value="Blue Ribbon Pig Piece" />
-        <string name="desc" value="A crystal piece that resembles Blue Ribbon Pig. When used, the crystal will melt into the body, and its mythical power will transform the user into Blue Ribbon Pig. This mythical power will last for an hour." />
+        <string name="name" value="蓝丝带猪碎片" />
+        <string name="desc" value="外形酷似蓝丝带猪的水晶碎片。使用后水晶会融入身体，其神秘力量会将使用者变成蓝丝带猪。这种神秘力量可持续一小时。" />
     </imgdir>
     <imgdir name="2100900">
         <string name="name" value="疑问的召唤包" />
@@ -7692,96 +7692,96 @@
         <string name="desc" value="为头盔增加体力属性\n#c成功率50%\n最大HP+35#" />
     </imgdir>
     <imgdir name="2101207">
-        <string name="name" value="A Parasite Summoning Sack" />
-        <string name="Desc" value="Summons A Parasite" />
+        <string name="name" value="寄生虫召唤袋" />
+        <string name="Desc" value="召唤一只寄生虫" />
     </imgdir>
     <imgdir name="2101208">
-        <string name="name" value="Andras Summoning Sack" />
-        <string name="Desc" value="Summons Andras" />
+        <string name="name" value="安德拉斯召唤袋" />
+        <string name="Desc" value="召唤安德拉斯" />
     </imgdir>
     <imgdir name="2101209">
-        <string name="name" value="Marbas Summoning Sack" />
-        <string name="Desc" value="Summons Marbas" />
+        <string name="name" value="马巴斯召唤袋" />
+        <string name="Desc" value="召唤马巴斯" />
     </imgdir>
     <imgdir name="2101210">
-        <string name="name" value="Amdusias Summoning Sack" />
-        <string name="Desc" value="Summons Amdusias" />
+        <string name="name" value="安杜西亚斯召唤袋" />
+        <string name="Desc" value="召唤安杜西亚斯" />
     </imgdir>
     <imgdir name="2101211">
-        <string name="name" value="Valefor Summoning Sack" />
-        <string name="Desc" value="Summons Valefor" />
+        <string name="name" value="瓦雷佛召唤袋" />
+        <string name="Desc" value="召唤瓦雷佛" />
     </imgdir>
     <imgdir name="2101212">
-        <string name="name" value="Crocell Summoning Sack" />
-        <string name="Desc" value="Summons Crocell" />
+        <string name="name" value="克罗塞尔召唤袋" />
+        <string name="Desc" value="召唤克罗塞尔" />
     </imgdir>
     <imgdir name="2101213">
-        <string name="name" value="Astaroth Summoning Sack" />
-        <string name="Desc" value="Summons Astaroth" />
+        <string name="name" value="阿斯塔罗特召唤袋" />
+        <string name="Desc" value="召唤阿斯塔罗特" />
     </imgdir>
     <imgdir name="2022623">
-        <string name="name" value="Seasoned Frog Eggs and Mushrooms" />
-        <string name="desc" value="A stinky dish made with Cursed Frog Eggs. Increases 400 HP if eaten." />
+        <string name="name" value="调味蛙卵与蘑菇" />
+        <string name="desc" value="用诅咒蛙卵做的臭气料理。食用后增加 400 HP。" />
     </imgdir>
     <imgdir name="2022624">
-        <string name="name" value="Bloody Mushroom Wine" />
-        <string name="desc" value="A non-alcoholic wine made by the Witch using Cursed Cat Spittle. Increases 200 MP when consumed." />
+        <string name="name" value="血色蘑菇酒" />
+        <string name="desc" value="魔女用诅咒猫口水制作的无酒精酒。饮用后增加 200 MP。" />
     </imgdir>
     <imgdir name="2022625">
-        <string name="name" value="Slimy Canape" />
-        <string name="desc" value="A creepy and slimy Canape that the Witch has made for you. Increases Weapon ATT and Weapon DEF +15 for 15 minutes." />
+        <string name="name" value="黏滑点心" />
+        <string name="desc" value="魔女为你制作的诡异又黏滑的点心。15 分钟内武器攻击力与武器防御力 +15。" />
     </imgdir>
     <imgdir name="2022626">
-        <string name="name" value="Zingy Kabab" />
-        <string name="desc" value="A suspiciously sharp-tasting Kabab that the Witch has made for you.  Increases Magic ATT And Magic DEF +15 for 15 minutes." />
+        <string name="name" value="酸爽烤肉串" />
+        <string name="desc" value="魔女为你制作的味道酸得可疑的烤肉串。15 分钟内魔法攻击力与魔法防御力 +15。" />
     </imgdir>
     <imgdir name="2022627">
-        <string name="name" value="Swamp Wrap" />
-        <string name="desc" value="The Witch's wrap dish that fills your mouth with the aroma of the swamp with each bite. Increases Weapon ATT and Weapon DEF +25 for 15 minutes." />
+        <string name="name" value="沼泽卷饼" />
+        <string name="desc" value="魔女的卷饼料理，每咬一口都让口中充满沼泽的香气。15 分钟内武器攻击力与武器防御力 +25。" />
     </imgdir>
     <imgdir name="2022628">
-        <string name="name" value="Rough Leather Steak" />
-        <string name="desc" value="A rough leather steak that the Witch has carefully grilled for you. Increases Magic ATT And Magic Defense +25 for 15 minutes." />
+        <string name="name" value="粗皮牛排" />
+        <string name="desc" value="魔女为你精心烤制的粗皮牛排。15 分钟内魔法攻击力与魔法防御力 +25。" />
     </imgdir>
     <imgdir name="2022629">
-        <string name="name" value="Witch's Special Stew" />
-        <string name="desc" value="The Witch's special stew that gives off a sour stink. Increases Weapon and Magic ATT +40, Weapons and Magic DEF +100, and Speed and Jump +15 for 15 minutes." />
+        <string name="name" value="魔女特制浓汤" />
+        <string name="desc" value="散发酸臭味的魔女特制浓汤。15 分钟内武器与魔法攻击力 +40、武器与魔法防御力 +100、移动速度与跳跃力 +15。" />
     </imgdir>
     <imgdir name="2049113">
-        <string name="name" value="Normal Witch Scroll" />
-        <string name="desc" value="A scroll that, depending on chance, will either improve or worsen the Talking Witch Hat or Broomstick obtained from the Witch." />
+        <string name="name" value="普通魔女卷轴" />
+        <string name="desc" value="视运气而定，可改善或恶化从魔女处获得的会说话魔女帽或扫帚的卷轴。" />
     </imgdir>
     <imgdir name="2049114">
-        <string name="name" value="Witch's Belt Scroll" />
-        <string name="desc" value="A scroll that, depending on chance, will either improve or worsen the Witch's Belts obtained from the Witch." />
+        <string name="name" value="魔女腰带卷轴" />
+        <string name="desc" value="视运气而定，可改善或恶化从魔女处获得的魔女腰带的卷轴。" />
     </imgdir>
     <imgdir name="2101203">
-        <string name="name" value="Suspicious Black Sack" />
-        <string name="desc" value="A sack that Cassandra gave you as a gift. On it appears a note that reads &quot;Open with Friends.&quot;" />
+        <string name="name" value="可疑黑袋" />
+        <string name="desc" value="卡桑德拉送给你的袋子。上面写着“与朋友一起打开”。" />
     </imgdir>
     <imgdir name="2101204">
-        <string name="name" value="Olivia (30) Monster Sack" />
-        <string name="desc" value="Sack containing a Lv. 30 Olivia." />
+        <string name="name" value="奥莉维亚（30）怪物袋" />
+        <string name="desc" value="装有 30 级奥莉维亚的袋子。" />
     </imgdir>
     <imgdir name="2101205">
-        <string name="name" value="Olivia (50) Monster Sack" />
-        <string name="desc" value="Sack containing a Lv. 50 Olivia." />
+        <string name="name" value="奥莉维亚（50）怪物袋" />
+        <string name="desc" value="装有 50 级奥莉维亚的袋子。" />
     </imgdir>
     <imgdir name="2101206">
-        <string name="name" value="Olivia (70) Monster Sack" />
-        <string name="desc" value="Sack containing a Lv. 70 Olivia." />
+        <string name="name" value="奥莉维亚（70）怪物袋" />
+        <string name="desc" value="装有 70 级奥莉维亚的袋子。" />
     </imgdir>
     <imgdir name="2210043">
-        <string name="name" value="Leech Costume" />
-        <string name="desc" value="An offensive-looking leech costume. Can be worn to trick your friends." />
+        <string name="name" value="水蛭服装" />
+        <string name="desc" value="看起来令人反感的水蛭服装。穿上它可以捉弄朋友。" />
     </imgdir>
     <imgdir name="2022634">
-        <string name="name" value="Turkey Leg" />
-        <string name="desc" value="A huge roasted turkey leg. It's so big that it seems like it would take all day to finish eating.\n[Gives +30 Physical Attack for 3 minutes]" />
+        <string name="name" value="火鸡腿" />
+        <string name="desc" value="巨大的烤火鸡腿。它大得好像一整天都吃不完。\n[3 分钟内物理攻击力 +30]" />
     </imgdir>
     <imgdir name="2101236">
-        <string name="name" value="GMEvent_Pink Bean2" />
-        <string name="desc" value="GMEvent_Pink Bean2" />
+        <string name="name" value="GM活动_粉红熊2" />
+        <string name="desc" value="GM活动_粉红熊2" />
     </imgdir>
     <imgdir name="2000022">
         <string name="name" value="里恩特制红药水" />
@@ -8280,16 +8280,16 @@
         <string name="desc" value="为短枪增加物理攻击力属性\n#c成功率50%\n物理攻击力+5、敏捷+1、运气+1\n#" />
     </imgdir>
     <imgdir name="2022544">
-        <string name="name" value="White Elixir" />
-        <string name="desc" value="A legendary potion. \nRecovers 50% HP and MP and cancels abnormal statuses. It can recover all abnormal statuses." />
+        <string name="name" value="白色万灵药" />
+        <string name="desc" value="传说中的药水。 \n恢复 50% HP 和 MP 并解除异常状态。它可以恢复所有异常状态。" />
     </imgdir>
     <imgdir name="2022545">
-        <string name="name" value="Dynamite Drink EX" />
-        <string name="desc" value="A drink with &quot;Energy Boost&quot; written on the label. Consuming this drink will grant ATT +25, MP +30, DEF +30, and Jump +10 for 30 minutes." />
+        <string name="name" value="炸药饮料 EX" />
+        <string name="desc" value="标签上写着“能量爆发”的饮料。饮用后 30 分钟内攻击力 +25、MP +30、防御力 +30、跳跃力 +10。" />
     </imgdir>
     <imgdir name="2022546">
-        <string name="name" value="Energy Drink" />
-        <string name="desc" value="Consuming this drink will increase MAX HP for a set amount of time." />
+        <string name="name" value="能量饮料" />
+        <string name="desc" value="饮用后可在一定时间内提升最大 HP。" />
     </imgdir>
     <imgdir name="2430032">
         <string name="name" value="黑袋" />
@@ -9128,104 +9128,104 @@
         <string name="desc" value="以50%概率提高#c冒险岛勇士#技能\n的能手级别到30\n职业：4转全职业\n条件：#c技能等级15级以上#" />
     </imgdir>
     <imgdir name="2022303">
-        <string name="name" value="MISSING NAME" />
-        <string name="desc" value="MISSING INFO" />
+        <string name="name" value="缺少名称" />
+        <string name="desc" value="缺少信息" />
     </imgdir>
     <imgdir name="2100141">
-        <string name="name" value="MISSING NAME" />
-        <string name="desc" value="MISSING INFO" />
+        <string name="name" value="缺少名称" />
+        <string name="desc" value="缺少信息" />
     </imgdir>
     <imgdir name="2100142">
-        <string name="name" value="MISSING NAME" />
-        <string name="desc" value="MISSING INFO" />
+        <string name="name" value="缺少名称" />
+        <string name="desc" value="缺少信息" />
     </imgdir>
     <imgdir name="2100143">
-        <string name="name" value="MISSING NAME" />
-        <string name="desc" value="MISSING INFO" />
+        <string name="name" value="缺少名称" />
+        <string name="desc" value="缺少信息" />
     </imgdir>
     <imgdir name="2100144">
-        <string name="name" value="MISSING NAME" />
-        <string name="desc" value="MISSING INFO" />
+        <string name="name" value="缺少名称" />
+        <string name="desc" value="缺少信息" />
     </imgdir>
     <imgdir name="2100145">
-        <string name="name" value="MISSING NAME" />
-        <string name="desc" value="MISSING INFO" />
+        <string name="name" value="缺少名称" />
+        <string name="desc" value="缺少信息" />
     </imgdir>
     <imgdir name="2100146">
-        <string name="name" value="MISSING NAME" />
-        <string name="desc" value="MISSING INFO" />
+        <string name="name" value="缺少名称" />
+        <string name="desc" value="缺少信息" />
     </imgdir>
     <imgdir name="2100147">
-        <string name="name" value="MISSING NAME" />
-        <string name="desc" value="MISSING INFO" />
+        <string name="name" value="缺少名称" />
+        <string name="desc" value="缺少信息" />
     </imgdir>
     <imgdir name="2100148">
-        <string name="name" value="MISSING NAME" />
-        <string name="desc" value="MISSING INFO" />
+        <string name="name" value="缺少名称" />
+        <string name="desc" value="缺少信息" />
     </imgdir>
     <imgdir name="2100149">
-        <string name="name" value="MISSING NAME" />
-        <string name="desc" value="MISSING INFO" />
+        <string name="name" value="缺少名称" />
+        <string name="desc" value="缺少信息" />
     </imgdir>
     <imgdir name="2100150">
-        <string name="name" value="MISSING NAME" />
-        <string name="desc" value="MISSING INFO" />
+        <string name="name" value="缺少名称" />
+        <string name="desc" value="缺少信息" />
     </imgdir>
     <imgdir name="2100151">
-        <string name="name" value="MISSING NAME" />
-        <string name="desc" value="MISSING INFO" />
+        <string name="name" value="缺少名称" />
+        <string name="desc" value="缺少信息" />
     </imgdir>
     <imgdir name="2100166">
-        <string name="name" value="MISSING NAME" />
-        <string name="desc" value="MISSING INFO" />
+        <string name="name" value="缺少名称" />
+        <string name="desc" value="缺少信息" />
     </imgdir>
     <imgdir name="2100901">
-        <string name="name" value="MISSING NAME" />
-        <string name="desc" value="MISSING INFO" />
+        <string name="name" value="缺少名称" />
+        <string name="desc" value="缺少信息" />
     </imgdir>
     <imgdir name="2100902">
-        <string name="name" value="MISSING NAME" />
-        <string name="desc" value="MISSING INFO" />
+        <string name="name" value="缺少名称" />
+        <string name="desc" value="缺少信息" />
     </imgdir>
     <imgdir name="2100903">
-        <string name="name" value="MISSING NAME" />
-        <string name="desc" value="MISSING INFO" />
+        <string name="name" value="缺少名称" />
+        <string name="desc" value="缺少信息" />
     </imgdir>
     <imgdir name="2100904">
-        <string name="name" value="MISSING NAME" />
-        <string name="desc" value="MISSING INFO" />
+        <string name="name" value="缺少名称" />
+        <string name="desc" value="缺少信息" />
     </imgdir>
     <imgdir name="2101149">
-        <string name="name" value="MISSING NAME" />
-        <string name="desc" value="MISSING INFO" />
+        <string name="name" value="缺少名称" />
+        <string name="desc" value="缺少信息" />
     </imgdir>
     <imgdir name="2101150">
-        <string name="name" value="MISSING NAME" />
-        <string name="desc" value="MISSING INFO" />
+        <string name="name" value="缺少名称" />
+        <string name="desc" value="缺少信息" />
     </imgdir>
     <imgdir name="2280020">
-        <string name="name" value="MISSING NAME" />
-        <string name="desc" value="MISSING INFO" />
+        <string name="name" value="缺少名称" />
+        <string name="desc" value="缺少信息" />
     </imgdir>
     <imgdir name="2280021">
-        <string name="name" value="MISSING NAME" />
-        <string name="desc" value="MISSING INFO" />
+        <string name="name" value="缺少名称" />
+        <string name="desc" value="缺少信息" />
     </imgdir>
     <imgdir name="2280022">
-        <string name="name" value="MISSING NAME" />
-        <string name="desc" value="MISSING INFO" />
+        <string name="name" value="缺少名称" />
+        <string name="desc" value="缺少信息" />
     </imgdir>
     <imgdir name="2280023">
-        <string name="name" value="MISSING NAME" />
-        <string name="desc" value="MISSING INFO" />
+        <string name="name" value="缺少名称" />
+        <string name="desc" value="缺少信息" />
     </imgdir>
     <imgdir name="2280024">
-        <string name="name" value="MISSING NAME" />
-        <string name="desc" value="MISSING INFO" />
+        <string name="name" value="缺少名称" />
+        <string name="desc" value="缺少信息" />
     </imgdir>
     <imgdir name="2280025">
-        <string name="name" value="MISSING NAME" />
-        <string name="desc" value="MISSING INFO" />
+        <string name="name" value="缺少名称" />
+        <string name="desc" value="缺少信息" />
     </imgdir>
     <imgdir name="2070019">
         <string name="name" value="高科技电光镖" />
@@ -9248,20 +9248,20 @@
         <string name="name" value="正向混沌卷轴90%" />
     </imgdir>
     <imgdir name="2050007">
-        <string name="name" value="Zakum All Cure Potion" />
-        <string name="desc" value="Cures the Abnormal Statuses:\r\nPoison\r\nSeal\r\nMiss\r\nWeakness\r\nCurse\r\nOnly usable when fighting Crumbling Zakum (Easy Mode)." />
+        <string name="name" value="扎昆万能药" />
+        <string name="desc" value="解除异常状态：\r\n中毒\r\n封印\r\n失明\r\n虚弱\r\n诅咒\r\n仅可在与崩坏扎昆（简单模式）战斗时使用。" />
     </imgdir>
     <imgdir name="2050008">
-        <string name="name" value="Tomato pasta" />
-        <string name="desc" value="Allows you to recover from any abnormal state." />
+        <string name="name" value="番茄意面" />
+        <string name="desc" value="可让你从任何异常状态中恢复。" />
     </imgdir>
     <imgdir name="2049116">
-        <string name="name" value="Miraculous Chaos Scroll 60%" />
-        <string name="desc" value="Alters equipment for better or worse stats than the Chaos Scroll. Some stats are not affected." />
+        <string name="name" value="奇迹混沌卷轴 60%" />
+        <string name="desc" value="以比混沌卷轴更大或更小的幅度改变装备属性。部分属性不受影响。" />
     </imgdir>
     <imgdir name="2049117">
-        <string name="name" value="Chaos Scroll 60%" />
-        <string name="desc" value="Alters equipment for better or worse. Cannot be used on Cash items. Some stats are not affected." />
+        <string name="name" value="混沌卷轴 60%" />
+        <string name="desc" value="会改善或恶化装备属性。不能用于现金道具。部分属性不受影响。" />
     </imgdir>
     <imgdir name="2430033">
         <string name="desc" value="神奇的北斗卫星指导书。传说是\n由该书封面上的冒险岛勇士昨日\n小睡流传下来的，据说集齐7本\n以后会有意想不到的事情发生，\n是什么呢？蹦下咔啦咔" />

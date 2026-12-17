@@ -120,7 +120,7 @@ function action(mode, type, selection) {
                                 }
 
                                 cm.sendNext("干得好！现在让我为你打开大门。");
-                                cm.mapMessage(5, "Amos: The time runs short now. Your objective is to open the gates and gather together on the other side of the next map. Good luck!");
+                                cm.mapMessage(5, "阿莫斯：时间不多了。你的目标是打开大门，并在下一张地图的另一侧集合。祝你好运！");
                                 clearStage(stage, eim, curMap);
                             } else {
                                 cm.sendNext("嘿，你没听清楚吗？我要求 #r50 #t4031597##k 作为这次试炼的成功报酬。");
@@ -187,7 +187,7 @@ function action(mode, type, selection) {
                             clearStage(stage, eim, curMap);
                             eim.clearPQ();
                         } else {
-                            cm.sendNext("How is it? Are you going to retrieve me the #b#t4031594##k? That's your last trial, hold on!")
+                            cm.sendNext("怎么样？你打算把 #b#t4031594##k 找回来给我吗？这是你最后的试炼，坚持住！")
                         }
                     } else {
                         cm.sendNext("请告诉你的#b队长#k来找我谈话。");

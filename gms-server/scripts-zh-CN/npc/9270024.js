@@ -72,7 +72,7 @@ function action(mode, type, selection) {
                     pushIfItemExists(facenew, fface_v[i] + cm.getPlayer().getFace() % 1000 - (cm.getPlayer().getFace() % 100));
                 }
             }
-            cm.sendStyle("Let's see... I can totally transform your face into something new. Don't you want to try it? For #b#t5152038##k, you can get the face of your liking. Take your time in choosing the face of your preference...", facenew);
+            cm.sendStyle("让我看看……我可以把你的脸彻底改造成全新的样子。不想试试吗？使用 #b#t5152038##k，你就能获得喜欢的脸型。请慢慢挑选你中意的脸型……", facenew);
         } else if (status == 2) {
             cm.gainItem(5152038, -1);
             cm.setFace(facenew[selection]);

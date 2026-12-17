@@ -20,7 +20,7 @@
     along with this program.  If not, see <http://www.gnu.org/licenses/>.
 */
 /**
- * @NPC: Cygnus
+ * @NPC：Cygnus
  * @ID: 1103005
  * @Map Id: 913040006
  * @Function: Cygnus Creator
@@ -29,7 +29,7 @@
  */
 
 function start() {
-    cm.sendAcceptDecline("Becoming a Knight of Cygnus requires talent, faith, courage, and will power... and it looks like you are more than qualified to become a Knight of Cygnus. What do you think? If you wish to become one right this minute, I'll take you straight to Erev. Would you like to head over to Erev right now?");
+    cm.sendAcceptDecline("成为女皇骑士团骑士需要天赋、信念、勇气与意志……而看起来你完全有资格成为女皇骑士团的骑士。怎么样？如果你愿意现在就成为骑士，我会立刻把你送往埃雷弗。你想现在前往埃雷弗吗？");
 }
 
 function action(coded, by, Moogra) {

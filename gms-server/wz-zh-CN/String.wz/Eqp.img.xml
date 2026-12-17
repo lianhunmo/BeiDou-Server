@@ -333,10 +333,10 @@
         <string name="name" value="奶嘴"/>
       </imgdir>
       <imgdir name="1012106">
-        <string name="name" value="Rat Mouth"/>
+        <string name="name" value="鼠嘴帽"/>
       </imgdir>
       <imgdir name="1012107">
-        <string name="name" value="Branch Nose"/>
+        <string name="name" value="树枝鼻"/>
       </imgdir>
       <imgdir name="1012108">
         <string name="name" value="微笑面具"/>
@@ -393,8 +393,8 @@
         <string name="name" value="鸟嘴面饰"/>
       </imgdir>
       <imgdir name="1012133">
-        <string name="desc" value="MISSING INFO"/>
-        <string name="name" value="MISSING NAME"/>
+        <string name="desc" value="缺少信息"/>
+        <string name="name" value="缺少名称"/>
       </imgdir>
       <imgdir name="1012134">
         <string name="desc" value="用这个泪滴纹身来表达你温柔的一面!"/>
@@ -2016,8 +2016,8 @@
         <string name="name" value="琳的碎裂眼镜"/>
       </imgdir>
       <imgdir name="1022082">
-        <string name="desc" value="Strange eyewear that allows vision in multiple dimensions.  A short inscription states: &quot;Who says the goggles do nothing?&quot;"/>
-        <string name="name" value="Spectrum Goggles"/>
+        <string name="desc" value="能够看穿多重维度的奇异护目镜。上面刻着一句短铭文：“谁说护目镜没用？”"/>
+        <string name="name" value="光谱护目镜"/>
       </imgdir>
       <imgdir name="1022083">
         <string name="name" value="我最IN－墨镜"/>
@@ -3547,79 +3547,79 @@
         <string name="name" value="觉醒的冒险之心"/>
       </imgdir>
       <imgdir name="1122039">
-        <string name="desc" value="A Mind of Maple Necklace that brings luck and hope to anyone who wears it."/>
+        <string name="desc" value="一条枫之心项链，为佩戴者带来幸运与希望。"/>
         <string name="name" value="冒险之心"/>
       </imgdir>
       <imgdir name="1122040">
-        <string name="desc" value="A light-weight bronze Maple Necklace."/>
+        <string name="desc" value="一条轻巧的青铜枫叶项链。"/>
         <string name="name" value="封印的冒险之心"/>
       </imgdir>
       <imgdir name="1122041">
-        <string name="desc" value="A Mind of Maple Necklace that has been sealed up. One more gem, and its mystical powers will begin to be restored."/>
+        <string name="desc" value="一条被封印的枫之心项链。再镶嵌一颗宝石，它的神秘力量就会开始恢复。"/>
         <string name="name" value="封印的冒险之心"/>
       </imgdir>
       <imgdir name="1122042">
-        <string name="desc" value="A Mind of Maple Necklace that has been sealed up. One more gem, and its mystical powers will begin to be restored."/>
+        <string name="desc" value="一条被封印的枫之心项链。再镶嵌一颗宝石，它的神秘力量就会开始恢复。"/>
         <string name="name" value="封印的冒险之心"/>
       </imgdir>
       <imgdir name="1122043">
-        <string name="desc" value="A Mind of Maple Necklace that has been sealed up. One more gem, and its mystical powers will begin to be restored."/>
+        <string name="desc" value="一条被封印的枫之心项链。再镶嵌一颗宝石，它的神秘力量就会开始恢复。"/>
         <string name="name" value="封印的冒险之心"/>
       </imgdir>
       <imgdir name="1122044">
-        <string name="desc" value="A Mind of Maple Necklace that has been sealed up. One more gem, and its mystical powers will begin to be restored."/>
+        <string name="desc" value="一条被封印的枫之心项链。再镶嵌一颗宝石，它的神秘力量就会开始恢复。"/>
         <string name="name" value="封印的冒险之心"/>
       </imgdir>
       <imgdir name="1122045">
-        <string name="desc" value="A Mind of Maple Necklace that has been sealed up. One more gem, and its mystical powers will begin to be restored."/>
+        <string name="desc" value="一条被封印的枫之心项链。再镶嵌一颗宝石，它的神秘力量就会开始恢复。"/>
         <string name="name" value="封印的冒险之心"/>
       </imgdir>
       <imgdir name="1122046">
-        <string name="desc" value="A shiny silver Maple Necklace."/>
+        <string name="desc" value="一条闪亮的白银枫叶项链。"/>
         <string name="name" value="苏醒的冒险之心"/>
       </imgdir>
       <imgdir name="1122047">
-        <string name="desc" value="A Mind of Maple Necklace that is beginning to be restored. One more gem, and its mystical powers will be amplified and awakened into a power on another level."/>
+        <string name="desc" value="一条正在恢复的枫之心项链。再镶嵌一颗宝石，它的神秘力量将被放大，并觉醒为另一个层次的力量。"/>
         <string name="name" value="苏醒的冒险之心"/>
       </imgdir>
       <imgdir name="1122048">
-        <string name="desc" value="A Mind of Maple Necklace that is beginning to be restored. One more gem, and its mystical powers will be amplified and awakened into a power on another level."/>
+        <string name="desc" value="一条正在恢复的枫之心项链。再镶嵌一颗宝石，它的神秘力量将被放大，并觉醒为另一个层次的力量。"/>
         <string name="name" value="苏醒的冒险之心"/>
       </imgdir>
       <imgdir name="1122049">
-        <string name="desc" value="A Mind of Maple Necklace that is beginning to be restored. One more gem, and its mystical powers will be amplified and awakened into a power on another level."/>
+        <string name="desc" value="一条正在恢复的枫之心项链。再镶嵌一颗宝石，它的神秘力量将被放大，并觉醒为另一个层次的力量。"/>
         <string name="name" value="苏醒的冒险之心"/>
       </imgdir>
       <imgdir name="1122050">
-        <string name="desc" value="A Mind of Maple Necklace that is beginning to be restored. One more gem, and its mystical powers will be amplified and awakened into a power on another level."/>
+        <string name="desc" value="一条正在恢复的枫之心项链。再镶嵌一颗宝石，它的神秘力量将被放大，并觉醒为另一个层次的力量。"/>
         <string name="name" value="苏醒的冒险之心"/>
       </imgdir>
       <imgdir name="1122051">
-        <string name="desc" value="A Mind of Maple Necklace that is beginning to be restored. One more gem, and its mystical powers will be amplified and awakened into a power on another level."/>
+        <string name="desc" value="一条正在恢复的枫之心项链。再镶嵌一颗宝石，它的神秘力量将被放大，并觉醒为另一个层次的力量。"/>
         <string name="name" value="苏醒的冒险之心"/>
       </imgdir>
       <imgdir name="1122052">
-        <string name="desc" value="A Maple Necklace of 21 karats."/>
+        <string name="desc" value="一条 21K 的枫叶项链。"/>
         <string name="name" value="觉醒的冒险之心"/>
       </imgdir>
       <imgdir name="1122053">
-        <string name="desc" value="A Mind of Maple Necklace that is beginning to be restored. One more gem, and its mystical powers will be amplified and awakened into a power on another level."/>
+        <string name="desc" value="一条正在恢复的枫之心项链。再镶嵌一颗宝石，它的神秘力量将被放大，并觉醒为另一个层次的力量。"/>
         <string name="name" value="觉醒的冒险之心"/>
       </imgdir>
       <imgdir name="1122054">
-        <string name="desc" value="A Mind of Maple Necklace that is beginning to be restored. One more gem, and its mystical powers will be amplified and awakened into a power on another level."/>
+        <string name="desc" value="一条正在恢复的枫之心项链。再镶嵌一颗宝石，它的神秘力量将被放大，并觉醒为另一个层次的力量。"/>
         <string name="name" value="觉醒的冒险之心"/>
       </imgdir>
       <imgdir name="1122055">
-        <string name="desc" value="A Mind of Maple Necklace that is beginning to be restored. One more gem, and its mystical powers will be amplified and awakened into a power on another level."/>
+        <string name="desc" value="一条正在恢复的枫之心项链。再镶嵌一颗宝石，它的神秘力量将被放大，并觉醒为另一个层次的力量。"/>
         <string name="name" value="觉醒的冒险之心"/>
       </imgdir>
       <imgdir name="1122056">
-        <string name="desc" value="A Mind of Maple Necklace that is beginning to be restored. One more gem, and its mystical powers will be amplified and awakened into a power on another level."/>
+        <string name="desc" value="一条正在恢复的枫之心项链。再镶嵌一颗宝石，它的神秘力量将被放大，并觉醒为另一个层次的力量。"/>
         <string name="name" value="觉醒的冒险之心"/>
       </imgdir>
       <imgdir name="1122057">
-        <string name="desc" value="A Mind of Maple Necklace that is beginning to be restored. One more gem, and its mystical powers will be amplified and awakened into a power on another level."/>
+        <string name="desc" value="一条正在恢复的枫之心项链。再镶嵌一颗宝石，它的神秘力量将被放大，并觉醒为另一个层次的力量。"/>
         <string name="name" value="觉醒的冒险之心"/>
       </imgdir>
       <imgdir name="1122058">
@@ -4225,8 +4225,8 @@
         <string name="name" value="黑门项链"/>
       </imgdir>
       <imgdir name="1122313">
-        <string name="desc" value="Boosts EXP when equipped. The longer you wear it, the greater the effect becomes.\n #c1 hr: 10% additional EXP\n 2 hr: 20% additional EXP\n 2 hr+: 30% additional EXP#"/>
-        <string name="name" value="FP Pendant of the Spirit"/>
+        <string name="desc" value="装备后提升经验值。佩戴时间越长，效果越强。\n #c1 小时：额外 10% 经验\n 2 小时：额外 20% 经验\n 2 小时以上：额外 30% 经验#"/>
+        <string name="name" value="精灵 FP 吊坠"/>
       </imgdir>
       <imgdir name="1122316">
         <string name="desc" value="在专属网吧中获得的专属网吧精灵吊坠。\n装备后经验值增加，经过一定时间后效果会变得更强。\n#c1小时：10%的额外经验值\n 2小时：20%的额外经验值 \n 2小时以上：30%的额外经验值#\n\n（本道具会在退出游戏时消失。）"/>
@@ -7318,7 +7318,7 @@
       </imgdir>
       <imgdir name="1142836">
         <string name="desc" value="发放给持有黑色天堂专属礼包的玩家的特别勋章。选项持续时间为90天"/>
-        <string name="name" value="BlackHeavenLover"/>
+        <string name="name" value="黑天恋人"/>
       </imgdir>
       <imgdir name="1142837">
         <string name="desc" value="冒险岛展：The MAY.Full观光纪念特殊勋章。选项有效时间：30天"/>
@@ -8114,7 +8114,7 @@
         <string name="name" value="虚空征服者"/>
       </imgdir>
       <imgdir name="1143135">
-        <string name="name" value="BURNING"/>
+        <string name="name" value="燃烧"/>
       </imgdir>
       <imgdir name="1143136">
         <string name="name" value="迷宫探索者"/>
@@ -9504,7 +9504,7 @@
         <string name="name" value="工地帽"/>
       </imgdir>
       <imgdir name="1002239">
-        <string name="desc" value="While the character chats, the quote bubble is in gold. If combined with the Golden Fly Ring, the fly effect takes place."/>
+        <string name="desc" value="角色聊天时，对话气泡会变成金色。与黄金飞行戒指搭配使用时，会出现飞行效果。"/>
         <string name="name" value="便便帽子"/>
       </imgdir>
       <imgdir name="1002240">
@@ -10204,13 +10204,13 @@
         <string name="name" value="猎手帽子"/>
       </imgdir>
       <imgdir name="1002472">
-        <string name="name" value="Cabbage Patch Hat"/>
+        <string name="name" value="卷心菜帽"/>
       </imgdir>
       <imgdir name="1002473">
-        <string name="name" value="Kratong hat(Orange)"/>
+        <string name="name" value="水灯帽（橙色）"/>
       </imgdir>
       <imgdir name="1002474">
-        <string name="name" value="Kratong hat(Indigo)"/>
+        <string name="name" value="水灯帽（靛蓝）"/>
       </imgdir>
       <imgdir name="1002475">
         <string name="name" value="父親節帽子"/>
@@ -10505,7 +10505,7 @@
         <string name="name" value="六手邪神頭盔(I)"/>
       </imgdir>
       <imgdir name="1002582">
-        <string name="name" value="Maximus Galea"/>
+        <string name="name" value="马克西姆斯头盔"/>
       </imgdir>
       <imgdir name="1002583">
         <string name="name" value="蝙蝠客头套"/>
@@ -10538,10 +10538,10 @@
         <string name="name" value="大圣头冠"/>
       </imgdir>
       <imgdir name="1002593">
-        <string name="name" value="Smiley Headgear"/>
+        <string name="name" value="笑脸头盔"/>
       </imgdir>
       <imgdir name="1002594">
-        <string name="name" value="Goggled Smiley Headgear"/>
+        <string name="name" value="护目镜笑脸头盔"/>
       </imgdir>
       <imgdir name="1002596">
         <string name="name" value="小狗帽子"/>
@@ -10677,12 +10677,12 @@
         <string name="name" value="铜人帽"/>
       </imgdir>
       <imgdir name="1002675">
-        <string name="desc" value="A restored headpiece of the Antellion Guard; extends the wearer&apos;s lifeforce and magical power."/>
-        <string name="name" value="Antellion Miter"/>
+        <string name="desc" value="安泰利昂守卫的复原头饰；可延长佩戴者的生命之力与魔力。"/>
+        <string name="name" value="安泰利昂主教冠"/>
       </imgdir>
       <imgdir name="1002676">
-        <string name="desc" value="An ancient, revered symbol of insight. Awarded to those who achieved perfect union of mind, body and soul."/>
-        <string name="name" value="Infinity Circlet"/>
+        <string name="desc" value="古老而受人敬仰的洞察象征。授予那些达成心灵、肉体与灵魂完美统一的人。"/>
+        <string name="name" value="无限头环"/>
       </imgdir>
       <imgdir name="1002677">
         <string name="desc" value="施过魔法的帽子，据说可加强穿戴者的注意力。"/>
@@ -10804,7 +10804,7 @@
         <string name="name" value="军帽"/>
       </imgdir>
       <imgdir name="1002716">
-        <string name="name" value="Versalmas Hat"/>
+        <string name="name" value="弗萨玛斯帽子"/>
       </imgdir>
       <imgdir name="1002717">
         <string name="name" value="鹿角圣诞帽"/>
@@ -10856,10 +10856,10 @@
         <string name="name" value="兔兔护耳"/>
       </imgdir>
       <imgdir name="1002739">
-        <string name="name" value="Bosshunter Helm"/>
+        <string name="name" value="讨伐首领头盔"/>
       </imgdir>
       <imgdir name="1002740">
-        <string name="name" value="Bosshunter Faceguard"/>
+        <string name="name" value="讨伐首领面甲"/>
       </imgdir>
       <imgdir name="1002741">
         <string name="name" value="金龙宝宝帽"/>
@@ -10884,10 +10884,10 @@
       </imgdir>
       <imgdir name="1002749">
         <string name="desc" value="送给新世界“埃欧雷”最早的定居者的礼物。"/>
-        <string name="name" value="Bosshunter Helm"/>
+        <string name="name" value="讨伐首领头盔"/>
       </imgdir>
       <imgdir name="1002750">
-        <string name="name" value="Bosshunter Faceguard"/>
+        <string name="name" value="讨伐首领面甲"/>
       </imgdir>
       <imgdir name="1002752">
         <string name="name" value="翅膀光环"/>
@@ -10912,7 +10912,7 @@
         <string name="name" value="枫叶觉醒头盔"/>
       </imgdir>
       <imgdir name="1002759">
-        <string name="name" value="Maple Hood Hat"/>
+        <string name="name" value="枫叶兜帽"/>
       </imgdir>
       <imgdir name="1002760">
         <string name="name" value="地球帽"/>
@@ -11208,7 +11208,7 @@
         <string name="name" value="圣诞鹿角"/>
       </imgdir>
       <imgdir name="1002880">
-        <string name="name" value="Versalmas Hat"/>
+        <string name="name" value="弗萨玛斯帽子"/>
       </imgdir>
       <imgdir name="1002881">
         <string name="name" value="鹿角圣诞帽"/>
@@ -11396,8 +11396,8 @@
         <string name="name" value="奥秘之冠"/>
       </imgdir>
       <imgdir name="1002948">
-        <string name="desc" value="A helmet crafted in the shadows.  Gives the wearer additional speed."/>
-        <string name="name" value="Blitz Helm"/>
+        <string name="desc" value="在暗影中打造的头盔。为佩戴者提供额外的移动速度。"/>
+        <string name="name" value="闪击头盔"/>
       </imgdir>
       <imgdir name="1002949">
         <string name="desc" value="注入了愤怒之力的奇特毛发,产自一个未知的大陆."/>
@@ -17909,16 +17909,16 @@
         <string name="name" value="白色狐狸俏尾巴"/>
       </imgdir>
       <imgdir name="1102191">
-        <string name="name" value="El Nathian Cape"/>
+        <string name="name" value="埃纳斯斗篷"/>
       </imgdir>
       <imgdir name="1102192">
-        <string name="name" value="Wrath of El Nath"/>
+        <string name="name" value="埃纳斯之怒"/>
       </imgdir>
       <imgdir name="1102193">
-        <string name="name" value="Cloak of Corruption"/>
+        <string name="name" value="堕落斗篷"/>
       </imgdir>
       <imgdir name="1102194">
-        <string name="name" value="Shroud of Zakum"/>
+        <string name="name" value="扎昆的裹尸布"/>
       </imgdir>
       <imgdir name="1102196">
         <string name="name" value="点点星光围巾"/>
@@ -19952,7 +19952,7 @@
         <string name="name" value="黑暗军师披风"/>
       </imgdir>
       <imgdir name="1103047">
-        <string name="name" value="ExcavationDog"/>
+        <string name="name" value="挖掘犬"/>
       </imgdir>
       <imgdir name="1103048">
         <string name="name" value="黄色忠犬尾巴"/>
@@ -20097,7 +20097,7 @@
         <string name="name" value="花栗鼠尾巴"/>
       </imgdir>
       <imgdir name="1103097">
-        <string name="name" value="GoGoGo！"/>
+        <string name="name" value="冲啊冲啊冲！"/>
       </imgdir>
       <imgdir name="1103098">
         <string name="desc" value="清爽丝带（女）。由新加坡冒险岛玩家nakumiki设计。"/>
@@ -21951,7 +21951,7 @@
       </imgdir>
       <imgdir name="1042176">
         <string name="desc" value="玩家#c。慜鮭兒゛#设计的T恤.简单有创意,不失时尚,是街头达人的佳选."/>
-        <string name="name" value="I LOVE CHINA"/>
+        <string name="name" value="我爱中国"/>
       </imgdir>
       <imgdir name="1042177">
         <string name="name" value="修身小外套"/>
@@ -27795,7 +27795,7 @@
         <string name="name" value="颜王脸型"/>
       </imgdir>
       <imgdir name="23094">
-        <string name="name" value="Louie Face"/>
+        <string name="name" value="路易脸"/>
       </imgdir>
       <imgdir name="23095">
         <string name="name" value="好战的面容"/>
@@ -28062,7 +28062,7 @@
         <string name="name" value="颜王脸型"/>
       </imgdir>
       <imgdir name="23194">
-        <string name="name" value="Louie Face"/>
+        <string name="name" value="路易脸"/>
       </imgdir>
       <imgdir name="23195">
         <string name="name" value="好战的面容"/>
@@ -28329,7 +28329,7 @@
         <string name="name" value="颜王脸型"/>
       </imgdir>
       <imgdir name="23294">
-        <string name="name" value="Louie Face"/>
+        <string name="name" value="路易脸"/>
       </imgdir>
       <imgdir name="23295">
         <string name="name" value="好战的面容"/>
@@ -28596,7 +28596,7 @@
         <string name="name" value="颜王脸型"/>
       </imgdir>
       <imgdir name="23394">
-        <string name="name" value="Louie Face"/>
+        <string name="name" value="路易脸"/>
       </imgdir>
       <imgdir name="23395">
         <string name="name" value="好战的面容"/>
@@ -28863,7 +28863,7 @@
         <string name="name" value="颜王脸型"/>
       </imgdir>
       <imgdir name="23494">
-        <string name="name" value="Louie Face"/>
+        <string name="name" value="路易脸"/>
       </imgdir>
       <imgdir name="23495">
         <string name="name" value="好战的面容"/>
@@ -29130,7 +29130,7 @@
         <string name="name" value="颜王脸型"/>
       </imgdir>
       <imgdir name="23594">
-        <string name="name" value="Louie Face"/>
+        <string name="name" value="路易脸"/>
       </imgdir>
       <imgdir name="23595">
         <string name="name" value="好战的面容"/>
@@ -29397,7 +29397,7 @@
         <string name="name" value="颜王脸型"/>
       </imgdir>
       <imgdir name="23694">
-        <string name="name" value="Louie Face"/>
+        <string name="name" value="路易脸"/>
       </imgdir>
       <imgdir name="23695">
         <string name="name" value="好战的面容"/>
@@ -29664,7 +29664,7 @@
         <string name="name" value="颜王脸型"/>
       </imgdir>
       <imgdir name="23794">
-        <string name="name" value="Louie Face"/>
+        <string name="name" value="路易脸"/>
       </imgdir>
       <imgdir name="23795">
         <string name="name" value="好战的面容"/>
@@ -29881,7 +29881,7 @@
         <string name="name" value="颜王脸型"/>
       </imgdir>
       <imgdir name="23894">
-        <string name="name" value="Louie Face"/>
+        <string name="name" value="路易脸"/>
       </imgdir>
       <imgdir name="23896">
         <string name="name" value="狂战士-男脸	"/>
@@ -30118,7 +30118,7 @@
         <string name="name" value="颜王脸型"/>
       </imgdir>
       <imgdir name="24090">
-        <string name="name" value="Louie Face"/>
+        <string name="name" value="路易脸"/>
       </imgdir>
       <imgdir name="24091">
         <string name="name" value="淡定的面庞"/>
@@ -30370,7 +30370,7 @@
         <string name="name" value="颜王脸型"/>
       </imgdir>
       <imgdir name="24190">
-        <string name="name" value="Louie Face"/>
+        <string name="name" value="路易脸"/>
       </imgdir>
       <imgdir name="24191">
         <string name="name" value="淡定的面庞"/>
@@ -30622,7 +30622,7 @@
         <string name="name" value="颜王脸型"/>
       </imgdir>
       <imgdir name="24290">
-        <string name="name" value="Louie Face"/>
+        <string name="name" value="路易脸"/>
       </imgdir>
       <imgdir name="24291">
         <string name="name" value="淡定的面庞"/>
@@ -30874,7 +30874,7 @@
         <string name="name" value="颜王脸型"/>
       </imgdir>
       <imgdir name="24390">
-        <string name="name" value="Louie Face"/>
+        <string name="name" value="路易脸"/>
       </imgdir>
       <imgdir name="24391">
         <string name="name" value="淡定的面庞"/>
@@ -31126,7 +31126,7 @@
         <string name="name" value="颜王脸型"/>
       </imgdir>
       <imgdir name="24490">
-        <string name="name" value="Louie Face"/>
+        <string name="name" value="路易脸"/>
       </imgdir>
       <imgdir name="24491">
         <string name="name" value="淡定的面庞"/>
@@ -31378,7 +31378,7 @@
         <string name="name" value="颜王脸型"/>
       </imgdir>
       <imgdir name="24590">
-        <string name="name" value="Louie Face"/>
+        <string name="name" value="路易脸"/>
       </imgdir>
       <imgdir name="24591">
         <string name="name" value="淡定的面庞"/>
@@ -31630,7 +31630,7 @@
         <string name="name" value="颜王脸型"/>
       </imgdir>
       <imgdir name="24690">
-        <string name="name" value="Louie Face"/>
+        <string name="name" value="路易脸"/>
       </imgdir>
       <imgdir name="24691">
         <string name="name" value="淡定的面庞"/>
@@ -31882,7 +31882,7 @@
         <string name="name" value="颜王脸型"/>
       </imgdir>
       <imgdir name="24790">
-        <string name="name" value="Louie Face"/>
+        <string name="name" value="路易脸"/>
       </imgdir>
       <imgdir name="24791">
         <string name="name" value="淡定的面庞"/>
@@ -32087,7 +32087,7 @@
         <string name="name" value="颜王脸型"/>
       </imgdir>
       <imgdir name="24890">
-        <string name="name" value="Louie Face"/>
+        <string name="name" value="路易脸"/>
       </imgdir>
       <imgdir name="24892">
         <string name="name" value="怪盗幻影-女脸"/>
@@ -38264,7 +38264,7 @@
         <string name="name" value="绝缘手套"/>
       </imgdir>
       <imgdir name="1082174">
-        <string name="name" value="Lunar Gloves"/>
+        <string name="name" value="月光手套"/>
       </imgdir>
       <imgdir name="1082175">
         <string name="name" value="马绍尔手套(赤)"/>
@@ -38321,7 +38321,7 @@
         <string name="name" value="杀伐手套"/>
       </imgdir>
       <imgdir name="1082218">
-        <string name="desc" value="A gauntlet worn by the fearsome Dragon Ninja Clan.  Imbued with strange properties, as if it was experiemented on..."/>
+        <string name="desc" value="令人畏惧的龙忍者一族所戴的护手。被赋予了奇特的性质，仿佛曾被用于某种实验……"/>
         <string name="name" value="龙之手甲"/>
       </imgdir>
       <imgdir name="1082219">
@@ -38331,8 +38331,8 @@
         <string name="name" value="机器手套"/>
       </imgdir>
       <imgdir name="1082223">
-        <string name="desc" value="A relic formerly worn by the Stormcaster knights, these gloves are renowned for their offensive capabilities."/>
-        <string name="name" value="Stormcaster Gloves"/>
+        <string name="desc" value="曾是风暴施法者骑士佩戴的遗物，这副手套以其攻击性能而闻名。"/>
+        <string name="name" value="风暴施法者手套"/>
       </imgdir>
       <imgdir name="1082224">
         <string name="name" value="熔岩掌套"/>
@@ -38471,10 +38471,10 @@
         <string name="name" value="暗影双刀手套"/>
       </imgdir>
       <imgdir name="1082270">
-        <string name="name" value="Lita&apos;s Ocean Gloves"/>
+        <string name="name" value="莉塔的海洋手套"/>
       </imgdir>
       <imgdir name="1082271">
-        <string name="name" value="Lita&apos;s Hero Gloves"/>
+        <string name="name" value="莉塔的英雄手套"/>
       </imgdir>
       <imgdir name="1082272">
         <string name="desc" value="当你穿上5个龙神相关的现金道具，龙神的华丽效果将出现在角色身后"/>
@@ -41664,10 +41664,10 @@
         <string name="name" value="褐色俏皮短发"/>
       </imgdir>
       <imgdir name="30928">
-        <string name="name" value="MISSING NAME"/>
+        <string name="name" value="缺少名称"/>
       </imgdir>
       <imgdir name="30929">
-        <string name="name" value="MISSING NAME"/>
+        <string name="name" value="缺少名称"/>
       </imgdir>
       <imgdir name="30930">
         <string name="name" value="黑色败金发型"/>
@@ -61030,52 +61030,52 @@
         <string name="name" value="褐色自带帽子发型"/>
       </imgdir>
       <imgdir name="42060">
-        <string name="name" value="Louie Hair"/>
+        <string name="name" value="路易发型"/>
       </imgdir>
       <imgdir name="42061">
-        <string name="name" value="Louie Hair"/>
+        <string name="name" value="路易发型"/>
       </imgdir>
       <imgdir name="42062">
-        <string name="name" value="Louie Hair"/>
+        <string name="name" value="路易发型"/>
       </imgdir>
       <imgdir name="42063">
-        <string name="name" value="Louie Hair"/>
+        <string name="name" value="路易发型"/>
       </imgdir>
       <imgdir name="42064">
-        <string name="name" value="Louie Hair"/>
+        <string name="name" value="路易发型"/>
       </imgdir>
       <imgdir name="42065">
-        <string name="name" value="Louie Hair"/>
+        <string name="name" value="路易发型"/>
       </imgdir>
       <imgdir name="42066">
-        <string name="name" value="Louie Hair"/>
+        <string name="name" value="路易发型"/>
       </imgdir>
       <imgdir name="42067">
-        <string name="name" value="Louie Hair"/>
+        <string name="name" value="路易发型"/>
       </imgdir>
       <imgdir name="42070">
-        <string name="name" value="Louie Hair"/>
+        <string name="name" value="路易发型"/>
       </imgdir>
       <imgdir name="42071">
-        <string name="name" value="Louie Hair"/>
+        <string name="name" value="路易发型"/>
       </imgdir>
       <imgdir name="42072">
-        <string name="name" value="Louie Hair"/>
+        <string name="name" value="路易发型"/>
       </imgdir>
       <imgdir name="42073">
-        <string name="name" value="Louie Hair"/>
+        <string name="name" value="路易发型"/>
       </imgdir>
       <imgdir name="42074">
-        <string name="name" value="Louie Hair"/>
+        <string name="name" value="路易发型"/>
       </imgdir>
       <imgdir name="42075">
-        <string name="name" value="Louie Hair"/>
+        <string name="name" value="路易发型"/>
       </imgdir>
       <imgdir name="42076">
-        <string name="name" value="Louie Hair"/>
+        <string name="name" value="路易发型"/>
       </imgdir>
       <imgdir name="42077">
-        <string name="name" value="Louie Hair"/>
+        <string name="name" value="路易发型"/>
       </imgdir>
       <imgdir name="42080">
         <string name="name" value="黑色绯红之心发型"/>
@@ -66071,10 +66071,10 @@
         <string name="name" value="燕尾服"/>
       </imgdir>
       <imgdir name="1050114">
-        <string name="name" value="Poseidon Armor"/>
+        <string name="name" value="波塞冬铠甲"/>
       </imgdir>
       <imgdir name="1050115">
-        <string name="name" value="Sea Hermit Robe"/>
+        <string name="name" value="海隐士长袍"/>
       </imgdir>
       <imgdir name="1050116">
         <string name="name" value="F1赛车服"/>
@@ -67572,7 +67572,7 @@
         <string name="name" value="帅娃娃"/>
       </imgdir>
       <imgdir name="1051148">
-        <string name="name" value="Navy Blue Au Luxe"/>
+        <string name="name" value="深蓝奢雅"/>
       </imgdir>
       <imgdir name="1051149">
         <string name="name" value="韩式公主服"/>
@@ -69061,10 +69061,10 @@
         <string name="name" value="舞狮服"/>
       </imgdir>
       <imgdir name="1052148">
-        <string name="name" value="Bosshunter Armor"/>
+        <string name="name" value="讨伐首领铠甲"/>
       </imgdir>
       <imgdir name="1052149">
-        <string name="name" value="Bosshunter Gi"/>
+        <string name="name" value="讨伐首领战衣"/>
       </imgdir>
       <imgdir name="1052150">
         <string name="name" value="橘子汁罐"/>
@@ -69183,8 +69183,8 @@
         <string name="name" value="黑寡妇裙"/>
       </imgdir>
       <imgdir name="1052186">
-        <string name="desc" value="MISSING INFO"/>
-        <string name="name" value="MISSING NAME"/>
+        <string name="desc" value="缺少信息"/>
+        <string name="name" value="缺少名称"/>
       </imgdir>
       <imgdir name="1052187">
         <string name="name" value="熱狗套服(力量)"/>
@@ -73872,20 +73872,20 @@
         <string name="name" value="龙的装甲"/>
       </imgdir>
       <imgdir name="1802049">
-        <string name="desc" value="The Jr Reaper isn&apos;t afraid to give its owner a little lip.  This sign can only be equipped by the #cJr Reaper pet#."/>
-        <string name="name" value="Jr. Reaper Sign (I&apos;m with stoopid)"/>
+        <string name="desc" value="小死神可不怕对主人顶嘴。此标牌只能由 #c小死神宠物# 装备。"/>
+        <string name="name" value="小死神标牌（我旁边是笨蛋）"/>
       </imgdir>
       <imgdir name="1802050">
-        <string name="desc" value="The Jr Reaper isn&apos;t afraid to give its owner a little lip.  This sign can only be equipped by the #cJr Reaper pet#."/>
-        <string name="name" value="Jr. Reaper Sign (&lt;--Noob)"/>
+        <string name="desc" value="小死神可不怕对主人顶嘴。此标牌只能由 #c小死神宠物# 装备。"/>
+        <string name="name" value="小死神标牌（&lt;--新手）"/>
       </imgdir>
       <imgdir name="1802051">
-        <string name="desc" value="The Jr Reaper isn&apos;t afraid to give its owner a little lip.  This sign can only be equipped by the #cJr Reaper pet#."/>
-        <string name="name" value="Jr. Reaper Sign (cc plz)"/>
+        <string name="desc" value="小死神可不怕对主人顶嘴。此标牌只能由 #c小死神宠物# 装备。"/>
+        <string name="name" value="小死神标牌（请换频道）"/>
       </imgdir>
       <imgdir name="1802052">
-        <string name="desc" value="The Jr Reaper isn&apos;t afraid to give its owner a little lip.  This sign can only be equipped by the #cJr Reaper pet#."/>
-        <string name="name" value="Jr. Reaper Sign (I love pie)"/>
+        <string name="desc" value="小死神可不怕对主人顶嘴。此标牌只能由 #c小死神宠物# 装备。"/>
+        <string name="name" value="小死神标牌（我爱派）"/>
       </imgdir>
       <imgdir name="1802053">
         <string name="desc" value="只有#c雪娃娃#才能装备的温暖的防寒衣"/>
@@ -75237,7 +75237,7 @@
       </imgdir>
       <imgdir name="1112127">
         <string name="desc" value="為了回來楓之谷的老朋友特別製作的戒指。使用後在名字上會出現效果以及角色後面出現特別效果。"/>
-        <string name="name" value="Welcome Back"/>
+        <string name="name" value="欢迎回来"/>
       </imgdir>
       <imgdir name="1112134">
         <string name="name" value="小竹林名片戒指"/>
@@ -80803,19 +80803,19 @@
         <string name="name" value="橘黄色方纹帆布鞋"/>
       </imgdir>
       <imgdir name="1072342">
-        <string name="name" value="Bosshunter Greaves"/>
+        <string name="name" value="讨伐首领胫甲"/>
       </imgdir>
       <imgdir name="1072343">
-        <string name="name" value="Bosshunter Boots"/>
+        <string name="name" value="讨伐首领靴子"/>
       </imgdir>
       <imgdir name="1072344">
-        <string name="name" value="Facestompers"/>
+        <string name="name" value="踩脸者"/>
       </imgdir>
       <imgdir name="1072345">
-        <string name="name" value="Bosshunter Greaves"/>
+        <string name="name" value="讨伐首领胫甲"/>
       </imgdir>
       <imgdir name="1072346">
-        <string name="name" value="Bosshunter Boots"/>
+        <string name="name" value="讨伐首领靴子"/>
       </imgdir>
       <imgdir name="1072347">
         <string name="name" value="轻便跑鞋"/>
@@ -80937,7 +80937,7 @@
         <string name="name" value="朴素的武士靴"/>
       </imgdir>
       <imgdir name="1072384">
-        <string name="name" value="BigBig鞋"/>
+        <string name="name" value="大大鞋"/>
       </imgdir>
       <imgdir name="1072385">
         <string name="desc" value="若要前往纯净之水所在的地点，必须穿上纯白拖鞋。"/>
@@ -81004,7 +81004,7 @@
         <string name="name" value="印第安老斑鸠鞋"/>
       </imgdir>
       <imgdir name="1072420">
-        <string name="name" value="Marbas Shoes"/>
+        <string name="name" value="马巴斯鞋"/>
       </imgdir>
       <imgdir name="1072421">
         <string name="name" value="沃勒福鞋"/>
@@ -83347,24 +83347,24 @@
         <string name="name" value="仓之助骑宠鞍子"/>
       </imgdir>
       <imgdir name="1932000">
-        <string name="desc" value="MISSING INFO"/>
-        <string name="name" value="MISSING NAME"/>
+        <string name="desc" value="缺少信息"/>
+        <string name="name" value="缺少名称"/>
       </imgdir>
       <imgdir name="1932001">
-        <string name="desc" value="MISSING INFO"/>
-        <string name="name" value="MISSING NAME"/>
+        <string name="desc" value="缺少信息"/>
+        <string name="name" value="缺少名称"/>
       </imgdir>
       <imgdir name="1932002">
-        <string name="desc" value="MISSING INFO"/>
-        <string name="name" value="MISSING NAME"/>
+        <string name="desc" value="缺少信息"/>
+        <string name="name" value="缺少名称"/>
       </imgdir>
       <imgdir name="1932003">
-        <string name="desc" value="MISSING INFO"/>
-        <string name="name" value="MISSING NAME"/>
+        <string name="desc" value="缺少信息"/>
+        <string name="name" value="缺少名称"/>
       </imgdir>
       <imgdir name="1932004">
-        <string name="desc" value="MISSING INFO"/>
-        <string name="name" value="MISSING NAME"/>
+        <string name="desc" value="缺少信息"/>
+        <string name="name" value="缺少名称"/>
       </imgdir>
       <imgdir name="1932005">
         <string name="desc" value="魔法扫帚"/>
@@ -83424,7 +83424,7 @@
         <string name="name" value="兔兔加油"/>
       </imgdir>
       <imgdir name="1932047">
-        <string name="name" value="Bunny-Rickshaw"/>
+        <string name="name" value="兔兔黄包车"/>
       </imgdir>
       <imgdir name="1932058">
         <string name="name" value="机械套装"/>
@@ -83487,7 +83487,7 @@
         <string name="name" value="海贼船"/>
       </imgdir>
       <imgdir name="1932108">
-        <string name="name" value="Dargon"/>
+        <string name="name" value="达尔贡"/>
       </imgdir>
       <imgdir name="1932114">
         <string name="name" value="红色皮卡骑宠"/>
@@ -83568,13 +83568,13 @@
         <string name="name" value="摩托艇骑宠"/>
       </imgdir>
       <imgdir name="1932280">
-        <string name="name" value="Jet Boat Mount"/>
+        <string name="name" value="喷气艇坐骑"/>
       </imgdir>
       <imgdir name="1932281">
-        <string name="name" value="Submarine Mount"/>
+        <string name="name" value="潜水艇坐骑"/>
       </imgdir>
       <imgdir name="1932282">
-        <string name="name" value="Gyrocopter Mount"/>
+        <string name="name" value="旋翼机坐骑"/>
       </imgdir>
       <imgdir name="1932292">
         <string name="name" value="蛋糕骑宠"/>
@@ -83663,7 +83663,7 @@
         <string name="name" value="紫藤花吊篮椅"/>
       </imgdir>
       <imgdir name="1983104">
-        <string name="name" value="Cloud Chair"/>
+        <string name="name" value="云朵椅子"/>
       </imgdir>
       <imgdir name="1983107">
         <string name="name" value="青蛙跳楼机"/>
@@ -83901,7 +83901,7 @@
         <string name="name" value="枫叶旗"/>
       </imgdir>
       <imgdir name="1302034">
-        <string name="name" value="Pumpkin Basket"/>
+        <string name="name" value="南瓜篮"/>
       </imgdir>
       <imgdir name="1302035">
         <string name="name" value="枫叶旗: 1000 天"/>
@@ -83990,7 +83990,7 @@
         <string name="name" value="蔓藤鞭子"/>
       </imgdir>
       <imgdir name="1302062">
-        <string name="name" value="Pumpkin Basket (2006 SE)"/>
+        <string name="name" value="南瓜篮（2006 SE）"/>
       </imgdir>
       <imgdir name="1302063">
         <string name="name" value="燃烧的火焰刀"/>
@@ -84042,8 +84042,8 @@
 "/>
       </imgdir>
       <imgdir name="1302079">
-        <string name="desc" value="One of the Glimmer Man&apos;s custom weapons, this powerful blade is said to harness the very power of the stars."/>
-        <string name="name" value="Astral Blade"/>
+        <string name="desc" value="微光之人的定制武器之一，据说这把强力的剑能够驾驭星辰本身的力量。"/>
+        <string name="name" value="星界之刃"/>
       </imgdir>
       <imgdir name="1302080">
         <string name="name" value="七彩霓虹灯泡"/>
@@ -84090,23 +84090,23 @@
         <string name="name" value="蚊蝠线Ⅶ"/>
       </imgdir>
       <imgdir name="1302095">
-        <string name="name" value="Lifeguard Saver"/>
+        <string name="name" value="救生圈"/>
       </imgdir>
       <imgdir name="1302098">
-        <string name="desc" value="A special lunchbox given to hold roughly 2 weeks&apos; worth of lunch.  Hits hard, hits fast!"/>
-        <string name="name" value="Lunch box (Lv 20)"/>
+        <string name="desc" value="特制午餐盒，可装下约两周份的午餐。砸得狠，砸得快！"/>
+        <string name="name" value="午餐盒（Lv 20）"/>
       </imgdir>
       <imgdir name="1302099">
-        <string name="desc" value="A special lunchbox given to hold roughly 2 weeks&apos; worth of lunch.  Hits hard, hits fast!"/>
-        <string name="name" value="Lunch box (Lv 60)"/>
+        <string name="desc" value="特制午餐盒，可装下约两周份的午餐。砸得狠，砸得快！"/>
+        <string name="name" value="午餐盒（Lv 60）"/>
       </imgdir>
       <imgdir name="1302100">
-        <string name="desc" value="A special lunchbox given to hold roughly 2 weeks&apos; worth of lunch.  Hits hard, hits fast!"/>
-        <string name="name" value="Lunch box (Lv 90)"/>
+        <string name="desc" value="特制午餐盒，可装下约两周份的午餐。砸得狠，砸得快！"/>
+        <string name="name" value="午餐盒（Lv 90）"/>
       </imgdir>
       <imgdir name="1302101">
-        <string name="desc" value="A special lunchbox given to hold roughly 2 weeks&apos; worth of lunch.  Hits hard, hits fast!"/>
-        <string name="name" value="Lunch box (Lv 120)"/>
+        <string name="desc" value="特制午餐盒，可装下约两周份的午餐。砸得狠，砸得快！"/>
+        <string name="name" value="午餐盒（Lv 120）"/>
       </imgdir>
       <imgdir name="1302102">
         <string name="name" value="雙十國旗"/>
@@ -84142,7 +84142,7 @@
         <string name="name" value="蝙蝠怪的坲罗剑"/>
       </imgdir>
       <imgdir name="1302114">
-        <string name="name" value="GMS Carabella"/>
+        <string name="name" value="GMS 卡拉贝拉"/>
       </imgdir>
       <imgdir name="1302119">
         <string name="name" value="企鹅王的弯刀"/>
@@ -84834,7 +84834,7 @@
         <string name="name" value="蝙蝠怪的双利刃斧"/>
       </imgdir>
       <imgdir name="1312044">
-        <string name="name" value="GMS Axe"/>
+        <string name="name" value="GMS 斧头"/>
       </imgdir>
       <imgdir name="1312045">
         <string name="name" value="企鹅王的大斧"/>
@@ -85387,7 +85387,7 @@
         <string name="name" value="狂龙地锤"/>
       </imgdir>
       <imgdir name="1322053">
-        <string name="name" value="Golden Mace"/>
+        <string name="name" value="黄金锤"/>
       </imgdir>
       <imgdir name="1322054">
         <string name="itemCollectionName" value="地震锤"/>
@@ -85407,8 +85407,8 @@
         <string name="name" value="马来西亚国旗（单手杖）"/>
       </imgdir>
       <imgdir name="1322059">
-        <string name="desc" value="One of the Glimmer Man&apos;s custom weapons, this massive mace has an antimatter core which gives it exceptional striking power. "/>
-        <string name="name" value="Cosmic Scepter"/>
+        <string name="desc" value="微光之人的定制武器之一，这把巨大的锤子拥有反物质核心，因而具备非凡的打击力。 "/>
+        <string name="name" value="宇宙权杖"/>
       </imgdir>
       <imgdir name="1322060">
         <string name="h1" value="#c连环环破 +1等级#"/>
@@ -85449,7 +85449,7 @@
         <string name="name" value="采矿铁锹"/>
       </imgdir>
       <imgdir name="1322072">
-        <string name="name" value="GMS Flame"/>
+        <string name="name" value="GMS 火焰剑"/>
       </imgdir>
       <imgdir name="1322073">
         <string name="name" value="企鹅王的骑士锤"/>
@@ -86100,12 +86100,12 @@
         <string name="name" value="初级飞侠的短剑"/>
       </imgdir>
       <imgdir name="1332064">
-        <string name="desc" value="One of the Glimmer Man&apos;s custom weapons, this swift dagger is said to strike with the power of a supernova."/>
-        <string name="name" value="Nebula Dagger 1 (LUK)"/>
+        <string name="desc" value="微光之人的定制武器之一，据说这把迅捷的短刀能爆发出超新星般的力量。"/>
+        <string name="name" value="星云短刀 1（LUK）"/>
       </imgdir>
       <imgdir name="1332065">
-        <string name="desc" value="One of the Glimmer Man&apos;s custom weapons, this swift dagger is said to strike with the power of a supernova."/>
-        <string name="name" value="Nebula Dagger 2 (STR)"/>
+        <string name="desc" value="微光之人的定制武器之一，据说这把迅捷的短刀能爆发出超新星般的力量。"/>
+        <string name="name" value="星云短刀 2（STR）"/>
       </imgdir>
       <imgdir name="1332066">
         <string name="name" value="新手刮胡刀"/>
@@ -87381,8 +87381,8 @@
         <string name="name" value="青龙长杖"/>
       </imgdir>
       <imgdir name="1382053">
-        <string name="desc" value="One of the Glimmer Man&apos;s custom weapons, this staff contains concentrated chaos magic for devastating effects!"/>
-        <string name="name" value="Celestial Staff"/>
+        <string name="desc" value="微光之人的定制武器之一，这把法杖蕴含着浓缩的混沌魔法，能造成毁灭性的效果！"/>
+        <string name="name" value="天界法杖"/>
       </imgdir>
       <imgdir name="1382054">
         <string name="name" value="埋没"/>
@@ -88054,7 +88054,7 @@
         <string name="name" value="蝙蝠怪的双手镭剑"/>
       </imgdir>
       <imgdir name="1402061">
-        <string name="name" value="GMS Claymore"/>
+        <string name="name" value="GMS 巨剑"/>
       </imgdir>
       <imgdir name="1402062">
         <string name="h1" value="#c有5%的概率在10秒内每秒造成300点额外伤害.#\n #c有10%的概率在10秒内发动眩晕效果.#"/>
@@ -88637,8 +88637,8 @@
         <string name="name" value="马来西亚国旗（双手斧）"/>
       </imgdir>
       <imgdir name="1412032">
-        <string name="desc" value="One of the Glimmer Man&apos;s custom weapons, this deadly axe is known to decimate foes in the blink of an eye."/>
-        <string name="name" value="Crescent Moon"/>
+        <string name="desc" value="微光之人的定制武器之一，这把致命的斧头据说能在一瞬间消灭敌人。"/>
+        <string name="name" value="新月"/>
       </imgdir>
       <imgdir name="1412033">
         <string name="h1" value="#c轻舞飞扬 +1等级#"/>
@@ -88668,7 +88668,7 @@
         <string name="name" value="猩红炎斧"/>
       </imgdir>
       <imgdir name="1412041">
-        <string name="name" value="GMS Battle Axe"/>
+        <string name="name" value="GMS 战斧"/>
       </imgdir>
       <imgdir name="1412042">
         <string name="name" value="企鹅王的绿蛇刀"/>
@@ -89148,7 +89148,7 @@
         <string name="name" value="蝙蝠怪的镭奥钉锤"/>
       </imgdir>
       <imgdir name="1422044">
-        <string name="name" value="GMS Maul"/>
+        <string name="name" value="GMS 大锤"/>
       </imgdir>
       <imgdir name="1422045">
         <string name="name" value="企鹅王的大锤"/>
@@ -89634,8 +89634,8 @@
         <string name="name" value="马来西亚国旗（枪）"/>
       </imgdir>
       <imgdir name="1432045">
-        <string name="desc" value="One of the Glimmer Man&apos;s custom weapons, this spear contains the fiery power of a blazing red sun."/>
-        <string name="name" value="Sunspear"/>
+        <string name="desc" value="微光之人的定制武器之一，这把枪蕴含着炽红太阳的火焰之力。"/>
+        <string name="name" value="太阳之矛"/>
       </imgdir>
       <imgdir name="1432046">
         <string name="name" value="圣诞树手杖"/>
@@ -90269,11 +90269,11 @@
         <string name="name" value="马来西亚国旗（矛）"/>
       </imgdir>
       <imgdir name="1442060">
-        <string name="desc" value="One of the Glimmer Man&apos;s custom weapons, this legendary poleaxe is said to strengthen the will of the bearer in battle. "/>
-        <string name="name" value="Heavenly Messenger"/>
+        <string name="desc" value="微光之人的定制武器之一，据说这把传说中的长斧能在战斗中增强持有者的意志。 "/>
+        <string name="name" value="天界使者"/>
       </imgdir>
       <imgdir name="1442061">
-        <string name="name" value="Versalmas Cactus"/>
+        <string name="name" value="弗萨玛斯仙人掌"/>
       </imgdir>
       <imgdir name="1442063">
         <string name="h1" value="#c灵魂助力 +1等级#"/>
@@ -90914,8 +90914,8 @@
         <string name="name" value="玄武弓"/>
       </imgdir>
       <imgdir name="1452037">
-        <string name="desc" value="MISSING INFO"/>
-        <string name="name" value="MISSING NAME"/>
+        <string name="desc" value="缺少信息"/>
+        <string name="name" value="缺少名称"/>
       </imgdir>
       <imgdir name="1452038">
         <string name="desc" value="#c网吧专用.退出游戏后消失.\n#"/>
@@ -90964,11 +90964,11 @@
         <string name="name" value="初级弓手的弓"/>
       </imgdir>
       <imgdir name="1452052">
-        <string name="desc" value="One of the Glimmer Man&apos;s custom weapons, this hybrid bow is powered by an extradimensional essence for high-impact attacks."/>
-        <string name="name" value="Andromeda Bow"/>
+        <string name="desc" value="微光之人的定制武器之一，这把混合弓由超维精华驱动，可发动高冲击力的攻击。"/>
+        <string name="name" value="仙女座弓"/>
       </imgdir>
       <imgdir name="1452053">
-        <string name="name" value="Winkel"/>
+        <string name="name" value="温克尔"/>
       </imgdir>
       <imgdir name="1452054">
         <string name="name" value="阿卡哈"/>
@@ -91616,8 +91616,8 @@
         <string name="name" value="马来西亚国旗（弩）"/>
       </imgdir>
       <imgdir name="1462046">
-        <string name="desc" value="One of the Glimmer Man&apos;s custom weapons, this crossbow is composed of a weightless material said to have originated from Versal."/>
-        <string name="name" value="Void Hunter"/>
+        <string name="desc" value="微光之人的定制武器之一，这把弩由一种据说源自弗萨的无重量材料制成。"/>
+        <string name="name" value="虚空猎手"/>
       </imgdir>
       <imgdir name="1462047">
         <string name="name" value="萨鲁"/>
@@ -92249,8 +92249,8 @@
         <string name="name" value="龙之拳"/>
       </imgdir>
       <imgdir name="1472044">
-        <string name="desc" value="MISSING INFO"/>
-        <string name="name" value="MISSING NAME"/>
+        <string name="desc" value="缺少信息"/>
+        <string name="name" value="缺少名称"/>
       </imgdir>
       <imgdir name="1472045">
         <string name="desc" value="#c网吧专用.退出游戏后消失.\n#"/>
@@ -92308,15 +92308,15 @@
         <string name="name" value="初级飞侠拳套"/>
       </imgdir>
       <imgdir name="1472062">
-        <string name="desc" value="One of the Glimmer Man&apos;s custom weapons, this claw is powered by a vortex of stardust particles, allowing its user to throw stars at supreme speeds.  No enemy can escape its power."/>
-        <string name="name" value="Black Hole"/>
+        <string name="desc" value="微光之人的定制武器之一，这把拳套由星尘粒子漩涡驱动，让使用者能以极速投掷飞镖。没有敌人能逃过它的力量。"/>
+        <string name="name" value="黑洞"/>
       </imgdir>
       <imgdir name="1472063">
         <string name="desc" value="周围有温暖气息所围绕的特制手套,有助于在寒冷区域抵御寒气."/>
         <string name="name" value="魔法手套"/>
       </imgdir>
       <imgdir name="1472064">
-        <string name="name" value="Neva"/>
+        <string name="name" value="涅瓦"/>
       </imgdir>
       <imgdir name="1472065">
         <string name="name" value="库马"/>
@@ -92923,7 +92923,7 @@
         <string name="name" value="蝙蝠怪的吸血鬼之爪"/>
       </imgdir>
       <imgdir name="1482034">
-        <string name="name" value="GMS Knuckle"/>
+        <string name="name" value="GMS 拳套"/>
       </imgdir>
       <imgdir name="1482035">
         <string name="name" value="焰之劍"/>
@@ -93476,7 +93476,7 @@
         <string name="name" value="審判"/>
       </imgdir>
       <imgdir name="1492032">
-        <string name="name" value="Kyrin&apos;s Pistol"/>
+        <string name="name" value="凯琳的手枪"/>
       </imgdir>
       <imgdir name="1492034">
         <string name="name" value="枫叶3年旗"/>
@@ -94159,16 +94159,16 @@
         <string name="name" value="灯笼"/>
       </imgdir>
       <imgdir name="1702052">
-        <string name="desc" value="Get tough! A helmet held in-hand as a weapon. Masks over #cone-handed sword, one-handed axe, one-handed blunt weapon, wand, dagger or a staff#."/>
-        <string name="name" value="In-Hand FB Helmet(Home)"/>
+        <string name="desc" value="来硬的！拿在手上当武器用的头盔。可覆盖 #c单手剑、单手斧、单手钝器、短杖、短刀或长杖#。"/>
+        <string name="name" value="手持橄榄球头盔（主场）"/>
       </imgdir>
       <imgdir name="1702053">
-        <string name="desc" value="Get tough! A helmet held in-hand as a weapon. Masks over #cone-handed sword, one-handed axe, one-handed blunt weapon, wand, dagger or a staff#."/>
-        <string name="name" value="In-Hand FB Helmet(Away)"/>
+        <string name="desc" value="来硬的！拿在手上当武器用的头盔。可覆盖 #c单手剑、单手斧、单手钝器、短杖、短刀或长杖#。"/>
+        <string name="name" value="手持橄榄球头盔（客场）"/>
       </imgdir>
       <imgdir name="1702054">
-        <string name="desc" value="#cMasks over an equipped claw# as a held football. This item does not have the throwing effect."/>
-        <string name="name" value="Football Claw"/>
+        <string name="desc" value="#c可覆盖已装备的拳套#，作为手持橄榄球。此道具没有投掷效果。"/>
+        <string name="name" value="橄榄球拳套"/>
       </imgdir>
       <imgdir name="1702055">
         <string name="desc" value="必须装备弓才可以使用"/>
@@ -94331,8 +94331,8 @@
         <string name="name" value="奶牛拳套"/>
       </imgdir>
       <imgdir name="1702095">
-        <string name="desc" value="A cute froggy glove that masks over an equipped as a #cClaw#."/>
-        <string name="name" value="Frog Glove"/>
+        <string name="desc" value="一只可爱的青蛙手套，可覆盖已装备的 #c拳套#。"/>
+        <string name="name" value="青蛙手套"/>
       </imgdir>
       <imgdir name="1702096">
         <string name="desc" value="可以配用在#c单手剑,单手斧,单手钝器,短剑,短杖,长杖,拳套#的比萨饼盘"/>
@@ -94355,8 +94355,8 @@
         <string name="name" value="圣诞钟"/>
       </imgdir>
       <imgdir name="1702102">
-        <string name="desc" value="A Starblade weapon masks over an equipped #cone-handed sword, one-handed axe, one-handed blunt, short sword, or wand.#"/>
-        <string name="name" value="Starblade"/>
+        <string name="desc" value="星刃武器可覆盖已装备的 #c单手剑、单手斧、单手钝器、短剑或短杖#。"/>
+        <string name="name" value="星刃"/>
       </imgdir>
       <imgdir name="1702103">
         <string name="desc" value="可以配用在弓上的粉色遮阳伞"/>
@@ -94487,8 +94487,8 @@
         <string name="name" value="埃及蛇杖"/>
       </imgdir>
       <imgdir name="1702135">
-        <string name="desc" value="A Vengence Claw that masks over an equipped #cclaw#."/>
-        <string name="name" value="Vengence Claw"/>
+        <string name="desc" value="复仇之爪，可覆盖已装备的 #c拳套#。"/>
+        <string name="name" value="复仇之爪"/>
       </imgdir>
       <imgdir name="1702136">
         <string name="desc" value="可装备在#c除了短枪和指节外,其他武器#上."/>
@@ -101448,7 +101448,7 @@
         <string name="name" value="晴天兔的期盼"/>
       </imgdir>
       <imgdir name="1703213">
-        <string name="name" value="Ink Painting Umbrella Weapon"/>
+        <string name="name" value="水墨画伞武器"/>
       </imgdir>
       <imgdir name="1703214">
         <string name="name" value="黑水剑"/>
@@ -101721,10 +101721,10 @@
         <string name="name" value="雪花肉垫"/>
       </imgdir>
       <imgdir name="1703307">
-        <string name="name" value="[BLACKPINK] 핑크 베놈"/>
+        <string name="name" value="[BLACKPINK] 粉色毒液"/>
       </imgdir>
       <imgdir name="1703308">
-        <string name="name" value="[BLACKPINK] 핑크 아이스"/>
+        <string name="name" value="[BLACKPINK] 粉色冰霜"/>
       </imgdir>
       <imgdir name="1703309">
         <string name="name" value="巨型叉子"/>

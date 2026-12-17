@@ -22,7 +22,7 @@
 /* Author: 		ThreeStep
 	NPC Name: 		Hawkeye (1101007)
 	Description: 	Thunder breaker 3rd job advancement
-	Quest: 			Shinsoo's Teardrop
+	任务：			Shinsoo's Teardrop
 */
 /*
     Author:         Magical-H

@@ -73,7 +73,7 @@ function action(mode, type, selection) {
         set = selection;
         makeitem = makeditem[set];
         for (i = 0; i < reqset[set].length; i++) {
-            menu += "\r\n#L" + i + "##bMake it using #t" + reqset[set][i][0][0] + "# and #t" + reqset[set][i][1][0] + "##k#l";
+            menu += "\r\n#L" + i + "##b使用 #t 制作" + reqset[set][i][0][0] + "# 和 #t" + reqset[set][i][1][0] + "##k#l";
         }
         cm.sendSimple("哈哈... #b#t" + makeitem + "##k 是一种神秘的岩石，只有我才能制造。许多旅行者似乎需要它来获得比魔法值和生命值更强大的技能。有5种方法可以制作 #t" + makeitem + "#。你想用哪种方法制作？" + menu);
     } else if (status == 3) {

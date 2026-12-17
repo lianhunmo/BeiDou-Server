@@ -6595,7 +6595,7 @@
     </imgdir>
     <imgdir name="21120010">
         <string name="name" value="(隐藏) 战神之舞 - 三重重击" />
-        <string name="desc" value="[Master Level : 30]" />
+        <string name="desc" value="[最高等级 : 30]" />
     </imgdir>
     <imgdir name="21121000">
         <string name="name" value="冒险岛勇士" />
@@ -12619,7 +12619,7 @@
     <imgdir name="5221010">
         <string name="name" value="勇士的意志" />
         <string name="h1" value="消耗MP 30，解除诱惑异常状态，冷却时间10分钟" />
-        <string name="h25" value="MP -75，waiting time until next use: 25 min" />
+        <string name="h25" value="MP -75，再次使用等待时间：25 分钟" />
         <string name="desc" value="从异常状态中恢复。\n随着等级的上升，冷却时间逐渐缩短" />
     </imgdir>
     <imgdir name="800">
@@ -12723,7 +12723,7 @@
     </imgdir>
     <imgdir name="9101008">
         <string name="name" value="神圣之火" />
-        <string name="h1" value="Max HP，Max MP 60% increase" />
+        <string name="h1" value="最大 HP、最大 MP 提升 60%" />
         <string name="desc" value="[最高等级:1]全体最大HP和最大MP提升60%" />
     </imgdir>
 </imgdir>

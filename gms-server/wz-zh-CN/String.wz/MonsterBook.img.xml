@@ -14362,7 +14362,7 @@
             <int name="2" value="2022432"/>
             <int name="3" value="2022433"/>
         </imgdir>
-        <string name="episode" value=" Lv. :  47\nForm : Enchanted\n\nA Mithril being created by alchemy means... It&apos;s constitution, made purely by Mithril, makes it a tough opponent."/>
+        <string name="episode" value=" 等级：47\n形态：附魔\n\n由炼金术创造出的秘银生物……它的身体完全由秘银构成，是难以对付的强敌。"/>
     </imgdir>
     <imgdir name="9300274">
         <imgdir name="map">

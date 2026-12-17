@@ -1,7 +1,7 @@
 /*
 	NPC Name: 		The Forgotten Temple Manager
 	Map(s): 		Deep in the Shrine - Twilight of the gods
-	Description: 		Pink Bean
+	Description: 		粉红宝贝
  */
 
 var status;

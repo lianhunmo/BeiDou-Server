@@ -4,7 +4,7 @@ var status = -1;
 
 function start(mode, type, selection) {
     	if (mode == -1) {
-	qm.sendNext("*Sob* Aran has declined my request!");
+	qm.sendNext("*抽泣* 阿兰拒绝了我的请求！");
         qm.dispose();
     } else {
         if (mode == 1)

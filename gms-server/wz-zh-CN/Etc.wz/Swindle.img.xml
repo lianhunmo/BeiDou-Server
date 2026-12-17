@@ -2,33 +2,33 @@
 <imgdir name="Swindle.img">
   <imgdir name="0">
     <imgdir name="word">
-      <string name="0" value="buy cash"/>
-      <string name="1" value="buy cash"/>
-      <string name="2" value="sell cash"/>
-      <string name="3" value="sell cash"/>
-      <string name="4" value="confirmation number"/>
-      <string name="5" value="phone number"/>
-      <string name="6" value="advanced payment"/>
-      <string name="7" value="fraud"/>
+      <string name="0" value="买现金"/>
+      <string name="1" value="买现金"/>
+      <string name="2" value="卖现金"/>
+      <string name="3" value="卖现金"/>
+      <string name="4" value="确认码"/>
+      <string name="5" value="电话号码"/>
+      <string name="6" value="预付款"/>
+      <string name="7" value="诈骗"/>
     </imgdir>
     <imgdir name="warn">
-      <string name="0" value="[Note] Beware of fraudulent messages that offer a gift, requesting you to enter a confirmation number."/>
-      <string name="1" value="[Note] Beware of fraudulent messages that offer an item for a survey, requesting you to enter the confirmation number"/>
-      <string name="2" value="[Note] Beware of fraudulent messages that present you with an offer to charge your cash, requesting sensitive information."/>
+      <string name="0" value="[提示] 警惕以赠送礼物为名、要求你输入确认码的诈骗信息。"/>
+      <string name="1" value="[提示] 警惕以问卷赠送道具为名、要求你输入确认码的诈骗信息。"/>
+      <string name="2" value="[提示] 警惕以代充点数为名、要求你提供敏感信息的诈骗信息。"/>
     </imgdir>
   </imgdir>
   <imgdir name="1">
     <imgdir name="word">
-      <string name="0" value="party member"/>
-      <string name="1" value="party"/>
-      <string name="2" value="invite party member"/>
-      <string name="3" value="invite party member"/>
-      <string name="4" value="invite party member"/>
-      <string name="5" value="party mem"/>
+      <string name="0" value="组队成员"/>
+      <string name="1" value="组队"/>
+      <string name="2" value="邀请组队成员"/>
+      <string name="3" value="邀请组队成员"/>
+      <string name="4" value="邀请组队成员"/>
+      <string name="5" value="组队成"/>
     </imgdir>
     <imgdir name="warn">
-      <string name="0" value="[Note]You can use Party Search (hotkey: O) to find party members more easily."/>
-      <string name="1" value="[Note]You can join a party automatically using the Game option."/>
+      <string name="0" value="[提示] 你可以使用组队搜索（快捷键：O）更轻松地寻找队员。"/>
+      <string name="1" value="[提示] 你可以通过游戏选项自动加入队伍。"/>
     </imgdir>
   </imgdir>
   <imgdir name="2">
@@ -39,8 +39,8 @@
       <string name="3" value="제재"/>
     </imgdir>
     <imgdir name="warn">
-      <string name="0" value="[공지]운영자는 결코 유저에게 개인정보나 아이템 등을 요구하지 않습니다. 운영자를 사칭하는 사기 행위에 주의하시기 바랍니다."/>
-      <string name="1" value="[공지]운영자를 사칭하거나 운영정책에 위반되는 행위를 할 경우 제재될 수 있습니다."/>
+      <string name="0" value="[公告] 运营人员绝不会向玩家索要个人信息或道具等。请注意冒充运营人员的诈骗行为。"/>
+      <string name="1" value="[公告] 冒充运营人员或违反运营政策的行为，将可能受到处罚。"/>
     </imgdir>
   </imgdir>
   <imgdir name="3">
@@ -55,9 +55,9 @@
       <string name="7" value="현금"/>
     </imgdir>
     <imgdir name="warn">
-      <string name="0" value="[공지]주민등록번호나 전화번호, 계좌번호 등은 타인이 악용할 수 있으므로, 개인정보 유출에 주의하시기 바랍니다."/>
-      <string name="1" value="[공지]전화번호나 계좌번호 등이 유출될 경우 타인이 악용할 수 있으므로, 개인 신상정보를 묻는 사기 행위에 주의하시기 바랍니다."/>
-      <string name="2" value="[공지]주민등록번호나 전화번호 등 타인의 신상을 유출해 악용할 경우 제재될 수 있습니다."/>
+      <string name="0" value="[公告] 身份证号、电话号码、银行账号等可能被他人盗用，请注意保护个人信息。"/>
+      <string name="1" value="[公告] 电话号码、银行账号等一旦泄露就可能被他人盗用，请警惕套取个人信息的诈骗行为。"/>
+      <string name="2" value="[公告] 泄露他人身份证号、电话号码等个人信息并加以盗用的行为，将可能受到处罚。"/>
     </imgdir>
   </imgdir>
   <imgdir name="4">
@@ -68,8 +68,8 @@
       <string name="3" value="원격제어"/>
     </imgdir>
     <imgdir name="warn">
-      <string name="0" value="[공지]타인이 메신저를 이용해 컴퓨터를 원격 제어할 경우, 컴퓨터에 악성 (해킹) 프로그램이 설치될 수 있으니 주의하시기 바랍니다."/>
-      <string name="1" value="[공지]메신저를 이용해 타인의 컴퓨터를 원격 제어하여 악성 프로그램을 설치할 경우 제재될 수 있습니다."/>
+      <string name="0" value="[公告] 他人若通过即时通讯软件远程控制你的电脑，可能会在你的电脑上安装恶意（黑客）程序，请务必注意。"/>
+      <string name="1" value="[公告] 利用即时通讯软件远程控制他人电脑并安装恶意程序的行为，将可能受到处罚。"/>
     </imgdir>
   </imgdir>
   <imgdir name="5">
@@ -80,9 +80,9 @@
       <string name="3" value="아이템매니아"/>
     </imgdir>
     <imgdir name="warn">
-      <string name="0" value="[공지]메소나 아이템, 불법프로그램 등을 판매한다고 하며 현금 거래를 유도하는 사기 행위에 주의하시기 바랍니다."/>
-      <string name="1" value="[공지]현금거래에서 발생하는 피해는 보상이나 복구 처리를 받으실 수 없습니다."/>
-      <string name="2" value="[공지]메소나 아이템, 아이디, 불법프로그램 등을 현금으로 매매하거나 이를 시도하는 경우 제재될 수 있습니다."/>
+      <string name="0" value="[公告] 请警惕以出售金币、道具或非法程序为名诱导现金交易的诈骗行为。"/>
+      <string name="1" value="[公告] 现金交易造成的损失无法获得补偿或恢复处理。"/>
+      <string name="2" value="[公告] 以现金买卖或试图买卖金币、道具、账号、非法程序等的行为，将可能受到处罚。"/>
     </imgdir>
   </imgdir>
 </imgdir>

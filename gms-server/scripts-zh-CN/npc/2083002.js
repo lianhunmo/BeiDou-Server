@@ -23,7 +23,7 @@
 /**
  *Crystal of Roots
  *@Author: Ronan
- *@NPC: Crystal of Roots
+ *@NPC：Crystal of Roots
  */
 function start() {
     cm.sendYesNo("你想要离开吗？");

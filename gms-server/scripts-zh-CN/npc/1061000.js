@@ -22,7 +22,7 @@
 /* Chrishrama
 	Dungeon: Sleepywood (105040300)
 	
-	Refining NPC: 
+	Refining NPC：
 	* Shoes - All classes, 25 (20 for magicians)-60
 */
 

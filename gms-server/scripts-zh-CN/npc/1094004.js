@@ -20,7 +20,7 @@
 */
 /*
     Author: Kevin (DietStory v1.02)
-    NPC: Bush - Abel Glasses Quest
+    NPC：Bush - Abel Glasses Quest
 */
 
 var rolled = 0;

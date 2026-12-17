@@ -1,7 +1,7 @@
 /* Author: aaroncsn <MapleSea Like>
 	NPC Name: 		Karcasa
 	Map(s): 		The Burning Sands: Tents of the Entertainers(260010600)
-	Description: 		Warps to Victoria Island
+	Description: 		Warps to 维多利亚岛
 */
 var towns = [100000000, 101000000, 102000000, 103000000, 104000000];
 

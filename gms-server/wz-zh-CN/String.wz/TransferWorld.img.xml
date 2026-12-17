@@ -1,38 +1,38 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <imgdir name="TransferWorld.img">
     <imgdir name="TransferWorld">
-        <string name="Text00" value="#eRULES FOR CHARACTER TRANSFER#n\r\n\r\n\r\n\r\n"/>
-        <string name="Text01" value="YOU WILL BE ABLE TO TRANSFER TO ANOTHER SERVER IN MAPLESTORY (THE &quot;GAME&quot;) SUBJECT TO THE FOLLOWING RULES AND REGULATIONS: \R\N\R\N\R\N"/>
-        <string name="Text02" value="1. If a character transfers to a different server world, any item currently in the MTS; Transfer Inventory, or categorized as Not Yet Sold may disappear.  \r\n If you are bidding in an auction or registered an item under &lt;Wanted&gt;, the money you have paid in advance will not be refunded. \r\n Please complete all of your transactions in MTS before initiating a Character Transfer, and remember that any lost item(s) or NX due to user error will not be compensated.  \r\n\r\n"/>
-        <string name="Text03" value="2. To be eligible for transfer you must be at level 20 or higher. \r\n\r\n"/>
-        <string name="Text04" value="3. Your quest history and all quests you have started will be carried over once your transfer to the new server is complete. \r\n\r\n"/>
-        <string name="Text05" value="4.  All items (including up to One Million Mesos) will be carried over and transferred with you to the new server. \r\n\r\n"/>
-        <string name="Text06" value="5.  Your items that are tagged will not be changed. \r\n\r\n"/>
-        <string name="Text07" value="6.  Characters transferred will appear on the ranking of the world transferred but will be tagged as &quot;Immigrant&quot;. \r\n\r\n"/>
-        <string name="Text08" value="7.  All approved transfers shall be processed in due course and completed during the next server check and patch following the transfer.  Server check and patch time may change depending on development schedule.  Users should refer to MapleStory&apos;s Notices for server check and patch time. \r\n\r\n"/>
-        <string name="Text09" value="LIMITATIONS ON TRANSFERS: \r\n\r\n\r\n"/>
-        <string name="Text10" value="1.  Your character(s) may not be transferred to the newest server. \r\n\r\n"/>
-        <string name="Text11" value="2.  If married, your character(s) must get annulled prior to transferring worlds. \r\n\r\n"/>
-        <string name="Text12" value="3.  If you already have three (3) characters on a server, you may not transfer any more characters to that server. \r\n\r\n"/>
-        <string name="Text13" value="4.  When transferring to another world, you will appear on the rankings for that world; however, you will have an &quot;immigrant&quot; tag. \r\n\r\n"/>
-        <string name="Text14" value="5.  Transfer of meso currency is limited to no more than One Million Mesos. \r\n\r\n"/>
-        <string name="Text15" value="6.  Once a transfer takes place, your guild and friends list will be deleted. \r\n\r\n"/>
-        <string name="Text16" value="7.   You will not be allowed to transfer if your account records show any ban history longer than 7 days while playing the Game. \r\n\r\n If you have any ban history within the past one month, you will not be able to purchase the character transfer item. \r\n\r\n"/>
-        <string name="Text17" value="8. Nexon may refuse your request to transfer. In the event your request is cancelled, you will be given a full refund. \r\n\r\n"/>
-        <string name="Text18" value="9.  If you are the leader of a Guild, you may not transfer your character until you surrender leadership of the Guild to another player. \r\n\r\n"/>
-        <string name="Text19" value="10. Characters cannot create a guild if they are in process of transferring to another world. \r\n\r\n"/>
-        <string name="Text20" value="11. User cannot delete a character if it&apos;s currently going through a transfer. \r\n\r\n"/>
-        <string name="Text21" value="12. User cannot create a new character under the account that has requested a transfer.  After the transfer concludes and there is an open character slot free for that world, you may create a new character. \r\n\r\n"/>
-        <string name="Text22" value="13.  Transfers shall be limited to no more than once per month. \r\n\r\n"/>
-        <string name="Text23" value="14.  Nexon reserves the right to reject any request, in full or in part, of any transfer -- for any reason or no reason -- in its sole discretion. All terms and conditions of the Nexon User Agreement and Software License (EUASL), the Station Terms of Service and the Rules of Conduct found on www.nexon.net continue to apply to any and all accounts. You will not be allowed to transfer an account that is not yours and that was not originally registered by you. \r\n\r\n"/>
-        <string name="Text24" value="15. You will initially be charged NX (as set forth below) after which time your request shall be approved and processed. No refunds will be permitted once your request is approved and processed, except if set forth herein. \r\n\r\n"/>
-        <string name="Text25" value="16. You may not get married until your Character transfer request is completed. \r\n\r\n"/>
-        <string name="Text26" value="17. You may only transfer one character at a time per account.  If you have a transfer request pending, you must wait until that request completes to transfer another character from the same account.  \r\n\r\n"/>
-        <string name="Text27" value="FEE SCHEDULE\R\N\R\N\R\N"/>
-        <string name="Text28" value="For each character transfer - 25,000 NX \r\n\r\n"/>
-        <string name="Text29" value="BY CLICKING ON THE &quot;I ACCEPT&quot; BUTTON BELOW, YOU ACKNOWLEDGE THAT (1) YOU HAVE READ AND REVIEWED THIS AGREEMENT IN ITS ENTIRETY, (2) YOU AGREE TO BE BOUND BY THIS AGREEMENT, (3) YOU HAVE THE POWER, AUTHORITY AND LEGAL RIGHT TO ENTER INTO THIS AGREEMENT, (4) THIS AGREEMENT CONSTITUTES A BINDING AND ENFORCEABLE AGREEMENT, AND (5) WITHOUT LIMITING YOUR CONSENT TO OR THE SCOPE OF THIS AGREEMENT OR THE LICENSES GRANTED HEREIN, OR ANY FUTURE GRANT OF RIGHTS, CONSENT, AGREEMENTS, ASSIGNMENTS, AND WAIVERS YOU MAKE WITH RESPECT THERETO, YOU HEREBY RATIFY ANY PRIOR GRANT OF RIGHTS, CONSENTS, AGREEMENTS, ASSIGNMENTS AND WAIVERS MADE BY YOU.\r\n\r\n"/>
-        <string name="Text30" value="#e(C) 2007 Nexon America, Inc.--  All Rights Reserved#n\r\n\r\n"/>
-        <string name="Text31" value="#eUpdated: June 19th, 2008#n\r\n\r\n"/>
+        <string name="Text00" value="#e角色转移规则#n\r\n\r\n\r\n\r\n"/>
+        <string name="Text01" value="在遵守以下规则与条例的前提下，你可以将角色转移到《冒险岛》（以下简称“游戏”）的其他服务器： \R\N\R\N\R\N"/>
+        <string name="Text02" value="1. 角色转移到其他服务器时，当前存放在 MTS、转移背包中或标记为“尚未售出”的道具可能会消失。  \r\n 如果你正在参与拍卖竞价或在&lt;求购&gt;中登记了道具，已预先支付的款项将不予退还。 \r\n 请在发起角色转移前完成所有 MTS 交易，并请注意，因用户操作失误导致的任何道具或 NX 损失均不予补偿。  \r\n\r\n"/>
+        <string name="Text03" value="2. 只有达到 20 级或以上才有资格进行转移。 \r\n\r\n"/>
+        <string name="Text04" value="3. 转移至新服务器完成后，你的任务记录以及所有已开始的任务都会被保留。 \r\n\r\n"/>
+        <string name="Text05" value="4.  所有道具（包括最多 100 万金币）都会随你一起转移到新服务器。 \r\n\r\n"/>
+        <string name="Text06" value="5.  你已标记的道具不会发生变化。 \r\n\r\n"/>
+        <string name="Text07" value="6.  转移后的角色会出现在转移所在服务器的排行榜上，但会被标记为“移民”。 \r\n\r\n"/>
+        <string name="Text08" value="7.  所有已批准的转移申请都会在适当的时候处理，并在转移后的下次服务器维护与更新期间完成。服务器维护与更新时间可能因开发进度而变化，用户应参照冒险岛的公告了解维护与更新时间。 \r\n\r\n"/>
+        <string name="Text09" value="转移限制： \r\n\r\n\r\n"/>
+        <string name="Text10" value="1.  你的角色不能转移到最新的服务器。 \r\n\r\n"/>
+        <string name="Text11" value="2.  若角色已婚，须先解除婚姻关系才能转移服务器。 \r\n\r\n"/>
+        <string name="Text12" value="3.  如果你在某个服务器上已有三 (3) 个角色，则无法再向该服务器转移角色。 \r\n\r\n"/>
+        <string name="Text13" value="4.  转移到其他服务器后，你会出现在该服务器的排行榜上，但会带有“移民”标记。 \r\n\r\n"/>
+        <string name="Text14" value="5.  可携带的金币上限为 100 万。 \r\n\r\n"/>
+        <string name="Text15" value="6.  转移完成后，你的公会和好友列表将被删除。 \r\n\r\n"/>
+        <string name="Text16" value="7.   若你的账号记录显示在游戏中有超过 7 天的封禁历史，则不允许转移。 \r\n\r\n 如果你在过去一个月内有任何封禁记录，将无法购买角色转移道具。 \r\n\r\n"/>
+        <string name="Text17" value="8. Nexon 可能会拒绝你的转移申请。若申请被取消，将全额退款。 \r\n\r\n"/>
+        <string name="Text18" value="9.  如果你是公会会长，须先将公会领导权交给其他玩家后才能转移角色。 \r\n\r\n"/>
+        <string name="Text19" value="10. 正在转移至其他服务器的角色无法创建公会。 \r\n\r\n"/>
+        <string name="Text20" value="11. 正在转移过程中的角色无法删除。 \r\n\r\n"/>
+        <string name="Text21" value="12. 已申请转移的账号无法创建新角色。转移完成且该服务器有空余角色栏位后，你才可以创建新角色。 \r\n\r\n"/>
+        <string name="Text22" value="13.  转移每月最多只能进行一次。 \r\n\r\n"/>
+        <string name="Text23" value="14.  Nexon 保留以任何理由或无理由、自行决定全部或部分拒绝任何转移申请的权利。Nexon 用户协议与软件许可（EUASL）、Station 服务条款以及 www.nexon.net 上的行为准则的所有条款与条件仍适用于任何及所有账号。你不得转移非你所有、且并非由你最初注册的账号。 \r\n\r\n"/>
+        <string name="Text24" value="15. 系统将先向你收取 NX（如下所述），之后你的申请才会被批准并处理。申请获批准并处理后，除本协议另有规定外，不予退款。 \r\n\r\n"/>
+        <string name="Text25" value="16. 在角色转移申请完成前，你无法结婚。 \r\n\r\n"/>
+        <string name="Text26" value="17. 每个账号一次只能转移一个角色。如果你有尚未完成的转移申请，必须等待该申请完成后方可转移同一账号中的其他角色。  \r\n\r\n"/>
+        <string name="Text27" value="费用标准\R\N\R\N\R\N"/>
+        <string name="Text28" value="每次角色转移 - 25,000 NX \r\n\r\n"/>
+        <string name="Text29" value="点击下方“我接受”按钮，即表示你确认：(1) 你已完整阅读并审阅本协议；(2) 你同意受本协议约束；(3) 你拥有订立本协议的权力、权限及合法权利；(4) 本协议构成具有约束力且可执行的协议；(5) 在不限制你对本协议或本协议所授予许可的同意范围、以及你今后就此作出的任何权利授予、同意、协议、转让和弃权的前提下，你特此认可此前由你作出的任何权利授予、同意、协议、转让和弃权。\r\n\r\n"/>
+        <string name="Text30" value="#e(C) 2007 Nexon America, Inc.--  保留所有权利#n\r\n\r\n"/>
+        <string name="Text31" value="#e更新日期：2008 年 6 月 19 日#n\r\n\r\n"/>
     </imgdir>
     <imgdir name="Version">
         <int name="Number" value="1"/>

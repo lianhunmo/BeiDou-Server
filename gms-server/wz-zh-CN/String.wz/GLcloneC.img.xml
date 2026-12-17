@@ -2,52 +2,52 @@
 <imgdir name="GLcloneC.img">
     <imgdir name="Class">
         <imgdir name="0">
-            <string name="Class" value="Warrior"/>
-            <string name="Desc" value="Warrior - at 1st job status."/>
-            <string name="InitStatDesc" value="AP: STR35, Unused AP: 123"/>
-            <string name="InitSPDesc" value="SP: All skills blank (Unused SP: 61)"/>
-            <string name="StartMap" value="Starting Map: Perion"/>
-            <string name="Equip" value="Has defense equips and weapons."/>
-            <string name="Item" value="Has potions, chair and 100,000 mesos."/>
+            <string name="Class" value="战士"/>
+            <string name="Desc" value="战士 - 已完成一转状态。"/>
+            <string name="InitStatDesc" value="能力点：力量35，未分配能力点：123"/>
+            <string name="InitSPDesc" value="技能点：所有技能均未加点（未分配技能点：61）"/>
+            <string name="StartMap" value="起始地图：佩里昂"/>
+            <string name="Equip" value="拥有防御装备和武器。"/>
+            <string name="Item" value="拥有药水、椅子以及 100,000 金币。"/>
         </imgdir>
         <imgdir name="1">
-            <string name="Class" value="Magician"/>
-            <string name="Desc" value="Magician - at 1st job status."/>
-            <string name="InitStatDesc" value="AP: INT20,  Unused AP: 138"/>
-            <string name="InitSPDesc" value="SP: All skills blank (Unused SP: 67)"/>
-            <string name="StartMap" value="Starting Map: Ellinia"/>
-            <string name="Equip" value="Has defense equips and weapons."/>
-            <string name="Item" value="Has potions, chair and 100,000 mesos."/>
+            <string name="Class" value="法师"/>
+            <string name="Desc" value="法师 - 已完成一转状态。"/>
+            <string name="InitStatDesc" value="能力点：智力20，未分配能力点：138"/>
+            <string name="InitSPDesc" value="技能点：所有技能均未加点（未分配技能点：67）"/>
+            <string name="StartMap" value="起始地图：埃利尼亚"/>
+            <string name="Equip" value="拥有防御装备和武器。"/>
+            <string name="Item" value="拥有药水、椅子以及 100,000 金币。"/>
         </imgdir>
         <imgdir name="2">
-            <string name="Class" value="Bowman"/>
-            <string name="Desc" value="Bowman - at 1st job status."/>
-            <string name="InitStatDesc" value="AP: DEX25, Unused AP: 133"/>
-            <string name="InitSPDesc" value="SP: All skills blank (Unused SP: 61)"/>
-            <string name="StartMap" value="Starting Map: Henesys"/>
-            <string name="Equip" value="Has defense equips and 2 weapons."/>
-            <string name="Item" value="Has potions, chair and 100,000 mesos."/>
+            <string name="Class" value="弓箭手"/>
+            <string name="Desc" value="弓箭手 - 已完成一转状态。"/>
+            <string name="InitStatDesc" value="能力点：敏捷25，未分配能力点：133"/>
+            <string name="InitSPDesc" value="技能点：所有技能均未加点（未分配技能点：61）"/>
+            <string name="StartMap" value="起始地图：射手村"/>
+            <string name="Equip" value="拥有防御装备和 2 把武器。"/>
+            <string name="Item" value="拥有药水、椅子以及 100,000 金币。"/>
         </imgdir>
         <imgdir name="3">
-            <string name="Class" value="Thief"/>
-            <string name="Desc" value="Thief - at 1st job status."/>
-            <string name="InitStatDesc" value="AP: DEX25, Unused AP: 133"/>
-            <string name="InitSPDesc" value="SP: All skills blank (Unused SP: 61)"/>
-            <string name="StartMap" value="Starting Map: Kerning City"/>
-            <string name="Equip" value="Has defense equips and 2 weapons."/>
-            <string name="Item" value="Has potions, chair and 100,000 mesos."/>
+            <string name="Class" value="盗贼"/>
+            <string name="Desc" value="盗贼 - 已完成一转状态。"/>
+            <string name="InitStatDesc" value="能力点：敏捷25，未分配能力点：133"/>
+            <string name="InitSPDesc" value="技能点：所有技能均未加点（未分配技能点：61）"/>
+            <string name="StartMap" value="起始地图：克林市"/>
+            <string name="Equip" value="拥有防御装备和 2 把武器。"/>
+            <string name="Item" value="拥有药水、椅子以及 100,000 金币。"/>
         </imgdir>
         <imgdir name="4">
-            <string name="Class" value="Pirate"/>
-            <string name="Desc" value="Pirate - at 1st job status."/>
-            <string name="InitStatDesc" value="AP: DEX20, Unused AP: 138"/>
-            <string name="InitSPDesc" value="SP: All skills blank (Unused SP: 61)"/>
-            <string name="StartMap" value="Starting Map: Nautilus"/>
-            <string name="Equip" value="Has defense equips and 2 weapons."/>
-            <string name="Item" value="Has potions, chair and 100,000 mesos."/>
+            <string name="Class" value="海盗"/>
+            <string name="Desc" value="海盗 - 已完成一转状态。"/>
+            <string name="InitStatDesc" value="能力点：敏捷20，未分配能力点：138"/>
+            <string name="InitSPDesc" value="技能点：所有技能均未加点（未分配技能点：61）"/>
+            <string name="StartMap" value="起始地图：诺提勒斯"/>
+            <string name="Equip" value="拥有防御装备和 2 把武器。"/>
+            <string name="Item" value="拥有药水、椅子以及 100,000 金币。"/>
         </imgdir>
-        <string name="Step4_W_Desc" value="Would you like to distribute SP to the \n#rImproved MaxHP Increased skill?#k\nUpon selecting this option, SP will be used and character will be created with the increased HP.\n#rSkill Description:#k This skill boosts up the amount of increase on MaxHP after each Level Up or AP used on MaxHP; Required Skill: #bAt least Level 5 on Improving HP Recovery.#k"/>
-        <string name="Step4_M_Desc" value="Would you like to distribute SP to the \n#rImproved MaxMP Increased skill?#k\nUpon selecting this option, SP will be used and character will be created with the increased MP.\n#rSkill Description:#k This skill boosts up the amount of increase on MaxMP after each Level Up or AP used on MaxMP; Required Skill: #bAt least Level 5 on Improving MP Recovery.#k"/>
-        <string name="Finish_Desc" value="All settings are complete.\r\nTo change previous settings, click the #bBACK#k button.\r\nTo proceed with the character creation, click the #bFINISH#k button.\r\n#rOnce the character is created, it cannot be undone.#k"/>
+        <string name="Step4_W_Desc" value="是否要将技能点分配到\n#r提升最大HP 技能？#k\n选择此项后，将消耗技能点，角色创建时最大HP会得到提升。\n#r技能说明：#k 此技能可提升每次升级或使用能力点提升最大HP时的增加量；前置技能：#bHP恢复至少 5 级。#k"/>
+        <string name="Step4_M_Desc" value="是否要将技能点分配到\n#r提升最大MP 技能？#k\n选择此项后，将消耗技能点，角色创建时最大MP会得到提升。\n#r技能说明：#k 此技能可提升每次升级或使用能力点提升最大MP时的增加量；前置技能：#bMP恢复至少 5 级。#k"/>
+        <string name="Finish_Desc" value="所有设置已完成。\r\n如需更改之前的设置，请点击 #b返回#k 按钮。\r\n要继续创建角色，请点击 #b完成#k 按钮。\r\n#r角色创建后无法撤销。#k"/>
     </imgdir>
 </imgdir>

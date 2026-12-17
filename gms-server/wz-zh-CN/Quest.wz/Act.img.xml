@@ -368,7 +368,7 @@
     <imgdir name="1029">
         <imgdir name="0">
             <string name="0" value="유후~ 안녕하세요? 보아하니... 당신은 막 레벨 2가 되신 모양이군요. 그렇다면 #bAP#k를 얻으셨을 텐데, 갖고 있는 AP를 어디에 투자하실지는 정하셨나요? 아니, 아직도 AP가 뭔지 모르신다고요? 이런이런... 그렇다면 이 쌤이 친절하게 설명해 드리죠"/>
-            <string name="1" value="AP는 #bABILITY POINT#k를 말한답니다. 자, 어서 #bS키#k를 눌러보세요. 그럼 당신이 가지고 있는 스탯들이 한 눈에 보일 겁니다. 그 중에서도 AP는 왼쪽 하단에 있죠. 아직 아무 곳에도 AP를 투자하지 않았다면 AP가 5일 거예요. 그렇다면 AP를 어디에 쓰냐고요? "/>
+            <string name="1" value="AP指的是#b能力点#k。来，快按一下#bS键#k看看吧。这样你拥有的各项属性就能一目了然。其中AP位于左下方。如果你还没有在任何地方投入AP，那么AP会是5点。那么，AP该用在哪里呢？ "/>
             <string name="2" value="AP는 당신의 여러 스탯을 향상시키는데 쓰인답니다. AP를 #bSTR에 투자하면 힘이, INT에 투자하면 지력이, DEX에 투자하면 민첩성이, LUK에 투자하면 운이 향상#k되죠. 혹, 원하신다면 HP나 MP를 늘리는 일도 할 수 있답니다. 활용하는 방법에 따라 AP의 가치는 무궁무진하다는 거죠!"/>
             <string name="3" value="이제 AP의 사용법은 아셨나요? AP를 잘 활용하는 모험가야말로 진짜 노련한 모험가이지요. 하지만 당신은 아직 초보이시니... 전직과 AP 투자에 관한 작은 조언을 한 가지 더 드려야겠군요. "/>
             <imgdir name="no">
@@ -456,7 +456,7 @@
     <imgdir name="1035">
         <imgdir name="0">
             <string name="0" value="이야~ 새로운 여행자인가? 내 이름은 토드야. 이곳에서 새로운 여행자들에게 몬스터 사냥법에 대해 알려주고 있지. 버섯마을 안에는 몬스터가 없지만 마을에서 조금만 벗어나도 몬스터들이 우글대고 있어서, 처음 여행하는 사람들은 위험하거든."/>
-            <string name="1" value="우선 기본 공격은 Crtl 키로 할 수 있어. 닿지 않도록 조심하면서 몬스터에게 다가가서 공격하면 돼. 별로 어렵지 않지? 그럼 어디 한 번 직접 몬스터 사냥을 해볼래?"/>
+            <string name="1" value="首先，基础攻击可以用 Ctrl 键进行。小心别被碰到，靠近怪物再攻击就行了。并不太难吧？那么，要不要亲自去打打怪物试试？"/>
             <imgdir name="no">
                 <string name="0" value="흐음. 아직 겁이 나는 모양이지? 걱정할 것 없어. 차분히 연습하다 보면 금방 강해질 수 있을 거야."/>
             </imgdir>
@@ -11322,12 +11322,12 @@
     </imgdir>
     <imgdir name="3330">
         <imgdir name="0">
-            <string name="0" value="Hey! You're the one that helped me continue the studies regarding the Roids! So nice to see you! Thanks to your help, I think I can figure out how the Roids work. The thing is, I am currently conducting other research, and I need more items to work with. Can you help me out once more?"/>
+            <string name="0" value="嘿！你就是帮我继续研究人造人的那个人吧！很高兴见到你！多亏你的帮助，我想我已经能弄清楚人造人的运作原理了。只不过我现在正在做别的研究，还需要更多材料。你能再帮我一次吗？"/>
             <imgdir name="no">
-                <string name="0" value="Wait, are you busy?  Oh...darn!  There's nothing I can do then...where am I going to get the propellers?"/>
+                <string name="0" value="等等，你很忙吗？ 噢……真糟糕！ 那我就没办法了……我该去哪里弄到螺旋桨呢？"/>
             </imgdir>
             <imgdir name="yes">
-                <string name="0" value="Thank you so much!  Please go get 50 propellers for the Neo-Huroids. That should be enough to generate power for the heavy Neo-Huroids!  Thanks!"/>
+                <string name="0" value="太感谢你了！ 请去帮我收集 50 个螺旋桨，用于新型人造人。那应该足够为重型新型人造人提供动力了！ 谢谢！"/>
             </imgdir>
         </imgdir>
         <imgdir name="1">
@@ -11357,16 +11357,16 @@
     </imgdir>
     <imgdir name="3332">
         <imgdir name="0">
-            <string name="0" value="Hello traveler! I am sure you've traveled to many different places, but... I don't think you've encountered a Humanoid before. You seem very surprised. That's understandable...even in Magatia, there's only one Humanoid, and you're looking at him!"/>
-            <string name="1" value="I don't remember the past. I mean, I may not even have one. I don't even remember who made me. It's just like one day, I found myself standing here.  Quite odd to merely exist, with no prior memories.  Imagine if you couldn't remember what your mother looked like?  Or your first kiss? Its strange for others to speak of this, as I have no comparable experience."/>
-            <string name="2" value="That doesn't sadden me, however. I am very satisfied with where I am right now. I know it sounds weird for a Humanoid to use the word &quot;satisfied&quot;, but ... that's true. I like it here. I even have a friend here, Keeny."/>
-            <string name="3" value="My little Fairy friend always makes sure to drop by. Thanks to her, I find myself losing track of time because I am having so much fun with her. That's why I want to give her a small present to show her my gratitude. Can you help me find one?"/>
+            <string name="0" value="你好，旅行者！我想你一定去过许多不同的地方，但……你以前应该没有遇见过人造人吧。你看起来很惊讶。这也难怪……即使在玛加提亚，也只有一个人造人，而他就在你眼前！"/>
+            <string name="1" value="我不记得过去。我是说，我或许根本没有过去。我甚至不记得是谁制造了我。就像某一天，我发现自己站在了这里。仅仅存在着，却没有任何过去的记忆，这实在很奇妙。想象一下，如果你不记得母亲长什么样子？ 或者你的初吻？别人谈起这些时我会觉得很奇怪，因为我没有可与之相比的经历。"/>
+            <string name="2" value="不过，这并不会让我难过。我对自己现在的处境非常满意。我知道一个人造人使用“满意”这个词听起来很怪，但……这是真的。我喜欢这里。我在这里甚至有一个朋友，基尼。"/>
+            <string name="3" value="我的小精灵朋友总会来看我。多亏了她，我常常因为和她玩得太开心而忘记时间。所以我想送她一份小礼物来表达我的感谢。你能帮我找一份吗？"/>
             <imgdir name="no">
-                <string name="0" value="I suggest you talk to Keeny, too. She's very vibrant, the only bright light in the somber, dark aura of this town. Talk to her for a while, and you'll find yourself smiling. I am sure the feelings I feel are a bit different from what the humans may feel, but still...I am...happy whenever she's near me."/>
+                <string name="0" value="我也建议你和基尼聊聊。她非常活泼，是这座阴沉昏暗的小镇里唯一的光亮。和她聊上一会儿，你就会不自觉地笑起来。我确定我感受到的情感与人类感受到的有些不同，但即便如此……每当她在我身边时……我都很……开心。"/>
             </imgdir>
             <imgdir name="yes">
-                <string name="0" value="Thank you. Can you get me 100 pieces of Steel and 100 pieces of Mithril? Those are the items I'll need to make a present for her. Something that Keeny will really love."/>
-                <string name="1" value="Steel and Mithril pieces can be found through Iron Mutae and Mithril Mutae, respectively."/>
+                <string name="0" value="谢谢你。你能帮我弄到 100 块钢铁和 100 块秘银吗？那些是我为她制作礼物所需的材料。要做一件基尼一定会非常喜欢的东西。"/>
+                <string name="1" value="钢铁和秘银可以分别从铁变异体和秘银变异体身上获得。"/>
             </imgdir>
         </imgdir>
         <imgdir name="1">
@@ -11444,14 +11444,14 @@
     </imgdir>
     <imgdir name="3336">
         <imgdir name="0">
-            <string name="0" value="What do you want from an old guy like me? If it's about magic or alchemy, I can help you, but...what? A Snowfield Rose seed? Yes, I have a few, but how in the world did you know about that? "/>
-            <string name="1" value="The Snowfield Rose is a flower borne out of alchemy.  Some may say its an abomination of nature, but I look at it as enhancement of nature's flawed qualities.  Most people don't know that. I don't think you are an alchemist either, so I am baffled as to how you found out about it..."/>
-            <string name="2" value="The seed of the Snowfield Rose is a special, rare item. I can't give it to you for free...however, if you do me a favor, then I will give you one. Deal?"/>
+            <string name="0" value="你找我这样的老头子有什么事？如果是魔法或炼金术方面的事，我可以帮你，但……什么？雪原玫瑰的种子？没错，我确实有几颗，可你到底是怎么知道这件事的？ "/>
+            <string name="1" value="雪原玫瑰是经由炼金术诞生的花朵。 有人会说它是违背自然的怪物，但我认为它是对自然缺陷品质的改良。 大多数人并不知道这一点。我也不觉得你是炼金术士，所以我实在不明白你是怎么知道它的……"/>
+            <string name="2" value="雪原玫瑰的种子是特殊而稀有的物品。我不能白送给你……不过，如果你帮我一个忙，我就给你一颗。成交吗？"/>
             <imgdir name="no">
-                <string name="0" value="If you decline this offer, then I can't give you the seed of the Snowfield Rose either. I am sorry, but its much too valuable, even dangerous in the wrong hands. "/>
+                <string name="0" value="如果你拒绝这个提议，那我也不能给你雪原玫瑰的种子。很抱歉，但它实在太珍贵了，落到坏人手里甚至会十分危险。 "/>
             </imgdir>
             <imgdir name="yes">
-                <string name="0" value="Then I want you to defeat 100 Leattys. Everyone in town have been vocal about how they are destroying Orbis Tower, so if you help them out by defeating Leattys, then I'll give you the seed of the Snowfield Rose."/>
+                <string name="0" value="那我要你去击败 100 只利提。镇上所有人都抱怨它们正在破坏天空之城塔，所以如果你帮他们击败利提，我就把雪原玫瑰的种子给你。"/>
             </imgdir>
         </imgdir>
         <imgdir name="1">
@@ -11465,14 +11465,14 @@
     </imgdir>
     <imgdir name="3337">
         <imgdir name="0">
-            <string name="0" value="Did you see scorpions outside this town...? They look a little funny, but they aren't to be messed with. Unless you are a skilled warrior, they can be very tough to handle.  Their sting is no joke!"/>
-            <string name="1" value="How do I know this so well?  I was abused by them before, that's why. Let's just say that I paid the price of taking them lightly. &lt;He rubs the right side of his face&gt; I know it looks natural, it's made quite well for something that's mechanical from the get go."/>
-            <string name="2" value="I still haven't found a way to fully integrate the machine into my life. I have to take medication on a daily basis in order to save my sight...and now that I think about it, you shouldn't have trouble acquring the ingredients for the medicine... can you help me out?"/>
+            <string name="0" value="你看到镇外的蝎子了吗……？它们看起来有点滑稽，但绝不好惹。除非你是熟练的战士，否则它们会很难对付。 它们的毒刺可不是闹着玩的！"/>
+            <string name="1" value="我为什么这么清楚？ 因为我以前被它们伤过。可以说我为轻视它们付出了代价。&lt;他摸了摸自己的右脸&gt; 我知道它看起来很自然，对于一件从一开始就是机械的东西来说，做得相当不错。"/>
+            <string name="2" value="我还没找到让这台机器完全融入我生活的方法。为了保住视力，我必须每天服药……现在想想，你弄到药的原料应该不难……你能帮我一下吗？"/>
             <imgdir name="no">
-                <string name="0" value="You don't want to do it? For someone as powerful as you, this should be a piece of cake..."/>
+                <string name="0" value="你不想做吗？对于像你这样强大的人来说，这应该轻而易举……"/>
             </imgdir>
             <imgdir name="yes">
-                <string name="0" value="Then I want you to eliminate 100 scorpions to obtain 50 scorpion stings. The poison on the venomous stinger is mainly used for medicine, you know. While you're at it, by the fact that you're there, if you can also eliminate #o2110301#, which will benefit everyone. "/>
+                <string name="0" value="那我要你去消灭 100 只蝎子，取得 50 根蝎子毒刺。你知道，毒刺上的毒液主要用于制药。既然你都要去了，如果顺便还能消灭 #o2110301#，那对大家都有好处。 "/>
             </imgdir>
         </imgdir>
         <imgdir name="1">
@@ -11557,13 +11557,13 @@
     </imgdir>
     <imgdir name="3343">
         <imgdir name="0">
-            <string name="0" value="This note has been cast with a very sophisticated set of alchemy. Whoever wrote this note must be a highly-trained alchemist. This is not going to be an easy task. It will take a bit of time to extract the hidden text."/>
-            <string name="1" value="But...if you are a strong, powerful individual, then there's a much, much easier way to extract the hidden text. Are you interested in taking that route instead?"/>
+            <string name="0" value="这张便条上施加了一套非常精密的炼金术。写下这张便条的人必定是受过高度训练的炼金术士。这可不是件容易的事。提取隐藏文字需要花一些时间。"/>
+            <string name="1" value="但是……如果你是个强大有力的人，那么提取隐藏文字还有个简单得多的方法。你有兴趣改用那个方法吗？"/>
             <imgdir name="no">
-                <string name="0" value="If you can't do that, then I'll have to break the spell with alchemy, but... the items required for this are just as hard to obtain. Not only that, it'll take me about...197 years, 6 weeks, 2 days, 4 hours and 16 minutes to create a potion that'll allow us to read the hidden message. Are you okay with that?  Or, should I say, will your children be ok with that?"/>
+                <string name="0" value="如果你做不到，那我只得用炼金术破解咒语，可是……所需的材料同样难以取得。不仅如此，我还需要大约……197 年 6 周 2 天 4 小时 16 分钟来制作能让我们读出隐藏信息的药水。你能接受吗？ 或者说，你的子孙能接受吗？"/>
             </imgdir>
             <imgdir name="yes">
-                <string name="0" value="I want you to bring some Homunsculer's Blood for me. It contains a mysterious power that reveals the truth from anything, but it's very difficult to extract.   Blood from that angry, formidable monster is rather hard to come by, you know. "/>
+                <string name="0" value="我希望你帮我带些人造人之血回来。它蕴含一种能从万物中揭示真相的神秘力量，但极难提取。  你也知道，从那种愤怒而强大的怪物身上取血相当困难。 "/>
             </imgdir>
         </imgdir>
         <imgdir name="1">
@@ -11680,12 +11680,12 @@
     </imgdir>
     <imgdir name="3350">
         <imgdir name="0">
-            <string name="0" value="...What brought you back here? The choice is yours, and it's your call to decide how the events will unfold, and... what? You lost De Lang's note? "/>
+            <string name="0" value="……你怎么又回来了？选择在你手上，事情将如何发展由你决定，还有……什么？你把德朗的便条弄丢了？ "/>
             <imgdir name="no">
-                <string name="0" value="I will give you this one time to rectify your mistake. Please promise me one thing...that you will act and handle yourself in a responsible manner. Only after you promise will I give you the book."/>
+                <string name="0" value="我就给你这一次机会来弥补你的过失。请答应我一件事……做事和行事都要负责任。只有你答应之后，我才会把书给你。"/>
             </imgdir>
             <imgdir name="yes">
-                <string name="0" value="Hmm... My goodness, what were you thinking? That book contained all the secrets of Magatia!  In the wrong hands...I can't even imagine what horrors could emerge! How can you treat that book with no regard for safety? Is that what you chose to do? If this was a simple case of one spell, I suppose I could for give you, but this? Now I'll have to locate the book for you!  ...There! Don't lose it again!"/>
+                <string name="0" value="嗯……我的天，你在想什么？那本书里藏着玛加提亚所有的秘密！ 落到坏人手里……我简直不敢想象会有什么可怕的事情发生！你怎么能如此不顾安全地对待那本书？这就是你的选择吗？如果只是一道简单的咒语，我想我还能原谅你，但这个？现在我还得帮你把书找回来！  ……喏！别再弄丢了！"/>
             </imgdir>
         </imgdir>
         <imgdir name="1">
@@ -11699,12 +11699,12 @@
     </imgdir>
     <imgdir name="3351">
         <imgdir name="0">
-            <string name="0" value="...What brought you back here? The choice is yours, and it's your call to decide how the events will unfold, and... what? You lost De Lang's note? "/>
+            <string name="0" value="……你怎么又回来了？选择在你手上，事情将如何发展由你决定，还有……什么？你把德朗的便条弄丢了？ "/>
             <imgdir name="no">
-                <string name="0" value="I will give you this one time to rectify your mistake. Please promise me one thing...that you will act and handle yourself in a responsible manner. Only after you promise will I give you the book."/>
+                <string name="0" value="我就给你这一次机会来弥补你的过失。请答应我一件事……做事和行事都要负责任。只有你答应之后，我才会把书给你。"/>
             </imgdir>
             <imgdir name="yes">
-                <string name="0" value="Hmm... My goodness, what were you thinking? That book contained all the secrets of Magatia!  In the wrong hands...I can't even imagine what horrors could emerge! How can you treat that book with no regard for safety? Is that what you chose to do? If this was a simple case of one spell, I suppose I could for give you, but this? Now I'll have to locate the book for you!  ...There! Don't lose it again!"/>
+                <string name="0" value="嗯……我的天，你在想什么？那本书里藏着玛加提亚所有的秘密！ 落到坏人手里……我简直不敢想象会有什么可怕的事情发生！你怎么能如此不顾安全地对待那本书？这就是你的选择吗？如果只是一道简单的咒语，我想我还能原谅你，但这个？现在我还得帮你把书找回来！  ……喏！别再弄丢了！"/>
             </imgdir>
         </imgdir>
         <imgdir name="1">
@@ -11718,12 +11718,12 @@
     </imgdir>
     <imgdir name="3352">
         <imgdir name="0">
-            <string name="0" value="...What brought you back here? The choice is yours, and it's your call to decide how the events will unfold, and... what? You lost De Lang's note? "/>
+            <string name="0" value="……你怎么又回来了？选择在你手上，事情将如何发展由你决定，还有……什么？你把德朗的便条弄丢了？ "/>
             <imgdir name="no">
-                <string name="0" value="I will give you this one time to rectify your mistake. Please promise me one thing...that you will act and handle yourself in a responsible manner. Only after you promise will I give you the book."/>
+                <string name="0" value="我就给你这一次机会来弥补你的过失。请答应我一件事……做事和行事都要负责任。只有你答应之后，我才会把书给你。"/>
             </imgdir>
             <imgdir name="yes">
-                <string name="0" value="Hmm... My goodness, what were you thinking? That book contained all the secrets of Magatia!  In the wrong hands...I can't even imagine what horrors could emerge! How can you treat that book with no regard for safety? Is that what you chose to do? If this was a simple case of one spell, I suppose I could for give you, but this? Now I'll have to locate the book for you!  ...There! Don't lose it again!"/>
+                <string name="0" value="嗯……我的天，你在想什么？那本书里藏着玛加提亚所有的秘密！ 落到坏人手里……我简直不敢想象会有什么可怕的事情发生！你怎么能如此不顾安全地对待那本书？这就是你的选择吗？如果只是一道简单的咒语，我想我还能原谅你，但这个？现在我还得帮你把书找回来！  ……喏！别再弄丢了！"/>
             </imgdir>
         </imgdir>
         <imgdir name="1">
@@ -11844,12 +11844,12 @@
     </imgdir>
     <imgdir name="3359">
         <imgdir name="0">
-            <string name="0" value="Sigh... I suppose the pass is so old that it did not get verified with their new security system. That's unfortunate... time flew by so fast that now I can't get verified... but that doesn't mean you can't get in. I, Parwen, will pull out all of my tricks in order for you to gain access to the secret passage, okay?"/>
+            <string name="0" value="唉……看来这张通行证太旧了，没能通过他们新的安保系统验证。真不巧……时间过得飞快，如今我无法通过验证了……但这不代表你进不去。我帕文会施展浑身解数，让你得以进入秘密通道，好吗？"/>
             <imgdir name="no">
-                <string name="0" value="Are... are you telling me you don't believe me? Parwen, the man of integrity and trust? Terrible!"/>
+                <string name="0" value="你……你是在说你不相信我？我帕文可是以正直可靠著称的人啊！太伤人了！"/>
             </imgdir>
             <imgdir name="yes">
-                <string name="0" value="Then I want you to get 100 entry passes from Cytis. If we make some combinations out of those verification numbers, we may be able to figure out the Master Code that will let us gain access to the Secret Passage!"/>
+                <string name="0" value="那我要你去从赛蒂斯那里弄到 100 张入场券。如果我们把那些验证号码做些组合，或许就能推算出能让我们进入秘密通道的主密码！"/>
             </imgdir>
         </imgdir>
         <imgdir name="1">
@@ -11870,14 +11870,14 @@
     </imgdir>
     <imgdir name="3361">
         <imgdir name="0">
-            <string name="0" value="Hey, do you know of the name Yulete by any chance? He's apparently very famous around Magatia, but infamous would be a better word. He was conducting this questionable research that was highly ridiculed by everyone, I even heard that his own pets told him his ideas were bad. We're talking about moon-powered sunlamps, dehydrated water in a box, lint staplers, the works.  If it was useless, he invented it. It was strange, he used to be a prodigy.  By the time of his last great failure, which I believe was a portal napkin holder, he went into seclusion."/>
-            <string name="1" value="I mean, the point Yulete was trying to make was outrageous. I mean, he proposed that the work of Zenumist and Alcadno should be combined for a synergy effect. That definitely made him many enemies from both Zenumist and Alcadno."/>
-            <string name="2" value="That being said... people are curious to see how that research and the following experiment turned out.  He did have one idea that was rather good.  I am sure he failed, and that's why he hasn't set foot in Magatia since, but... I'm getting curious, you know. That's why... I'd like you to get me his Lab Report. "/>
+            <string name="0" value="嘿，你听说过尤莱特这个名字吗？他在玛加提亚显然很有名，不过用“臭名昭著”来形容更合适。他做的那些可疑研究被所有人嘲笑，我甚至听说连他自己的宠物都说他的点子很糟糕。我们说的是月光驱动的太阳灯、盒装脱水水、绒毛订书机之类的玩意儿。 只要是没用的东西，他都发明过。奇怪的是，他曾经是个天才。 到了他最后一次重大失败——我想是传送门餐巾架——之后，他就隐居了。"/>
+            <string name="1" value="我的意思是，尤莱特想证明的观点实在荒谬。他提出应该把泽努米斯特与阿尔卡德诺的研究结合起来以产生协同效应。这自然让他同时得罪了泽努米斯特与阿尔卡德诺的许多人。"/>
+            <string name="2" value="话虽如此……人们还是好奇那项研究以及随后的实验究竟结果如何。 他确实有一个相当不错的主意。 我确信他失败了，所以他才再没踏进玛加提亚一步，但……我也开始好奇了。所以……我想请你去帮我弄到他的实验报告。 "/>
             <imgdir name="no">
-                <string name="0" value="Hmm... if you don't want to, then I can't push you to do it, but... aren't you also curious to see how Yulete's experiments fared in the end? I want to see if the combining of the methods of Zenumist and Alcadno worked.  Couldn't be worse than the magnification goggles he invented..."/>
+                <string name="0" value="嗯……如果你不愿意，我也不能勉强你，可是……你难道不好奇尤莱特的实验最终结果如何吗？我想知道泽努米斯特与阿尔卡德诺的方法结合后是否奏效。  总不会比他发明的放大护目镜更糟吧……"/>
             </imgdir>
             <imgdir name="yes">
-                <string name="0" value="Excellent. I don't know where Yulete may have disappeared, but those that admired him claim he can still be found somewhere around Magatia, so enter Yulete's lab through those people, fight the monsters around the area, and get me Yulete's lab report. Thanks!"/>
+                <string name="0" value="太好了。我不知道尤莱特消失到哪里去了，但那些仰慕他的人声称仍能在玛加提亚附近找到他，所以就通过那些人进入尤莱特的实验室，击败那一带的怪物，然后把尤莱特的实验报告带给我。谢谢！"/>
             </imgdir>
         </imgdir>
         <imgdir name="1">
@@ -11973,10 +11973,10 @@
     </imgdir>
     <imgdir name="3369">
         <imgdir name="0">
-            <string name="0" value="Hello, traveler. Thanks to your help, my relationship with Juliet has been accepted. Sigh... so why am I still sighing? Well... the thing is... \r\n#b#L0# (...?)#l"/>
-            <string name="1" value="Honestly, before that, even when we were dating, it was so hard to see each other that I didn't really notice it, but... now that we are officially a couple, it's much more difficult than before! I don't know where we're supposed to go dates at, what kind of presents I have to get for her... and when our anniversaries are... ahhhhhhh! \r\n#b#L0# (...This must be his first time dating!)#l"/>
-            <string name="2" value="I am not even sure what to get Juliet for a present. Juliet like scorpions, and I thought of giving one to her... but I think that's just strange!; What kind of a present do girls like?! \r\n#b#L0# How, how about a flower?#l"/>
-            <string name="3" value="A flower? A flower? But aren't flowers useless and impractical...? Ah, maybe most girls love flowers... I've never given Juliet a present before, so... a flower... what should I do... can you please help me, traveler?"/>
+            <string name="0" value="你好，旅行者。多亏你的帮助，我和朱丽叶的关系得到了认可。唉……那我为什么还在叹气呢？嗯……事情是这样的…… \r\n#b#L0# （……？）#l"/>
+            <string name="1" value="老实说，在那之前，即使我们在交往时，也很难见面，所以我并没有真正注意到，但……现在我们正式成为情侣了，反而比以前难得多！我不知道我们该去哪里约会、该送她什么样的礼物……还有我们的纪念日是哪天……啊啊啊啊！ \r\n#b#L0# （……这一定是他的第一次恋爱！）#l"/>
+            <string name="2" value="我甚至不确定该送朱丽叶什么礼物。朱丽叶喜欢蝎子，我想过送她一只……但我觉得那样太奇怪了！; 女孩子到底喜欢什么样的礼物啊？！ \r\n#b#L0# 送、送朵花怎么样？#l"/>
+            <string name="3" value="花？花？可是花不是又没用又不实用吗……？啊，也许大多数女孩都喜欢花……我以前从没送过朱丽叶礼物，所以……花……我该怎么办……旅行者，你能帮帮我吗？"/>
             <int name="ask" value="1"/>
             <imgdir name="stop">
                 <imgdir name="0">
@@ -12090,10 +12090,10 @@
     </imgdir>
     <imgdir name="3376">
         <imgdir name="0">
-            <string name="0" value="Hello traveler! What do you think Romeo likes more, Stir-Fried Scorpion Tail or Seasoned Bellamoa? Ahh, it might be a little far from here, but how about a Poison Popper Stew? What do you think?\r\n#b#L0# I almost threw up.  Please tell me you're not thinking about serving that to your boyfriend!#l"/>
-            <string name="1" value="Why, yes!  I just received a letter from Romeo. I can't just sit here and do nothing, so I decided to make a delicious, special dish for the love of my life. Don't you think he'll love it if I make an exotic lunch for him? \r\n#b#L0#...If he lives after eating it...#l"/>
-            <string name="2" value="I've never cooked before, can you tell?  But I've also made some clothes, this can't be that much different. I just don't know what kind of food he'll like, though... what do you think?\r\n#b#L0# How about a plain dish?  Something that won't make him break up with you?#l"/>
-            <string name="3" value="A plain dish? Well... maybe a plain dish that's delicious can be more special than anything else! Well, in that case, can you please help me?  I want to make this lunch special!"/>
+            <string name="0" value="你好，旅行者！你觉得罗密欧更喜欢什么，炒蝎子尾还是调味贝拉莫亚？啊，毒爆爆浓汤离这里可能有点远，不过那个怎么样？你觉得呢？\r\n#b#L0# 我差点吐了。 请告诉我你不是打算把那个端给你男朋友！#l"/>
+            <string name="1" value="当然啦！ 我刚收到罗密欧的信。我不能就这么坐着什么都不做，所以我决定为我的一生挚爱做一道美味又特别的菜。你不觉得如果我给他做一顿充满异域风情的午餐，他会很喜欢吗？ \r\n#b#L0#……前提是他吃完之后还能活着……#l"/>
+            <string name="2" value="我以前从没做过饭，你看得出来吧？ 但我也做过一些衣服，这应该差不了多少。我只是不知道他会喜欢什么样的食物……你觉得呢？\r\n#b#L0# 做道普通的菜怎么样？ 至少不会让他和你分手的菜？#l"/>
+            <string name="3" value="普通的菜？嗯……也许一道美味的普通菜能比任何东西都特别！那这样的话，你能帮帮我吗？ 我想让这顿午餐与众不同！"/>
             <int name="ask" value="1"/>
             <imgdir name="stop">
                 <imgdir name="0">
@@ -12119,14 +12119,14 @@
     </imgdir>
     <imgdir name="3377">
         <imgdir name="0">
-            <string name="0" value="...what do you want? Information? Items? Or... something more intimate? Just tell me what you want, I can get it for you...for the right price. Hmm? You want a recipe for a delicious dish?"/>
-            <string name="1" value="Seriously, who's the absent-minded alchemist this time that's going through a weird experiment? A dish is just a dish... it's not alchemy. How many times do I have to say that? If cooking and alchemy are the same thing, then are all cooks alchemists? If you're asking for a recipe of a weird dish like last time, then I am not selling!"/>
-            <string name="2" value="No? It's not for alchemy? It's just for... food? No way! No one in this town is sane enough to think like that... Hmm, looking at your eyes, I can tell you're not lying. Fine, I'm going to fall for this one last time, and I'll sell you a recipe. Do you want to buy one right now?"/>
+            <string name="0" value="……你想要什么？情报？道具？还是……更私密的东西？告诉我你想要什么，我就能给你弄到……只要价钱合适。嗯？你想要一道美味菜肴的食谱？"/>
+            <string name="1" value="说真的，这次又是哪个心不在焉的炼金术士在搞奇怪的实验？菜就是菜……那不是炼金术。这话我得说多少遍？如果烹饪和炼金术是一回事，那所有厨师都是炼金术士了？如果你要的是像上次那种奇怪菜肴的食谱，那我可不卖！"/>
+            <string name="2" value="不是？不是用于炼金术？只是为了……吃？不可能！这座镇上没哪个正常人会这么想……嗯，看你的眼神，我知道你没说谎。好吧，我就最后一次上这个当，卖你一份食谱。你现在要买一份吗？"/>
             <imgdir name="no">
-                <string name="0" value="Did I plant a seed of doubt in your head? Alchemists are usually not in the right state of mind, so you never know what they'll do with food. You can't leave them unsupervised with recipes. They'll just cook up a disaster!  Ever had Penne Pasta with foxtails with a side of Unagi dip?  Trust me, you don't want to!"/>
+                <string name="0" value="我是不是在你心里种下了疑虑的种子？炼金术士通常精神状态都不太正常，所以你永远不知道他们会拿食物做什么。不能让他们在无人监督的情况下拿到食谱。他们只会做出一场灾难！ 你吃过配鳗鱼酱的狐狸尾巴通心粉吗？  相信我，你绝对不想吃！"/>
             </imgdir>
             <imgdir name="yes">
-                <string name="0" value="The recipe will cost you 20,000 mesos. Expensive? Of course it is. You also know that I'm the only one who sells recipes in all of Magatia, right?  I've got the market cornered!  Once you have 20,000 mesos ready, let me know.  I'd hurry if I were you, who knows, maybe the meso will inflate, and I have to charge a few million mesos tomorrow instead of 20,000..."/>
+                <string name="0" value="这份食谱要 20,000 金币。贵吗？当然贵。你也知道，整个玛加提亚只有我一个人卖食谱吧？ 我可是垄断了这个市场！  等你准备好 20,000 金币再告诉我。 换作是我会快点，谁知道呢，也许金币会通货膨胀，明天我就要收几百万金币而不是 20,000 了……"/>
             </imgdir>
         </imgdir>
         <imgdir name="1">
@@ -24817,14 +24817,14 @@
     </imgdir>
     <imgdir name="6013">
         <imgdir name="0">
-            <string name="0" value="I know who you are. You were born a Pirate a long time ago aboard the mighty vessel known as the Nautilus.  You established your presence and power at the land of the snow, and...I also bestowed you of a new name worthy of a great Pirate..."/>
-            <string name="1" value=" Now that you have reached the apex as a Pirate, I'll introduce to you a new companion. Countless Pirates, from Ms.Behave to Loosetooth Pete, strived for it, but couldn't get it, and now you have the opportunity to get it... What do you think...do you want #t1902002#?"/>
+            <string name="0" value="我知道你是谁。很久以前，你在名为诺特利斯的雄伟船只上以海盗的身份诞生。 你在雪之国树立了你的威望与力量，而且……我也赐予了你一个配得上伟大海盗的新名字……"/>
+            <string name="1" value=" 既然你已经登上海盗的顶峰，我要为你介绍一位新的伙伴。无数海盗，从乖乖女到豁牙皮特，都为之努力却无法得到，而现在你有机会得到它……你觉得呢……你想要 #t1902002# 吗？"/>
             <imgdir name="no">
-                <string name="0" value=" I don't think you are ready. No one in Maple can defeat you, so why fear the change?  As the undisputed master of the sea, one who feels at home amongst the waves, this should seem enticing to you..."/>
+                <string name="0" value=" 我觉得你还没准备好。冒险世界里无人能击败你，那又何必害怕改变？  作为无可争议的海洋霸主、在波涛中如鱼得水的人，这应该对你很有吸引力才是……"/>
             </imgdir>
             <imgdir name="yes">
-                <string name="0" value=" It may not be a human, but #t1902002# possesses a fierce spirit...but, for someone like you, who's reached the level only a select few can dare reach, then it should serve you with the utmost loyalty."/>
-                <string name="1" value=" If you are ready to initiate a powerful friendship, then let me know."/>
+                <string name="0" value=" 它也许不是人类，但 #t1902002# 拥有凶猛的精神……不过，对于像你这样达到只有少数人敢企及的境界的人，它应该会以最忠诚的心侍奉你。"/>
+                <string name="1" value=" 如果你准备好开启一段强大的友谊，那就告诉我吧。"/>
             </imgdir>
         </imgdir>
         <imgdir name="1">
@@ -45602,7 +45602,7 @@
                 <string name="0" value="콕! 쏘는 콜라의 맛을 모르는군."/>
             </imgdir>
             <imgdir name="yes">
-                <string name="0" value="역시! 너도 시원한 코-카콜라 맛을 아는구나? 그렇다면 시원한 콜라를 만들 수 있게 #b코카 열매, 탄산수 #k그리고 #b캐러멜#k을 구해와 줘. 이 것들은 코-크 플레이 닷컴(www.cokeplay.com)에서만 구할 수 있다고 하더라고. "/>
+                <string name="0" value="果然！你也懂清爽可口可乐的美味吧？那么为了能制作清爽的可乐，请帮我收集#b可可果、碳酸水 #k以及 #b焦糖#k。听说这些东西只能在可乐玩乐网站(www.cokeplay.com)上获得。 "/>
             </imgdir>
         </imgdir>
         <imgdir name="1"/>
@@ -49847,14 +49847,14 @@
     </imgdir>
     <imgdir name="9923">
         <imgdir name="0">
-            <string name="0" value="Hello, dear guest, welcome. Is there something I can get for you? How about a cup of #t4031833#?  Please let me know if there is anything I can help you with. My Master wishes to ensure that everyone has a wonderful time at the party."/>
-            <string name="1" value="Oh I almost forgot. The Master has prepared a special gift for all our guests. Whomever will bring back some sweet #t2022255# will receive a #b#t1002699##k, just right for celebrating the Halloween season! Would you like to participate in the #bGathering of #t2022255##k activities?"/>
+            <string name="0" value="你好，亲爱的客人，欢迎光临。有什么需要我为您效劳的吗？来一杯 #t4031833# 怎么样？  如果有任何我能帮上忙的地方，请告诉我。主人希望确保每位宾客都能在派对上玩得愉快。"/>
+            <string name="1" value="噢，我差点忘了。主人为所有宾客准备了特别礼物。谁带回一些甜甜的 #t2022255#，就能得到一件 #b#t1002699#k，正适合庆祝万圣节季节！你愿意参加 #b收集 #t2022255# 活动吗？"/>
             <imgdir name="no">
-                <string name="0" value="Seems that you have no interest in collecting #t2022255#. Nothing I can do about that. Hope you're enjoying the party."/>
+                <string name="0" value="看来你对收集 #t2022255# 没有兴趣。那我也没办法了。希望你玩得开心。"/>
             </imgdir>
             <imgdir name="yes">
-                <string name="0" value="If you will bring back #b50 #t2022255#s#k left over from making Jack-o'-Lanterns, I will give you a cute little #b#t1002699##k in return. You have to make a Jack-o'-Lantern to say that you've properly celebrated Halloween! "/>
-                <string name="1" value=" If you would like to make a Jack-o'-Lantern, please talk to me and I will let you know where to go to make one. I hope you are enjoying yourself at the party..."/>
+                <string name="0" value="如果你能带回制作南瓜灯剩下的 #b50 个 #t2022255#s#k，我就回赠你一件可爱小巧的 #b#t1002699#k。你得做一盏南瓜灯，才算是好好庆祝了万圣节！ "/>
+                <string name="1" value=" 如果你想制作南瓜灯，请来找我，我会告诉你该去哪里制作。希望你在派对上玩得开心……"/>
             </imgdir>
         </imgdir>
         <imgdir name="1">

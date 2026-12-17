@@ -1,6 +1,6 @@
 /**
  ----------------------------------------------------------------------------------
- Skyferry Between Victoria Island, Ereve and Orbis.
+ Skyferry Between 维多利亚岛, Ereve and Orbis.
 
  1100006 Kiru (On boat between Ereve and Orbis)
 

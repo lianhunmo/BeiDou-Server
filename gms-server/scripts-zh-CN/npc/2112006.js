@@ -56,7 +56,7 @@ function action(mode, type, selection) {
                     eim.setIntProperty("npcShocked", 1);
 
                     cm.sendNext("哦？你收到给我的信？这种时候……会是谁呢……天呐！伙计们，有大事要发生了。全体集合——从现在起，我们要面对前所未有的困难了！");
-                    eim.dropMessage(6, "Romeo seemed very much in shock after reading Juliet's Letter.");
+                    eim.dropMessage(6, "罗密欧读完朱丽叶的信后似乎非常震惊。");
 
                     cm.dispose();
 

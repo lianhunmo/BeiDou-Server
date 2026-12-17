@@ -18,7 +18,7 @@
     along with this program.  If not, see <http://www.gnu.org/licenses/>.
 */
 /* 
-	Quest: Carson's Fundamentals of Alchemy
+	任务：Carson's Fundamentals of Alchemy
  */
 
 var status = -1;

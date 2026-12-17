@@ -1,6 +1,6 @@
 /*
     Author: BubblesDev
-    Quest: Abel Glasses Quest
+    任务：Abel Glasses Quest
 */
 
 var status = -1;    // thanks IxianMace for noticing missing status declaration

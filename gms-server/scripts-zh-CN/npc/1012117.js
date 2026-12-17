@@ -78,7 +78,7 @@ function action(mode, type, selection) {
                     }
                 }
 
-                cm.sendStyle("Using the SPECIAL coupon you can choose the style your hair will become. Pick the style that best provides you delight...", hairnew);
+                cm.sendStyle("使用这张特殊优惠券，你可以自由选择发型。请挑选最让你心动的款式……", hairnew);
             }
         } else if (status == 2) {
             if (beauty == 1) {

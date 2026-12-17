@@ -22,7 +22,7 @@
 /* Author: 		ThreeStep
 	NPC Name: 		Irena (1101005)
 	Description: 	Wind Archer 3rd job advancement
-	Quest: 			Shinsoo's Teardrop
+	任务：			Shinsoo's Teardrop
 
 */
 /*

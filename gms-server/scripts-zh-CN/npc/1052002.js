@@ -22,7 +22,7 @@
 /* JM from tha Streetz
         Victoria Road: Kerning City (103000000)
         
-        Refining NPC: 
+        Refining NPC：
         * Gloves
         * Glove Upgrade
         * Claw

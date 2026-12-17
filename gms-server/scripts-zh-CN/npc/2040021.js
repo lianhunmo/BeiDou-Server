@@ -22,7 +22,7 @@
 /* Tara
 	Ludibrium : Tara and Sarah's House (220000303)
 	
-	Refining NPC: 
+	Refining NPC：
 	* Shoes - All classes, 30-50, stimulator (4130001) available on upgrades
 	* Price is 90% of locations on same items
 */
@@ -87,12 +87,12 @@ function action(mode, type, selection) {
 			itemSet = [1072075, 1072076, 1072077, 1072078, 1072089, 1072090, 1072091, 1072114, 1072115, 1072116, 1072117, 1072140, 1072141, 1072142, 1072143, 1072136, 1072137, 1072138, 1072139];
             
 			selStr = "魔法师鞋？没问题，想要哪一款呢？#b";
-            shoes = ["Red Magicshoes#k - Magician Lv. 30#b", "Blue Magicshoes#k - Magician Lv. 30#b", "White Magicshoes#k - Magician Lv. 30#b", "Black Magicshoes#k - Magician Lv. 30#b", "Purple Salt Shoes#k - Magician Lv. 35#b", "Red Salt Shoes#k - Magician Lv. 35#b", "Black Salt Shoes#k - Magician Lv. 35#b", "Red Moon Shoes#k - Magician Lv. 40#b", "Blue Moon Shoes#k - Magician Lv. 40#b", "Gold Moon Shoes#k - Magician Lv. 40#b", "Dark Moon Shoes#k - Magician Lv. 40#b", "Pink Goldwind Shoes#k - Magician Lv. 50#b", "Blue Goldwind Shoes#k - Magician Lv. 50#b", "Purple Goldwind Shoes#k - Magician Lv. 50#b", "Green Goldwind Shoes#k - Magician Lv. 50#b"];
+            shoes = [""红魔法鞋#k - 魔法师 Lv. 30#b"", ""蓝魔法鞋#k - 魔法师 Lv. 30#b"", ""白魔法鞋#k - 魔法师 Lv. 30#b"", ""黑魔法鞋#k - 魔法师 Lv. 30#b"", ""紫守护鞋#k - 魔法师 Lv. 35#b"", ""红守护鞋#k - 魔法师 Lv. 35#b"", ""黑守护鞋#k - 魔法师 Lv. 35#b"", ""红月鞋#k - 魔法师 Lv. 40#b"", ""蓝月鞋#k - 魔法师 Lv. 40#b"", ""黄月鞋#k - 魔法师 Lv. 40#b"", ""黑月鞋#k - 魔法师 Lv. 40#b"", ""粉红黄金风#k - 魔法师 Lv. 50#b"", ""蓝黄金风#k - 魔法师 Lv. 50#b"", ""紫黄金风#k - 魔法师 Lv. 50#b"", ""绿黄金风#k - 魔法师 Lv. 50#b""];
         } else if (selectedType == 4) { //thief shoe
             itemSet = [1072032, 1072033, 1072035, 1072036, 1072104, 1072105, 1072106, 1072107, 1072108, 1072109, 1072110, 1072128, 1072130, 1072129, 1072131];
             
 			selStr = "飞侠鞋？没问题，想要哪一款呢？#b";
-            shoes = ["Bronze Chain Boots#k - Thief Lv. 30#b", "Iron Chain Boots#k - Thief Lv. 30#b", "Silver Chain Boots#k - Thief Lv. 30#b", "Gold Chain Boots#k - Thief Lv. 30#b", "Red White-Line Boots#k - Thief Lv. 35#b", "Green White-Line Boots#k - Thief Lv. 35#b", "Blue White-Line Boots#k - Thief Lv. 35#b", "Black Red-Lined Shoes#k - Thief Lv. 40#b", "Black Green-Lined Shoes#k - Thief Lv. 40#b", "Black Yellow-Lined Shoes#k - Thief Lv. 40#b", "Black Blue-Lined Shoes#k - Thief Lv. 40#b", "Blue Goni Shoes#k - Thief Lv. 50#b", "Red Goni Shoes#k - Thief Lv. 50#b", "Green Goni Shoes#k - Thief Lv. 50#b", "Purple Goni Shoes#k - Thief Lv. 50#b"];
+            shoes = [""青铜链鞋#k - 飞侠 Lv. 30#b"", ""钢铁链鞋#k - 飞侠 Lv. 30#b"", ""银链鞋#k - 飞侠 Lv. 30#b"", ""金链鞋#k - 飞侠 Lv. 30#b"", ""红杨柳鞋#k - 飞侠 Lv. 35#b"", ""绿杨柳鞋#k - 飞侠 Lv. 35#b"", ""蓝杨柳鞋#k - 飞侠 Lv. 35#b"", ""红流星鞋#k - 飞侠 Lv. 40#b"", ""绿流星鞋#k - 飞侠 Lv. 40#b"", ""黄流星鞋#k - 飞侠 Lv. 40#b"", ""蓝流星鞋#k - 飞侠 Lv. 40#b"", ""蓝雷电鞋#k - 飞侠 Lv. 50#b"", ""红雷电鞋#k - 飞侠 Lv. 50#b"", ""绿雷电鞋#k - 飞侠 Lv. 50#b"", ""紫雷电鞋#k - 飞侠 Lv. 50#b""];
         }
         if (selectedType != 0) {
             for (var i = 0; i < itemSet.length; i++) {
