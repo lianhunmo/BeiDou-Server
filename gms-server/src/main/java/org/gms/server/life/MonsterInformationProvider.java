@@ -20,6 +20,7 @@
  */
 package org.gms.server.life;
 
+import com.alibaba.fastjson2.JSONArray;
 import org.gms.config.GameConfig;
 import org.gms.constants.inventory.ItemConstants;
 import org.slf4j.Logger;
@@ -69,6 +70,8 @@ public class MonsterInformationProvider {
 
     private volatile DropCache dropCache = new DropCache();
     private final GlobalDropStore globalDropStore = new GlobalDropStore();
+
+    private volatile Set<Integer> stealItemBlacklist;
 
     private final Map<Pair<Integer, Integer>, Integer> mobAttackAnimationTime = new HashMap<>();
     private final Map<MobSkill, Integer> mobSkillAnimationTime = new HashMap<>();
@@ -233,10 +236,13 @@ public class MonsterInformationProvider {
         List<Integer> ret = new ArrayList<>();
 
         int accProp = 0;
+        Set<Integer> blacklist = getStealItemBlacklist();
         for (MonsterDropEntry mde : dropList) {
             if (
-                  GameConfig.getServerBoolean("allow_steal_quest_item") ||
-                  !ii.isQuestItem(mde.itemId) && !ii.isPartyQuestItem(mde.itemId)
+                  !blacklist.contains(mde.itemId) && (
+                        GameConfig.getServerBoolean("allow_steal_quest_item") ||
+                        !ii.isQuestItem(mde.itemId) && !ii.isPartyQuestItem(mde.itemId)
+                  )
             ) {
                 accProp += mde.chance;
             }
@@ -248,6 +254,29 @@ public class MonsterInformationProvider {
         }
         dropsChancePool.put(monsterId, ret);
         return List.copyOf(ret);
+    }
+
+    private Set<Integer> getStealItemBlacklist() {
+        Set<Integer> blacklist = stealItemBlacklist;
+        if (blacklist == null) {
+            blacklist = loadStealItemBlacklist();
+            stealItemBlacklist = blacklist;
+        }
+        return blacklist;
+    }
+
+    private static Set<Integer> loadStealItemBlacklist() {
+        String value = GameConfig.getServerString("steal_item_blacklist");
+        if (value == null || value.isBlank()) {
+            return Set.of();
+        }
+        try {
+            List<Integer> itemIds = JSONArray.parseArray(value, Integer.class);
+            return itemIds == null ? Set.of() : Set.copyOf(itemIds);
+        } catch (Throwable e) {
+            log.warn("神通术物品黑名单配置解析失败，请检查配置是否正确: {}", value, e);
+            return Set.of();
+        }
     }
 
     public final void setMobAttackAnimationTime(int monsterId, int attackPos, int animationTime) {
@@ -331,6 +360,7 @@ public class MonsterInformationProvider {
 
     public final synchronized void clearDrops() {
         reloadGlobalDrops();
+        stealItemBlacklist = null;
         dropCache = new DropCache();
     }
 

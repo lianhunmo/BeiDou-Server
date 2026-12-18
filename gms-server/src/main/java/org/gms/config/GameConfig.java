@@ -121,6 +121,7 @@ public class GameConfig {
         // 重载其余部分
         switch (gameConfigDO.getConfigCode()){
             case "allow_steal_quest_item":
+            case "steal_item_blacklist":
                 MonsterInformationProvider.getInstance().clearDrops();
                 break;
         }
