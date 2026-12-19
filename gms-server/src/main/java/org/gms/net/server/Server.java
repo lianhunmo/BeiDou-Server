@@ -412,6 +412,10 @@ public class Server {
         float expRate = GameConfig.getWorldFloat(i, "exp_rate");
         float mesoRate = GameConfig.getWorldFloat(i, "meso_rate");
         float dropRate = GameConfig.getWorldFloat(i, "drop_rate");
+        float reactorDropRate = GameConfig.getWorldFloat(i, "reactor_drop_rate");
+        if (reactorDropRate <= 0) {
+            reactorDropRate = dropRate;
+        }
         float bossDropRate = GameConfig.getWorldFloat(i, "boss_drop_rate");
         float questRate = GameConfig.getWorldFloat(i, "quest_rate");
         float travelRate = GameConfig.getWorldFloat(i, "travel_rate");
@@ -421,7 +425,7 @@ public class Server {
         String event_message = GameConfig.getWorldString(i, "event_message");
         String recommend_message = GameConfig.getWorldString(i, "recommend_message");
 
-        World world = new World(i, flag, event_message, expRate, dropRate, bossDropRate, mesoRate, questRate,
+        World world = new World(i, flag, event_message, expRate, dropRate, reactorDropRate, bossDropRate, mesoRate, questRate,
                 travelRate, fishingRate);
 
         Map<Integer, String> channelInfo = new HashMap<>();

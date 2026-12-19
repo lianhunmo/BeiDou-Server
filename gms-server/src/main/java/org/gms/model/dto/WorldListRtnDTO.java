@@ -13,6 +13,7 @@ public class WorldListRtnDTO {
     private Integer id;
     private Float expRate;
     private Float dropRate;
+    private Float reactorDropRate;
     private Float mesoRate;
     private Float bossDropRate;
     private Float questRate;

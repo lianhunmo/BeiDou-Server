@@ -92,6 +92,9 @@ public class GameConfig {
                 case "drop_rate":
                     world.setDropRate(Float.parseFloat(gameConfigDO.getConfigValue()));
                     break;
+                case "reactor_drop_rate":
+                    world.setReactorDropRate(Float.parseFloat(gameConfigDO.getConfigValue()));
+                    break;
                 case "boss_drop_rate":
                     world.setBossDropRate(Float.parseFloat(gameConfigDO.getConfigValue()));
                     break;

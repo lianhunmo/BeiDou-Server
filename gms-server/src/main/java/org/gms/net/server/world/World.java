@@ -131,6 +131,9 @@ public class World {
     private float expRate;
     @Getter
     private float dropRate;
+    @Setter
+    @Getter
+    private float reactorDropRate;
     // boss rate concept thanks to Lapeiro
     @Setter
     @Getter
@@ -220,13 +223,14 @@ public class World {
     private ScheduledFuture<?> timeoutSchedule;
     private ScheduledFuture<?> hpDecSchedule;
 
-    public World(int world, int flag, String eventmsg, float expRate, float dropRate, float bossDropRate, float mesoRate,
+    public World(int world, int flag, String eventmsg, float expRate, float dropRate, float reactorDropRate, float bossDropRate, float mesoRate,
                  float questRate, float travelRate, float fishingRate) {
         this.id = world;
         this.flag = flag;
         this.eventmsg = eventmsg;
         this.expRate = expRate;
         this.dropRate = dropRate;
+        this.reactorDropRate = reactorDropRate;
         this.bossDropRate = bossDropRate;
         this.mesoRate = mesoRate;
         this.questRate = questRate;

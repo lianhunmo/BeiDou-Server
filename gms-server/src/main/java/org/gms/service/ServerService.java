@@ -19,6 +19,7 @@ public class ServerService {
                         .id(w.getId())
                         .expRate(w.getExpRate())
                         .dropRate(w.getDropRate())
+                        .reactorDropRate(w.getReactorDropRate())
                         .mesoRate(w.getMesoRate())
                         .bossDropRate(w.getBossDropRate())
                         .questRate(w.getQuestRate())

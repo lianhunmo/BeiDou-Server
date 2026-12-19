@@ -155,7 +155,7 @@ public class ReactorActionManager extends AbstractPlayerInteraction {
             return;
         }
 
-        List<ReactorDropEntry> items = assembleReactorDropEntries(chr, generateDropList(getDropChances(), chr.getDropRate(), meso, mesoChance, minItems));
+        List<ReactorDropEntry> items = assembleReactorDropEntries(chr, generateDropList(getDropChances(), chr.getReactorDropRate(), meso, mesoChance, minItems));
         if (items.size() % 2 == 0) {
             posX -= 12;
         }

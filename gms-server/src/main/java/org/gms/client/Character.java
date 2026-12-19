@@ -4840,6 +4840,11 @@ public class Character extends AbstractCharacterObject {
         return (dropRate / w.getDropRate()) * w.getBossDropRate();
     }
 
+    public float getReactorDropRate() {
+        World w = getWorldServer();
+        return (dropRate / w.getDropRate()) * w.getReactorDropRate();
+    }
+
     public int getCouponMesoRate() {
         return mesoCoupon;
     }
