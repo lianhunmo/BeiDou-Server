@@ -159,6 +159,7 @@ public class MapleMap {
     private int fieldLimit = 0;
     private int mobCapacity = -1;
     private MonsterAggroCoordinator aggroMonitor = null;   // aggroMonitor activity in sync with itemMonitor
+    private volatile boolean disposed = false;   // 地图是否已被销毁，销毁后不可再挂载玩家
     private ScheduledFuture<?> itemMonitor = null;
     private ScheduledFuture<?> expireItemsTask = null;
     private ScheduledFuture<?> mobSpawnLootTask = null;
@@ -2430,6 +2431,17 @@ public class MapleMap {
     }
 
     public void addPlayer(final Character chr) {
+        if (disposed) {
+            // 极端情况下地图在玩家进图瞬间被缓存淘汰，改用地图工厂重新加载的实例，避免挂载到已销毁的地图
+            MapleMap liveMap = getChannelServer().getMapFactory().getMap(mapid);
+            if (liveMap != null && liveMap != this) {
+                log.warn("地图 {} 已被缓存淘汰，玩家 {} 改挂载到重新加载的地图实例", mapid, chr.getId());
+                chr.setMap(liveMap);
+                liveMap.addPlayer(chr);
+                return;
+            }
+        }
+
         cleanupGhostPlayers();   // 被动清理：进图前先清掉图上"已断线未正常移除"的幽灵玩家，避免其他人仍看到他
 
         int chrSize;
@@ -4645,7 +4657,48 @@ public class MapleMap {
         statUpdateRunnables.add(r);
     }
 
+    public boolean isDisposed() {
+        return disposed;
+    }
+
+    /**
+     * 判断地图是否允许被缓存淘汰。必须同时满足：无玩家、无活动事件、无地图所有权、无商店。
+     */
+    public boolean isEvictable() {
+        if (disposed || event != null || mapOwner != null) {
+            return false;
+        }
+
+        chrRLock.lock();
+        try {
+            if (!characters.isEmpty()) {
+                return false;
+            }
+        } finally {
+            chrRLock.unlock();
+        }
+
+        // 玩家商店/雇佣商店挂在 mapobjects 上，淘汰会连同店主在售商品一并丢弃
+        objectRLock.lock();
+        try {
+            for (MapObject mo : mapobjects.values()) {
+                if (mo.getType() == MapObjectType.SHOP) {
+                    return false;
+                }
+            }
+        } finally {
+            objectRLock.unlock();
+        }
+
+        return true;
+    }
+
     public void dispose() {
+        if (disposed) {
+            return;
+        }
+        disposed = true;
+
         for (Monster mm : this.getAllMonsters()) {
             mm.dispose();
         }

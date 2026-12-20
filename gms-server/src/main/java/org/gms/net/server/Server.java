@@ -800,6 +800,10 @@ public class Server {
         tMan.register(new DueyFredrickTask(channelDependencies.fredrickProcessor()), HOURS.toMillis(1), timeLeft);
         tMan.register(new InvitationTask(), SECONDS.toMillis(30), SECONDS.toMillis(30));
         tMan.register(new RespawnTask(), GameConfig.getServerLong("respawn_interval"), GameConfig.getServerLong("respawn_interval"));
+        long mapCacheEvictInterval = GameConfig.getServerLong("map_cache_evict_interval");
+        if (mapCacheEvictInterval > 0) {
+            tMan.register(new MapCacheEvictTask(), mapCacheEvictInterval, mapCacheEvictInterval);
+        }
         tMan.register(new OnlineTimeTask(), 5000, 5000);
 
         timeLeft = getTimeLeftForNextDay();

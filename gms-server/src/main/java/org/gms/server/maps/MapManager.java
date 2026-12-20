@@ -19,10 +19,16 @@
 */
 package org.gms.server.maps;
 
+import org.gms.net.server.Server;
 import org.gms.scripting.event.EventInstanceManager;
 
+import java.util.ArrayList;
+import java.util.Comparator;
 import java.util.HashMap;
+import java.util.List;
 import java.util.Map;
+import java.util.Set;
+import java.util.concurrent.ConcurrentHashMap;
 import java.util.concurrent.locks.Lock;
 import java.util.concurrent.locks.ReadWriteLock;
 import java.util.concurrent.locks.ReentrantReadWriteLock;
@@ -33,6 +39,8 @@ public class MapManager {
     private EventInstanceManager event;
 
     private final Map<Integer, MapleMap> maps = new HashMap<>();
+    // 记录每张缓存地图的最近访问时间，用于空闲淘汰；单独维护以避免 accessOrder 链表带来的写锁开销
+    private final Map<Integer, Long> lastAccess = new ConcurrentHashMap<>();
 
     private final Lock mapsRLock;
     private final Lock mapsWLock;
@@ -51,6 +59,7 @@ public class MapManager {
         mapsWLock.lock();
         try {
             maps.remove(mapid);
+            lastAccess.remove(mapid);
         } finally {
             mapsWLock.unlock();
         }
@@ -70,6 +79,7 @@ public class MapManager {
             }
 
             if (map != null) {
+                lastAccess.put(mapid, Server.getInstance().getCurrentTime());
                 return map;
             }
         }
@@ -83,6 +93,7 @@ public class MapManager {
             } finally {
                 mapsWLock.unlock();
             }
+            lastAccess.put(mapid, Server.getInstance().getCurrentTime());
         }
 
         return map;
@@ -98,7 +109,13 @@ public class MapManager {
             mapsRLock.unlock();
         }
 
-        return (map != null) ? map : loadMapFromWz(mapid, true);
+        if (map != null) {
+            // 命中缓存时刷新访问时间，保证"玩家正在赶往的地图"不会被判定为空闲
+            lastAccess.put(mapid, Server.getInstance().getCurrentTime());
+            return map;
+        }
+
+        return loadMapFromWz(mapid, true);
     }
 
     public MapleMap getMapByLifeId(int lifeId) {
@@ -135,11 +152,88 @@ public class MapManager {
         }
     }
 
+    /**
+     * 淘汰空闲的地图缓存，回收随运行时间单调增长的堆内存。
+     * <p>
+     * 只淘汰同时满足"无玩家、无事件、无地图所有权、无商店"且空闲超过 idleMillis 的地图；
+     * 若淘汰后仍超过 maxMaps 上限，再按最近访问时间由远及近补充淘汰。
+     *
+     * @param occupiedMapIds 当前频道所有玩家所在的地图 id，用于兜住玩家切图瞬间的空窗
+     * @param idleMillis     允许淘汰的空闲时长（毫秒）
+     * @param maxMaps        单频道缓存地图数量上限
+     * @return 实际淘汰的地图数量
+     */
+    public int evictIdleMaps(Set<Integer> occupiedMapIds, long idleMillis, int maxMaps) {
+        final long now = Server.getInstance().getCurrentTime();
+        List<Integer> idleCandidates = new ArrayList<>();
+        List<Integer> lruCandidates = new ArrayList<>();
+        int loaded;
+
+        mapsRLock.lock();
+        try {
+            loaded = maps.size();
+            for (Map.Entry<Integer, MapleMap> entry : maps.entrySet()) {
+                int mapid = entry.getKey();
+                if (occupiedMapIds.contains(mapid) || !entry.getValue().isEvictable()) {
+                    continue;
+                }
+
+                long last = lastAccess.getOrDefault(mapid, now);
+                if (now - last >= idleMillis) {
+                    idleCandidates.add(mapid);
+                } else {
+                    lruCandidates.add(mapid);
+                }
+            }
+        } finally {
+            mapsRLock.unlock();
+        }
+
+        if (idleCandidates.isEmpty() && loaded <= maxMaps) {
+            return 0;
+        }
+
+        List<Integer> toEvict = new ArrayList<>(idleCandidates);
+        int remain = loaded - idleCandidates.size();
+        if (remain > maxMaps) {
+            lruCandidates.sort(Comparator.comparingLong(id -> lastAccess.getOrDefault(id, now)));
+            int need = remain - maxMaps;
+            for (int i = 0; i < lruCandidates.size() && need > 0; i++, need--) {
+                toEvict.add(lruCandidates.get(i));
+            }
+        }
+
+        int evicted = 0;
+        for (Integer mapid : toEvict) {
+            MapleMap map;
+
+            mapsWLock.lock();
+            try {
+                map = maps.remove(mapid);
+                lastAccess.remove(mapid);
+            } finally {
+                mapsWLock.unlock();
+            }
+
+            if (map == null) {
+                continue;
+            }
+
+            // 已从缓存移除，后续进图请求会拿到重新加载的新实例；
+            // 仍在持有旧引用的玩家由 MapleMap.addPlayer 的 disposed 判定兜底
+            map.dispose();
+            evicted++;
+        }
+
+        return evicted;
+    }
+
     public void dispose() {
         for (MapleMap map : getMaps().values()) {
             map.dispose();
         }
 
+        lastAccess.clear();
         this.event = null;
     }
 
