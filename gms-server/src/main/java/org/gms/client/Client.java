@@ -93,6 +93,7 @@ import java.util.LinkedList;
 import java.util.List;
 import java.util.Map;
 import java.util.Set;
+import java.util.concurrent.ConcurrentHashMap;
 import java.util.concurrent.Semaphore;
 import java.util.concurrent.locks.Lock;
 import java.util.concurrent.locks.ReentrantLock;
@@ -126,7 +127,7 @@ public class Client extends ChannelInboundHandlerAdapter {
     private volatile long lastPong;
     private int gmlevel;
     private Set<String> macs = new HashSet<>();
-    private Map<String, ScriptEngine> engines = new HashMap<>();
+    private Map<String, ScriptEngine> engines = new ConcurrentHashMap<>();
     private byte characterSlots = 3;
     private byte loginattempt = 0;
     private String pin = "";
@@ -1225,15 +1226,22 @@ public class Client extends ChannelInboundHandlerAdapter {
     }
 
     public void setScriptEngine(String name, ScriptEngine e) {
-        engines.put(name, e);
+        Map<String, ScriptEngine> cache = engines;
+        if (cache != null) {
+            cache.put(name, e);
+        }
     }
 
     public ScriptEngine getScriptEngine(String name) {
-        return engines.get(name);
+        Map<String, ScriptEngine> cache = engines;
+        return cache == null ? null : cache.get(name);
     }
 
     public void removeScriptEngine(String name) {
-        engines.remove(name);
+        Map<String, ScriptEngine> cache = engines;
+        if (cache != null) {
+            cache.remove(name);
+        }
     }
 
     public NPCConversationManager getCM() {

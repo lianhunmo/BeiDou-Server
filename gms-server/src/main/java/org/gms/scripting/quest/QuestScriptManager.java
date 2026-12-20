@@ -197,6 +197,10 @@ public class QuestScriptManager extends AbstractScriptManager {
             player.setNpcCooldown(System.currentTimeMillis());
         }
         resetContext("quest/" + qm.getQuest() + ".js", c);
+        if (GameConstants.isMedalQuest((short) qm.getQuest())) {
+            // 勋章任务的脚本缺失时会退回通用 medalQuest.js，需要一并回收
+            resetContext("quest/medalQuest.js", c);
+        }
         if (player != null) {
             player.flushDelayedUpdateQuests();
         }

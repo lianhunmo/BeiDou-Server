@@ -88,13 +88,15 @@ public abstract class AbstractScriptManager {
     }
 
     protected ScriptEngine getInvocableScriptEngine(String path, Client c) {
-        // 缓存键统一使用默认脚本前缀加相对路径，避免读取和写入缓存时使用不同 key。
+        // 缓存键统一使用默认脚本前缀加相对路径，读取与写入必须使用同一个 key，否则缓存永远无法命中。
         String scriptKey = SCRIPT_DIRECTORY + "/" + path;
         ScriptEngine engine = c.getScriptEngine(scriptKey);
         if (engine == null) {
             // 客户端当前没有缓存时，再按文件级 i18n 规则加载脚本。
             engine = getInvocableScriptEngine(path);
-            c.setScriptEngine(path, engine);
+            if (engine != null) {
+                c.setScriptEngine(scriptKey, engine);
+            }
         }
 
         return engine;

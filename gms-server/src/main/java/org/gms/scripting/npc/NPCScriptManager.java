@@ -271,6 +271,12 @@ public class NPCScriptManager extends AbstractScriptManager {
         String scriptFolder = (cm.isItemScript() ? "item" : "npc");
         if (cm.getScriptName() != null) {
             resetContext(scriptFolder + "/" + cm.getScriptName() + ".js", c);
+            if (!cm.isItemScript()) {
+                // start 时 fileName 对应的脚本可能在 BeiDouSpecial 目录命中，需要一并回收
+                resetContext("BeiDouSpecial/" + cm.getScriptName() + ".js", c);
+            }
+            // fileName 对应的脚本全部缺失时会退回按 npcId 命名的脚本，同样需要回收
+            resetContext("npc/" + cm.getNpc() + ".js", c);
         } else {
             resetContext(scriptFolder + "/" + cm.getNpc() + ".js", c);
         }
