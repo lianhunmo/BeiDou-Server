@@ -41,9 +41,32 @@ public class MapManager {
     private final Map<Integer, MapleMap> maps = new HashMap<>();
     // 记录每张缓存地图的最近访问时间，用于空闲淘汰；单独维护以避免 accessOrder 链表带来的写锁开销
     private final Map<Integer, Long> lastAccess = new ConcurrentHashMap<>();
+    // 事件脚本 init 阶段标记：此窗口内取到的地图实例会被脚本长期持有，需要退出淘汰候选
+    private static final ThreadLocal<Boolean> SCRIPT_INIT_WINDOW = new ThreadLocal<>();
 
     private final Lock mapsRLock;
     private final Lock mapsWLock;
+
+    /**
+     * 开启"脚本初始化"窗口，窗口内通过 getMap 取到的地图实例会被标记为脚本持有
+     */
+    public static void beginScriptInitWindow() {
+        SCRIPT_INIT_WINDOW.set(Boolean.TRUE);
+    }
+
+    /**
+     * 关闭"脚本初始化"窗口，必须与 beginScriptInitWindow 成对调用
+     */
+    public static void endScriptInitWindow() {
+        SCRIPT_INIT_WINDOW.remove();
+    }
+
+    private static MapleMap markIfScriptInit(MapleMap map) {
+        if (map != null && Boolean.TRUE.equals(SCRIPT_INIT_WINDOW.get())) {
+            map.markScriptOwned();
+        }
+        return map;
+    }
 
     public MapManager(EventInstanceManager eim, int world, int channel) {
         this.world = world;
@@ -112,10 +135,10 @@ public class MapManager {
         if (map != null) {
             // 命中缓存时刷新访问时间，保证"玩家正在赶往的地图"不会被判定为空闲
             lastAccess.put(mapid, Server.getInstance().getCurrentTime());
-            return map;
+            return markIfScriptInit(map);
         }
 
-        return loadMapFromWz(mapid, true);
+        return markIfScriptInit(loadMapFromWz(mapid, true));
     }
 
     public MapleMap getMapByLifeId(int lifeId) {
@@ -219,9 +242,11 @@ public class MapManager {
                 continue;
             }
 
-            // 已从缓存移除，后续进图请求会拿到重新加载的新实例；
-            // 仍在持有旧引用的玩家由 MapleMap.addPlayer 的 disposed 判定兜底
-            map.dispose();
+            // 只摘除缓存引用，不调用 dispose：地图对象可能仍被全局事件脚本长期持有
+            // （如 Boats.js 在 init 阶段取出的船坞/船舱地图），销毁会让这些引用上的
+            // footholds、portals 变为 null，导致脚本后续刷怪时抛出 NPE。
+            // 摘除后缓存不再持有强引用，等地图上的定时任务（无玩家时会自行停止）
+            // 释放引用后即可被 GC 回收，内存同样能归还。
             evicted++;
         }
 

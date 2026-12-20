@@ -160,6 +160,7 @@ public class MapleMap {
     private int mobCapacity = -1;
     private MonsterAggroCoordinator aggroMonitor = null;   // aggroMonitor activity in sync with itemMonitor
     private volatile boolean disposed = false;   // 地图是否已被销毁，销毁后不可再挂载玩家
+    private volatile boolean scriptOwned = false;   // 是否被全局事件脚本在 init 阶段长期持有，持有者永不参与缓存淘汰
     private ScheduledFuture<?> itemMonitor = null;
     private ScheduledFuture<?> expireItemsTask = null;
     private ScheduledFuture<?> mobSpawnLootTask = null;
@@ -4662,10 +4663,32 @@ public class MapleMap {
     }
 
     /**
-     * 判断地图是否允许被缓存淘汰。必须同时满足：无玩家、无活动事件、无地图所有权、无商店。
+     * 标记该地图实例被脚本长期持有，之后不再参与缓存淘汰
+     */
+    public void markScriptOwned() {
+        this.scriptOwned = true;
+    }
+
+    /**
+     * 判断地图是否允许被缓存淘汰。必须同时满足：无玩家、无活动事件、无地图所有权、无商店，
+     * 且不是交通工具地图、不被脚本长期持有。
+     * <p>
+     * 交通工具地图（fieldType == 2，如船坞、船舱、列车站台）被全局事件脚本（Boats.js 等）
+     * 在 init 阶段一次性取出并长期持有引用，之后定时在其上刷怪、广播消息。这类地图一旦被
+     * 淘汰并重新加载，脚本持有的旧实例就与新实例分叉，刷出的怪物、广播的消息都会丢失，
+     * 因此不参与淘汰。
      */
     public boolean isEvictable() {
         if (disposed || event != null || mapOwner != null) {
+            return false;
+        }
+
+        // 事件脚本在 init 阶段取到的地图实例会被脚本变量长期引用，摘除缓存会让脚本操作到旧实例
+        if (scriptOwned) {
+            return false;
+        }
+
+        if (boat || fieldType == 2) {
             return false;
         }
 

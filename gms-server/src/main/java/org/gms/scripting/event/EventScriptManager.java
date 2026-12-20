@@ -22,6 +22,7 @@
 package org.gms.scripting.event;
 
 import org.gms.net.server.channel.Channel;
+import org.gms.server.maps.MapManager;
 import org.slf4j.LoggerFactory;
 import org.gms.scripting.AbstractScriptManager;
 import org.gms.scripting.SynchronizedInvocable;
@@ -100,12 +101,18 @@ public class EventScriptManager extends AbstractScriptManager {
      * 初始化所有事件脚本，调用其 JS 中的 init() 函数
      */
     public final void init() {
-        for (EventEntry entry : events.values()) {
-            try {
-                entry.iv.invokeFunction("init", (Object) null); // 调用 JS 的 init 方法
-            } catch (Exception ex) {
-                log.error("Error on script（事件脚本初始化出错）: {}", entry.em.getName(), ex); // 记录错误日志
+        // 脚本 init 阶段取到的地图实例会被脚本变量长期持有，标记后不再参与地图缓存淘汰
+        MapManager.beginScriptInitWindow();
+        try {
+            for (EventEntry entry : events.values()) {
+                try {
+                    entry.iv.invokeFunction("init", (Object) null); // 调用 JS 的 init 方法
+                } catch (Exception ex) {
+                    log.error("Error on script（事件脚本初始化出错）: {}", entry.em.getName(), ex); // 记录错误日志
+                }
             }
+        } finally {
+            MapManager.endScriptInitWindow();
         }
 
         active = events.size() > 1; // 如果事件数 >1，标记为激活状态
