@@ -138,7 +138,7 @@ function init(skill, skillLev, cap, isLevelUp) {
 	skillLev = Math.max(0, Math.min(skillLev, cap));
 	var changeNum = skillLev - player.getSkillLevel(skill);
 	if (changeNum != 0)
-		player.gainSp(changeNum, getSkillBook(skill.getId()), false);
+		player.gainSp(-changeNum, getSkillBook(skill.getId()), false);
 	player.changeSkillLevel(skill, skillLev, cap, -1);
 	return true;
 }
