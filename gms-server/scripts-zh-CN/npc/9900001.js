@@ -30,6 +30,8 @@ var OldTitle ="\t\t\t\t\t"+mogu+"#e欢迎来到#r小时候#k帮助中心"+mogu+"
 var status = -1;
 // 是否处于便捷仓库子菜单
 var inWarehouseMenu = false;
+// 是否处于物品兑换子菜单
+var inExchangeMenu = false;
 
 // 维护补偿入口显示时间：开始时间起 3 天内（月份从 0 开始，10 表示 11 月）
 var COMPENSATION_START_TIME = new Date(2026, 12, 3, 0, 0, 0).getTime();
@@ -38,6 +40,7 @@ var COMPENSATION_END_TIME = COMPENSATION_START_TIME + COMPENSATION_DURATION_DAYS
 
 function start() {
     inWarehouseMenu = false;
+    inExchangeMenu = false;
     action(1, 0, 0);
 }
 
@@ -54,12 +57,16 @@ function action(mode, type, selection) {
     if (status === 0) {
         if (inWarehouseMenu) {
             cm.sendSimple(buildWarehouseMenuText());
+        } else if (inExchangeMenu) {
+            cm.sendSimple(buildExchangeMenuText());
         } else {
             cm.sendSimple(buildMenuText());
         }
     } else if (status === 1) {
         if (inWarehouseMenu) {
             doWarehouseSelect(selection);
+        } else if (inExchangeMenu) {
+            doExchangeSelect(selection);
         } else {
             doSelect(selection);
         }
@@ -104,13 +111,13 @@ function buildMenuText() {
 
     // ---------- 装备打造 ----------
     text += "  #L8##b副本戒指#l  #L9#矿石戒指#l  #L6#枫叶戒指#l  #L19#怪物卡戒#l\r\n";
-    text += "  #L20#血衣合成#l  #L30#装备合成#l  #L27#金猪腰带#l  #L14#肝王勋章#l\r\n\r\n";
+    text += "  #L20#血衣合成#l  #L75#物品兑换#l  #L27#金猪腰带#l  #L14#肝王勋章#l\r\n\r\n";
 
     // ---------- 外观时尚 ----------
     text += "  #L21##b皇家发型#l  #L22#皇家整容#l  #L23#时尚点装#l  #L28#动漫点装#l\r\n\r\n";
 
     // ---------- 仓库管理 ----------
-    text += "  #L74##b便捷仓库#l  #L29#卷轴兑换#l\r\n\r\n";
+    text += "  #L74##b便捷仓库#l\r\n\r\n";
 
     // ---------- 拍卖行 ----------
     text += "  #L71##b#e=============  #k冒 险 股 神  #b=============#l\r\n\r\n";
@@ -179,9 +186,6 @@ function doSelect(selection) {
         case 20:
             openNpc("血衣合成");
             break;
-        case 30:
-            openNpc("装备合成");
-            break;
         case 27:
             openNpc("金猪腰带");
             break;
@@ -204,8 +208,10 @@ function doSelect(selection) {
         case 24:
             openNpc("怪卡仓库");
             break;
-        case 29:
-            openNpc("卷轴兑换");
+        case 75:
+            inExchangeMenu = true;
+            status = 0;
+            cm.sendSimple(buildExchangeMenuText());
             break;
 
         // ---------- 外观时尚 ----------
@@ -342,8 +348,48 @@ function doWarehouseSelect(selection) {
     }
 }
 
+/**
+ * 构建物品兑换子菜单文本
+ * #L0# 装备合成   #L1# 卷轴兑换
+ * #L2# 兑换能手册
+ */
+function buildExchangeMenuText() {
+    var text = OldTitle;
+    text += "\r\n#e#b【物品兑换】#k#n\r\n\r\n";
+    text += "  #L0#" + mogu + "#e#b装备合成#k#l  #L1#" + mogu + "#e#b卷轴兑换#k#l\r\n\r\n";
+    text += "  #L2#" + mogu + "#e#b兑换能手册#k#l\r\n\r\n";
+    text += "  #L99##b返回#k#l\r\n\r\n";
+    return text;
+}
+
+/**
+ * 物品兑换选项分发
+ */
+function doExchangeSelect(selection) {
+    switch (selection) {
+        case 0:
+            openNpc("装备合成");
+            break;
+        case 1:
+            openNpc("卷轴兑换");
+            break;
+        case 2:
+            openNpc("兑换能手册");
+            break;
+        case 99:
+            inExchangeMenu = false;
+            status = 0;
+            cm.sendSimple(buildMenuText());
+            break;
+        default:
+            cm.sendOk("该功能暂不支持，敬请期待！");
+            cm.dispose();
+    }
+}
+
 function openNpc(scriptName) {
     inWarehouseMenu = false;
+    inExchangeMenu = false;
     cm.dispose();
     cm.openNpc(1002006, scriptName);
 }
