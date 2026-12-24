@@ -69,14 +69,6 @@ function getExpedMinLevel() {
 
 function useExpedition(isChaos) {
     if (isChaos) {
-        if (!hasRebirthRequirement()) {
-            notifyChaosZakumRequirement();
-            return false;
-        }
-        if (cm.getPlayer().getLevel() < CHAOS_ZAKUM_MIN_LEVEL) {
-            notifyChaosZakumLevelRequirement();
-            return false;
-        }
         exped = CHAOS_ZAKUM;
         expedName = "ChaosZakum";
         expedBoss = "进阶扎昆";
@@ -105,8 +97,8 @@ function showExpeditionChoice(joinMode) {
     var msg = "#e#b<远征：扎昆>\r\n#k#n" + zakumEm.getProperty("party") + "\r\n";
     msg += (joinMode ? "#b#L1#加入扎昆远征队#l" : "#b#L1#挑战扎昆#l");
     msg += "\r\n\r\n#e#b<远征：进阶扎昆>\r\n#k#n" + chaosEm.getProperty("party") + "\r\n";
-    if (!hasRebirthRequirement()) {
-        msg += "#r（需要重生后才能挑战）#k\r\n";
+    if (!joinMode && !hasRebirthRequirement()) {
+        msg += "#r（创建远征队需要重生者）#k\r\n";
     }
     if (cm.getPlayer().getLevel() < CHAOS_ZAKUM_MIN_LEVEL) {
         msg += "#r（需要达到 " + CHAOS_ZAKUM_MIN_LEVEL + " 级才能挑战）#k\r\n";
@@ -120,7 +112,7 @@ function showExpeditionChoice(joinMode) {
 function handleExpedition(ex) {
     expedition = ex;
 
-    if (exped == CHAOS_ZAKUM && !hasRebirthRequirement()) {
+    if (exped == CHAOS_ZAKUM && expedition.isLeader(player) && !hasRebirthRequirement()) {
         notifyChaosZakumRequirement();
         return;
     }

@@ -92,8 +92,8 @@ function showExpeditionChoice(joinMode) {
     var msg = "#e#b<远征：暗黑龙王>\r\n#k#n" + horntailEm.getProperty("party") + "\r\n";
     msg += (joinMode ? "#b#L1#加入暗黑龙王远征队#l" : "#b#L1#挑战暗黑龙王#l");
     msg += "\r\n\r\n#e#b<远征：进阶暗黑龙王>\r\n#k#n" + chaosEm.getProperty("party") + "\r\n";
-    if (!hasRebirthRequirement()) {
-        msg += "#r（需要重生者才能创建远征队）#k\r\n";
+    if (!joinMode && !hasRebirthRequirement()) {
+        msg += "#r（创建远征队需要重生者）#k\r\n";
     }
     if (cm.getPlayer().getLevel() < CHAOS_HORNTAIL_MIN_LEVEL) {
         msg += "#r（需要达到 " + CHAOS_HORNTAIL_MIN_LEVEL + " 级才能挑战）#k\r\n";
