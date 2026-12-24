@@ -25,8 +25,8 @@ public class ChannelServer extends AbstractServer {
             return;
         }
 
-        parentGroup = new NioEventLoopGroup();
-        childGroup = new NioEventLoopGroup();
+        parentGroup = new NioEventLoopGroup(bossThreads());
+        childGroup = new NioEventLoopGroup(workerThreads());
         ServerBootstrap bootstrap = new ServerBootstrap()
                 .group(parentGroup, childGroup)
                 .channel(NioServerSocketChannel.class)

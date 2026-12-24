@@ -1,5 +1,14 @@
 server:
   port: 8686
+  undertow:
+    # Undertow 默认 io 线程数 = CPU 核数、worker 线程数 = io * 8，
+    # 20 核机器上仅 REST 层就会创建约 180 个线程，且这些线程不在 -Xmx 覆盖范围内。
+    # 管理后台流量很小，显式收窄线程数可以显著降低线程栈占用。
+    threads:
+      io: 4
+      worker: 32
+    # REST 层不使用直接内存，缓冲区回到堆内，由 -Xmx 统一约束，便于排查堆外占用。
+    direct-buffers: false
 
 app:
   vue: http://localhost:8787

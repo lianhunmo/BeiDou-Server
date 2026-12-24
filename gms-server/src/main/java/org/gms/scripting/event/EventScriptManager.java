@@ -51,10 +51,12 @@ public class EventScriptManager extends AbstractScriptManager {
      * 事件实体类，封装 JS 调用接口和事件管理器
      */
     private static class EventEntry {
+        public ScriptEngine engine; // 该事件独占的 JS 引擎（独立 polyglot Context）
         public Invocable iv; // 可调用的 JS 引擎接口
         public EventManager em; // 事件管理器
 
-        public EventEntry(Invocable iv, EventManager em) {
+        public EventEntry(ScriptEngine engine, Invocable iv, EventManager em) {
+            this.engine = engine; // 保存引擎引用，销毁时用于释放 Context
             this.iv = iv; // 初始化 JS 调用接口
             this.em = em; // 初始化事件管理器
         }
@@ -68,12 +70,20 @@ public class EventScriptManager extends AbstractScriptManager {
     public EventScriptManager(final Channel channel, String[] scripts) {
         for (String script : scripts) {
             if (!script.isEmpty()) {
-                events.put(script, initializeEventEntry(script, channel)); // 加载并存储每个脚本
+                // 单个脚本加载失败时跳过，避免整批事件脚本因一个坏文件而全部失效。
+                EventEntry entry = initializeEventEntry(script, channel);
+                if (entry != null) {
+                    events.put(script, entry); // 加载并存储每个脚本
+                }
             }
         }
 
         init(); // 初始化所有事件
-        fallback = events.remove("0_EXAMPLE"); // 移除并保留后备事件
+        // fallback 是静态共享字段，加载失败时不要用 null 覆盖，否则会连带影响其他频道。
+        EventEntry example = events.remove("0_EXAMPLE"); // 移除并保留后备事件
+        if (example != null) {
+            fallback = example;
+        }
     }
 
     /**
@@ -128,9 +138,29 @@ public class EventScriptManager extends AbstractScriptManager {
         }
 
         Channel channel = eventEntries.iterator().next().getValue().em.getChannelServer(); // 获取频道上下文
+        Set<EventEntry> replaced = new HashSet<>(); // 被替换掉的旧事件实体
         for (Entry<String, EventEntry> entry : eventEntries) {
             String script = entry.getKey();
-            events.put(script, initializeEventEntry(script, channel)); // 重新加载每个脚本
+            EventEntry replacement = initializeEventEntry(script, channel); // 重新加载每个脚本
+            if (replacement == null) {
+                // 新脚本加载失败时保留旧实体，避免一次热重载把原本可用的事件也清掉。
+                continue;
+            }
+            replaced.add(entry.getValue()); // 先记录旧实体，替换完成后再统一释放
+            events.put(script, replacement);
+        }
+
+        // 旧引擎已无任何引用，必须显式关闭，否则每次热重载都会永久留下一批 polyglot Context。
+        closeEngines(replaced);
+    }
+
+    /**
+     * 关闭一组事件实体对应的 JS 引擎
+     * @param entries 已废弃的事件实体
+     */
+    private void closeEngines(Iterable<EventEntry> entries) {
+        for (EventEntry entry : entries) {
+            closeQuietly(entry.engine, "event/" + entry.em.getName() + ".js");
         }
     }
 
@@ -142,10 +172,13 @@ public class EventScriptManager extends AbstractScriptManager {
      */
     private EventEntry initializeEventEntry(String script, Channel channel) {
         ScriptEngine engine = getInvocableScriptEngine("event/" + script + ".js"); // 获取 JS 引擎
+        if (engine == null) {
+            return null; // 脚本缺失或加载失败，调用方跳过该事件
+        }
         Invocable iv = SynchronizedInvocable.of((Invocable) engine); // 包装为线程安全的调用接口
         EventManager eventManager = new EventManager(channel, iv, script); // 创建事件管理器
         engine.put(INJECTED_VARIABLE_NAME, eventManager); // 向 JS 引擎注入变量 "em"
-        return new EventEntry(iv, eventManager); // 返回事件实体
+        return new EventEntry(engine, iv, eventManager); // 返回事件实体
     }
 
     /**
@@ -182,6 +215,10 @@ public class EventScriptManager extends AbstractScriptManager {
         for (EventEntry entry : eventEntries) {
             entry.em.cancel(); // 取消所有事件
         }
+
+        // cancel 只停止事件调度，脚本引擎本身仍持有 polyglot Context，
+        // 必须显式 close 才能让 Truffle 侧结构与代理类被卸载。
+        closeEngines(eventEntries);
     }
 
     public List<EventManager> getEventManagers() {

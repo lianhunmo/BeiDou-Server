@@ -144,8 +144,9 @@ public final class Channel {
             expedType.addAll(Arrays.asList(ExpeditionType.values()));
 
             if (Server.getInstance().isOnline()) {  // postpone event loading to improve boot time... thanks Riizade, daronhudson for noticing slow startup times
+                // EventScriptManager 构造函数内部已经调用过 init()，这里不能再调一次，
+                // 否则每个事件的 JS init() 会被执行两遍，重复注册的定时任务和监听器会翻倍。
                 eventSM = new EventScriptManager(this, getEvents());
-                eventSM.init();
             } else {
                 String[] ev = {"0_EXAMPLE"};
                 eventSM = new EventScriptManager(this, ev);
@@ -179,8 +180,12 @@ public final class Channel {
             return;
         }
 
-        eventSM.cancel();
-        eventSM = null;
+        // dispose 会取消所有事件并关闭对应的 JS 引擎；
+        // 只调 cancel 的话旧引擎（独立 polyglot Context）会永久残留，热重载时 Metaspace 会阶梯上涨。
+        if (eventSM != null) {
+            eventSM.dispose();
+            eventSM = null;
+        }
         eventSM = new EventScriptManager(this, getEvents());
     }
 
@@ -196,16 +201,24 @@ public final class Channel {
             disconnectAwayPlayers();
             players.disconnectAll();
 
-            eventSM.dispose();
-            eventSM = null;
+            // 构造函数异常时以下成员可能仍为 null，关闭流程必须允许逐个跳过，
+            // 否则会在关服链路里抛 NPE 并中断后续资源释放。
+            if (eventSM != null) {
+                eventSM.dispose();
+                eventSM = null;
+            }
 
-            mapManager.dispose();
-            mapManager = null;
+            if (mapManager != null) {
+                mapManager.dispose();
+                mapManager = null;
+            }
 
             closeChannelSchedules();
             players = null;
 
-            channelServer.stop();
+            if (channelServer != null) {
+                channelServer.stop();
+            }
 
             log.info(I18nUtil.getLogMessage("Channel.shutdown.info2"), world, channel);
         } catch (Exception e) {

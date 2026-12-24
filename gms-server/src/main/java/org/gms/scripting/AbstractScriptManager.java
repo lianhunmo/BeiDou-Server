@@ -45,7 +45,29 @@ public abstract class AbstractScriptManager {
     private final ScriptEngineFactory sef;
 
     protected AbstractScriptManager() {
+        // 这里只是借用一个临时引擎实例来获取工厂，用于批量创建脚本引擎。
+        // 注意：绝对不能对这个临时实例调用 close()。
+        // GraalJSScriptEngine 与其工厂共享同一个 polyglot Engine，close() 会在该 Engine 上初始化一个
+        // 使用默认 host access 配置的 Context；之后再按 allowHostAccess=true 创建 Context 时就会抛出
+        // IllegalStateException: Found different host access configuration for a context with a shared engine。
+        // 该临时实例从未 eval，也就不会真正创建 Context，因此交给 GC 即可，不存在 Context 泄漏。
         sef = new ScriptEngineManager().getEngineByName("graal.js").getFactory();
+    }
+
+    /**
+     * 关闭脚本引擎。GraalJS 引擎持有独立的 polyglot Context，
+     * 不显式 close 的话 Truffle 侧结构与相关代理类无法被卸载，会持续占用 Metaspace。
+     */
+    protected static void closeQuietly(Object target, String desc) {
+        if (!(target instanceof AutoCloseable closeable)) {
+            return;
+        }
+
+        try {
+            closeable.close();
+        } catch (Exception e) {
+            log.warn(I18nUtil.getLogMessage("AbstractScriptManager.closeQuietly.warn1"), desc, e);
+        }
     }
 
     protected ScriptEngine getInvocableScriptEngine(String path) {
@@ -70,6 +92,7 @@ public abstract class AbstractScriptManager {
         // 为本次实际命中的脚本文件创建独立 JS 引擎。
         ScriptEngine engine = sef.getScriptEngine();
         if (!(engine instanceof GraalJSScriptEngine graalScriptEngine)) {
+            closeQuietly(engine, path);
             throw new IllegalStateException(I18nUtil.getExceptionMessage("AbstractScriptManager.getInvocableScriptEngine.exception1"));
         }
 
@@ -79,8 +102,16 @@ public abstract class AbstractScriptManager {
         // 用 UTF-8 读取并执行脚本；执行失败时返回 null，让调用方按原逻辑处理缺失脚本。
         try (BufferedReader br = Files.newBufferedReader(actualPath, StandardCharsets.UTF_8)) {
             engine.eval(br);
-        } catch (final ScriptException | IOException t) {
+        } catch (final ScriptException t) {
             log.warn(I18nUtil.getLogMessage("AbstractScriptManager.getInvocableScriptEngine.warn1"), path, t);
+            // eval 已经创建过 Context，此时关闭是安全的，否则每次脚本语法错误都会泄漏一个 Context。
+            closeQuietly(graalScriptEngine, path);
+            return null;
+        } catch (final IOException t) {
+            log.warn(I18nUtil.getLogMessage("AbstractScriptManager.getInvocableScriptEngine.warn1"), path, t);
+            // 读文件失败说明 eval 从未执行，Context 也就不存在。
+            // 此处不能 close：close() 会在共享 Engine 上创建一个默认 host access 配置的 Context，
+            // 之后所有正常脚本都会因 host access 配置冲突而加载失败。交给 GC 即可。
             return null;
         }
 
