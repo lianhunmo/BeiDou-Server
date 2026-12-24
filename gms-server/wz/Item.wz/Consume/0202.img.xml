@@ -4369,6 +4369,7 @@
             <int name="notSale" value="1"/>
             <int name="price" value="1"/>
             <int name="slotMax" value="10"/>
+            <int name="tradeBlock" value="1"/>
         </imgdir>
         <imgdir name="spec">
             <int name="pad" value="140"/>
@@ -4386,6 +4387,7 @@
             <int name="notSale" value="1"/>
             <int name="price" value="1"/>
             <int name="slotMax" value="10"/>
+            <int name="tradeBlock" value="1"/>
         </imgdir>
         <imgdir name="spec">
             <int name="mad" value="200"/>
