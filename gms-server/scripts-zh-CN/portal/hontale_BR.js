@@ -20,19 +20,20 @@
     along with this program.  If not, see <http://www.gnu.org/licenses/>.
 */
 function enter(pi) {
-    if (pi.getPlayer().getMapId() == 240060000) {
+    var mapId = pi.getPlayer().getMapId();
+    if (mapId == 240060000 || mapId == 240060001) {
         if (pi.getEventInstance().getIntProperty("defeatedHead") >= 1) {
             pi.playPortalSound();
-            pi.warp(240060100, 0);
+            pi.warp(mapId == 240060001 ? 240060101 : 240060100, 0);
             return true;
         } else {
             pi.getPlayer().dropMessage(6, "【暗黑龙王】的封印阻挡着这扇门！");
             return false;
         }
-    } else if (pi.getPlayer().getMapId() == 240060100) {
+    } else if (mapId == 240060100 || mapId == 240060101) {
         if (pi.getEventInstance().getIntProperty("defeatedHead") >= 2) {
             pi.playPortalSound();
-            pi.warp(240060200, 0);
+            pi.warp(mapId == 240060101 ? 240060201 : 240060200, 0);
             return true;
         } else {
             pi.getPlayer().dropMessage(6, "【暗黑龙王】的封印阻挡着这扇门！");

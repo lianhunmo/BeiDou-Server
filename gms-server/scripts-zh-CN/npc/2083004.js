@@ -30,9 +30,13 @@ var expedMembers;
 var player;
 var em;
 const ExpeditionType = Java.type('org.gms.server.expeditions.ExpeditionType');
-const exped = ExpeditionType.HORNTAIL;
+const HORNTAIL = ExpeditionType.HORNTAIL;
+const CHAOS_HORNTAIL = ExpeditionType.CHAOS_HORNTAIL;
+const CHAOS_HORNTAIL_MIN_LEVEL = 150;
+var exped = HORNTAIL;
 var expedName = "Horntail";
 var expedBoss = "强大的暗黑龙王";
+var expedMap = "暗黑龙王洞穴";
 
 var list = "你想做什么？#b\r\n\r\n#L1#查看当前远征队成员#l\r\n#L2#开始战斗！#l\r\n#L3#退出远征队#l";
 
@@ -40,11 +44,115 @@ function start() {
     action(1, 0, 0);
 }
 
+function hasRebirthRequirement() {
+    const GameConfig = Java.type('org.gms.config.GameConfig');
+    if (!GameConfig.getServerBoolean("use_rebirth_system")) {
+        return false;
+    }
+    return cm.getChar().getReborns() >= 1;
+}
+
+function notifyChaosHorntailRequirement() {
+    cm.sendOk("进阶暗黑龙王只对经历过#r重生#k的冒险者开放。\r\n请先完成重生，再来挑战进阶暗黑龙王。");
+    cm.dispose();
+}
+
+function notifyChaosHorntailLevelRequirement() {
+    cm.sendOk("进阶暗黑龙王只对#r" + CHAOS_HORNTAIL_MIN_LEVEL + " 级#k及以上的冒险者开放。\r\n请提升等级后再来挑战进阶暗黑龙王。");
+    cm.dispose();
+}
+
+function useExpedition(isChaos) {
+    if (isChaos) {
+        exped = CHAOS_HORNTAIL;
+        expedName = "ChaosHorntail";
+        expedBoss = "进阶暗黑龙王";
+        expedMap = "进阶暗黑龙王洞穴";
+        em = cm.getEventManager("ChaosHorntailBattle");
+    } else {
+        exped = HORNTAIL;
+        expedName = "Horntail";
+        expedBoss = "强大的暗黑龙王";
+        expedMap = "暗黑龙王洞穴";
+        em = cm.getEventManager("HorntailBattle");
+    }
+
+    return true;
+}
+
+function showExpeditionChoice(joinMode) {
+    var horntailEm = cm.getEventManager("HorntailBattle");
+    var chaosEm = cm.getEventManager("ChaosHorntailBattle");
+    if (horntailEm == null || chaosEm == null) {
+        cm.sendOk("暗黑龙王远征队遇到了一个错误。");
+        cm.dispose();
+        return;
+    }
+
+    var msg = "#e#b<远征：暗黑龙王>\r\n#k#n" + horntailEm.getProperty("party") + "\r\n";
+    msg += (joinMode ? "#b#L1#加入暗黑龙王远征队#l" : "#b#L1#挑战暗黑龙王#l");
+    msg += "\r\n\r\n#e#b<远征：进阶暗黑龙王>\r\n#k#n" + chaosEm.getProperty("party") + "\r\n";
+    if (!hasRebirthRequirement()) {
+        msg += "#r（需要重生者才能创建远征队）#k\r\n";
+    }
+    if (cm.getPlayer().getLevel() < CHAOS_HORNTAIL_MIN_LEVEL) {
+        msg += "#r（需要达到 " + CHAOS_HORNTAIL_MIN_LEVEL + " 级才能挑战）#k\r\n";
+    }
+    msg += (joinMode ? "#b#L2#加入进阶暗黑龙王远征队#l" : "#b#L2#挑战进阶暗黑龙王#l");
+
+    cm.sendSimple(msg);
+    status = joinMode ? 7 : 5;
+}
+
+function handleExpedition(ex) {
+    expedition = ex;
+
+    if (exped == CHAOS_HORNTAIL && expedition.isLeader(player) && !hasRebirthRequirement()) {
+        notifyChaosHorntailRequirement();
+        return;
+    }
+
+    if (player.getLevel() < exped.getMinLevel() || player.getLevel() > exped.getMaxLevel()) { //Don't fit requirement, thanks Conrad
+        cm.sendOk("您不符合与" + expedBoss + "战斗的条件！");
+        cm.dispose();
+    } else if (expedition.isLeader(player)) { //If you're the leader, manage the exped
+        if (expedition.isInProgress()) {
+            cm.sendOk("你的探险已经在进行中，对于那些仍在战斗中的人，让我们为那些勇敢的灵魂祈祷吧。");
+            cm.dispose();
+        } else {
+            cm.sendSimple(list);
+            status = 2;
+        }
+    } else if (expedition.isRegistering()) { //If the expedition is registering
+        if (expedition.contains(player)) { //If you're in it but it hasn't started, be patient
+            cm.sendOk("你已经注册了这次远征。请等待 #r" + expedition.getLeader().getName() + "#k 开始。");
+            cm.dispose();
+        } else { //If you aren't in it, you're going to get added
+            cm.sendOk(expedition.addMember(cm.getPlayer()));
+            cm.dispose();
+        }
+    } else if (expedition.isInProgress()) { //Only if the expedition is in progress
+        if (expedition.contains(player)) { //If you're registered, warp you in
+            var eim = em.getInstance(expedName + player.getClient().getChannel());
+            if (eim.getIntProperty("canJoin") == 1) {
+                eim.registerPlayer(player);
+            } else {
+                cm.sendOk("你的远征队已经开始对抗" + expedBoss + "的战斗。让我们为这些勇敢的灵魂祈祷。");
+            }
+
+            cm.dispose();
+        } else { //If you're not in by now, tough luck
+            cm.sendOk("另一支探险队已经主动挑战了" + expedBoss + "，让我们为这些勇敢的灵魂祈祷吧。");
+            cm.dispose();
+        }
+    } else {
+        cm.dispose();
+    }
+}
+
 function action(mode, type, selection) {
 
     player = cm.getPlayer();
-    expedition = cm.getExpedition(exped);
-    em = cm.getEventManager("HorntailBattle");
 
     if (mode == -1) {
         cm.dispose();
@@ -55,45 +163,104 @@ function action(mode, type, selection) {
         }
 
         if (status == 0) {
-            if (player.getLevel() < exped.getMinLevel() || player.getLevel() > exped.getMaxLevel()) { //Don't fit requirement, thanks Conrad
+            if (player.getLevel() < HORNTAIL.getMinLevel() || player.getLevel() > HORNTAIL.getMaxLevel()) { //Don't fit requirement, thanks Conrad
                 cm.sendOk("您不符合与" + expedBoss + "战斗的条件！");
                 cm.dispose();
-            } else if (expedition == null) { //Start an expedition
-                cm.sendSimple("#e#b<远征：" + expedName + ">\r\n#k#n" + em.getProperty("party") + "\r\n\r\n你想组建一个队伍来挑战 #r" + expedBoss + "#k 吗？\r\n#b#L1#让我们开始吧！#l\r\n\#L2#不，我想再等一会儿...#l");
-                status = 1;
-            } else if (expedition.isLeader(player)) { //If you're the leader, manage the exped
-                if (expedition.isInProgress()) {
-                    cm.sendOk("你的探险已经在进行中，对于那些仍在战斗中的人，让我们为那些勇敢的灵魂祈祷吧。");
-                    cm.dispose();
-                } else {
-                    cm.sendSimple(list);
-                    status = 2;
-                }
-            } else if (expedition.isRegistering()) { //If the expedition is registering
-                if (expedition.contains(player)) { //If you're in it but it hasn't started, be patient
-                    cm.sendOk("你已经注册了这次远征。请等待 #r" + expedition.getLeader().getName() + "#k 开始。");
-                    cm.dispose();
-                } else { //If you aren't in it, you're going to get added
-                    cm.sendOk(expedition.addMember(cm.getPlayer()));
-                    cm.dispose();
-                }
-            } else if (expedition.isInProgress()) { //Only if the expedition is in progress
-                if (expedition.contains(player)) { //If you're registered, warp you in
-                    var eim = em.getInstance(expedName + player.getClient().getChannel());
-                    if (eim.getIntProperty("canJoin") == 1) {
-                        eim.registerPlayer(player);
-                    } else {
-                        cm.sendOk("你的远征队已经开始对抗" + expedBoss + "的战斗。让我们为这些勇敢的灵魂祈祷。");
-                    }
-
-                    cm.dispose();
-                } else { //If you're not in by now, tough luck
-                    cm.sendOk("另一支探险队已经主动挑战了" + expedBoss + "，让我们为这些勇敢的灵魂祈祷吧。");
-                    cm.dispose();
-                }
+                return;
             }
+
+            var horntailExped = cm.getExpedition(HORNTAIL);
+            var chaosExped = cm.getExpedition(CHAOS_HORNTAIL);
+            var inHorntail = horntailExped != null && horntailExped.contains(player);
+            var inChaos = chaosExped != null && chaosExped.contains(player);
+
+            if (inHorntail && inChaos) {   // player enlisted on both, let them pick which one to manage
+                showExpeditionChoice(true);
+            } else if (inHorntail) {   // already enlisted on the regular Horntail exped
+                useExpedition(false);
+                handleExpedition(horntailExped);
+            } else if (inChaos) {   // already enlisted on the Chaos Horntail exped
+                if (!useExpedition(true)) {
+                    return;
+                }
+                handleExpedition(chaosExped);
+            } else if (horntailExped == null && chaosExped == null) {  //Let the player choose which Horntail to challenge
+                showExpeditionChoice(false);
+            } else if (horntailExped == null) {
+                if (!useExpedition(true)) {
+                    return;
+                }
+                handleExpedition(chaosExped);
+            } else if (chaosExped == null) {
+                useExpedition(false);
+                handleExpedition(horntailExped);
+            } else {    // both expeditions are running, let the player pick one to join
+                showExpeditionChoice(true);
+            }
+        } else if (status == 5) {
+            if (selection == 1) {
+                useExpedition(false);
+            } else if (selection == 2) {
+                if (!useExpedition(true)) {
+                    return;
+                }
+            } else {
+                cm.dispose();
+                return;
+            }
+
+            if (em == null) {
+                cm.sendOk("事件无法初始化，请在论坛上报告此问题。");
+                cm.dispose();
+                return;
+            }
+
+            if (exped == CHAOS_HORNTAIL && player.getLevel() < CHAOS_HORNTAIL_MIN_LEVEL) {
+                notifyChaosHorntailLevelRequirement();
+                return;
+            }
+
+            if (player.getLevel() < exped.getMinLevel() || player.getLevel() > exped.getMaxLevel()) {
+                cm.sendOk("您不符合与" + expedBoss + "战斗的条件！");
+                cm.dispose();
+                return;
+            }
+
+            cm.sendSimple("#e#b<远征：" + expedBoss + ">\r\n#k#n" + em.getProperty("party") + "\r\n\r\n你想组建一个队伍来挑战 #r" + expedBoss + "#k 吗？\r\n#b#L1#让我们开始吧！#l\r\n#L2#不，我想再等一会儿...#l");
+            status = 1;
+        } else if (status == 7) {
+            if (selection == 1) {
+                useExpedition(false);
+            } else if (selection == 2) {
+                if (!useExpedition(true)) {
+                    return;
+                }
+            } else {
+                cm.dispose();
+                return;
+            }
+
+            var chosenExped = cm.getExpedition(exped);
+            if (chosenExped == null) {
+                cm.sendOk("该远征队已经解散了，请稍后再试。");
+                cm.dispose();
+                return;
+            }
+
+            handleExpedition(chosenExped);
         } else if (status == 1) {
             if (selection == 1) {
+                if (exped == CHAOS_HORNTAIL) {
+                    if (!hasRebirthRequirement()) {
+                        notifyChaosHorntailRequirement();
+                        return;
+                    }
+                    if (player.getLevel() < CHAOS_HORNTAIL_MIN_LEVEL) {
+                        notifyChaosHorntailLevelRequirement();
+                        return;
+                    }
+                }
+
                 expedition = cm.getExpedition(exped);
                 if (expedition != null) {
                     cm.sendOk("有人已经主动成为了远征队的领袖。试着加入他们吧！");

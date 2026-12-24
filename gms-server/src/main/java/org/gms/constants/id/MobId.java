@@ -71,8 +71,27 @@ public class MobId {
     public static final int HORNTAIL = 8810018;
     public static final int SUMMON_HORNTAIL = 8810026;
 
+    public static final int CHAOS_HORNTAIL_PREHEAD_LEFT = 8810100;
+    public static final int CHAOS_HORNTAIL_PREHEAD_RIGHT = 8810101;
+    public static final int CHAOS_HORNTAIL_HEAD_A = 8810102;
+    public static final int CHAOS_HORNTAIL_HEAD_B = 8810103;
+    public static final int CHAOS_HORNTAIL_HEAD_C = 8810104;
+    public static final int CHAOS_HORNTAIL_HAND_LEFT = 8810105;
+    public static final int CHAOS_HORNTAIL_HAND_RIGHT = 8810106;
+    public static final int CHAOS_HORNTAIL_WINGS = 8810107;
+    public static final int CHAOS_HORNTAIL_LEGS = 8810108;
+    public static final int CHAOS_HORNTAIL_TAIL = 8810109;
+    public static final int DEAD_CHAOS_HORNTAIL_MIN = 8810110;
+    public static final int DEAD_CHAOS_HORNTAIL_MAX = 8810117;
+    public static final int CHAOS_HORNTAIL = 8810122;
+    public static final int SUMMON_CHAOS_HORNTAIL = 8810130;
+
     public static boolean isDeadHorntailPart(int mobId) {
         return mobId >= DEAD_HORNTAIL_MIN && mobId <= DEAD_HORNTAIL_MAX;
+    }
+
+    public static boolean isDeadChaosHorntailPart(int mobId) {
+        return mobId >= DEAD_CHAOS_HORNTAIL_MIN && mobId <= DEAD_CHAOS_HORNTAIL_MAX;
     }
 
     public static final int SCARLION_STATUE = 9420546;

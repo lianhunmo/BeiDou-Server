@@ -1389,6 +1389,11 @@ public class MapleMap {
         getWorldServer().dropMessage(6,"[远征凯旋] 致历经无数次挑战最终征服暗黑龙王的勇士们：" + "谨以此礼赞献给真正的神木村英雄！");
     }
 
+    // 进阶暗黑龙王(Chaos Horntail)讨伐胜利广播
+    public void broadcastChaosHorntailVictory() {
+        getWorldServer().dropMessage(6,"[远征凯旋] 深渊之下翻涌的黑暗终于平息！" + "致那些直面进阶暗黑龙王的远征队，你们以" + countAlivePlayers() + "名幸存者的战绩，让沉睡的巨兽彻底陨落！" + "神木村将永远传颂这场壮举！");
+    }
+
     // 扎昆(Zakum)讨伐胜利广播
     public void broadcastZakumVictory() {
         getWorldServer().dropMessage(6,"[远征凯旋] 长久笼罩天空之城的邪恶之树终于倾倒！" +"致那些历经无数次尝试最终征服扎昆的远征队，胜利属于你们！" +"你们是天空之城真正的传说！");
@@ -4298,6 +4303,88 @@ public class MapleMap {
         return true;
     }
 
+    public boolean isChaosHorntailDefeated() {
+        for (int i = MobId.DEAD_CHAOS_HORNTAIL_MIN; i <= MobId.DEAD_CHAOS_HORNTAIL_MAX; i++) {
+            if (getMonsterById(i) == null) {
+                return false;
+            }
+        }
+
+        return true;
+    }
+
+    public void spawnChaosHorntailOnGroundBelow(final Point targetPoint) {
+        Monster htIntro = LifeFactory.getMonster(MobId.SUMMON_CHAOS_HORNTAIL);
+        spawnMonsterOnGroundBelow(htIntro, targetPoint);
+
+        final Monster ht = LifeFactory.getMonster(MobId.CHAOS_HORNTAIL);
+        ht.setParentMobOid(htIntro.getObjectId());
+
+        final int bodyMaxHp = ht.getMaxHp();
+        long partsTotalHp = 0;
+        for (int mobId = MobId.CHAOS_HORNTAIL_HEAD_A; mobId <= MobId.CHAOS_HORNTAIL_TAIL; mobId++) {
+            Monster part = LifeFactory.getMonster(mobId);
+            if (part != null) {
+                partsTotalHp += part.getMaxHp();
+            }
+        }
+        final double hpBarRatio = partsTotalHp > 0 ? (double) bodyMaxHp / partsTotalHp : 1.0;
+
+        ht.addListener(new MonsterListener() {
+            @Override
+            public void monsterKilled(int aniTime) {
+            }
+
+            @Override
+            public void monsterDamaged(Character from, int trueDmg) {
+                ht.addHp(trueDmg);
+            }
+
+            @Override
+            public void monsterHealed(int trueHeal) {
+                ht.addHp(-trueHeal);
+            }
+        });
+        spawnMonsterOnGroundBelow(ht, targetPoint);
+
+        final int[] chaosHorntailPartOrder = {
+            MobId.CHAOS_HORNTAIL_TAIL,
+            MobId.CHAOS_HORNTAIL_WINGS,
+            MobId.CHAOS_HORNTAIL_LEGS,
+            MobId.CHAOS_HORNTAIL_HAND_RIGHT,
+            MobId.CHAOS_HORNTAIL_HAND_LEFT,
+            MobId.CHAOS_HORNTAIL_HEAD_C,
+            MobId.CHAOS_HORNTAIL_HEAD_A,
+            MobId.CHAOS_HORNTAIL_HEAD_B
+        };
+
+        for (int mobId : chaosHorntailPartOrder) {
+            Monster m = LifeFactory.getMonster(mobId);
+            if (m == null) {
+                continue;
+            }
+            m.setParentMobOid(htIntro.getObjectId());
+
+            m.addListener(new MonsterListener() {
+                @Override
+                public void monsterKilled(int aniTime) {
+                }
+
+                @Override
+                public void monsterDamaged(Character from, int trueDmg) {
+                    ht.applyFakeDamage(from, Math.max(1, (int) Math.round(trueDmg * hpBarRatio)), true);
+                }
+
+                @Override
+                public void monsterHealed(int trueHeal) {
+                    ht.addHp(Math.max(1, (int) Math.round(trueHeal * hpBarRatio)));
+                }
+            });
+
+            spawnMonsterOnGroundBelow(m, targetPoint);
+        }
+    }
+
     public void spawnHorntailOnGroundBelow(final Point targetPoint) {   // ayy lmao
         Monster htIntro = LifeFactory.getMonster(MobId.SUMMON_HORNTAIL);
         spawnMonsterOnGroundBelow(htIntro, targetPoint);    // htintro spawn animation converting into horntail detected thanks to Arnah
@@ -4323,6 +4410,9 @@ public class MapleMap {
 
         for (int mobId = MobId.HORNTAIL_HEAD_A; mobId <= MobId.HORNTAIL_TAIL; mobId++) {
             Monster m = LifeFactory.getMonster(mobId);
+            if (m == null) {
+                continue;
+            }
             m.setParentMobOid(htIntro.getObjectId());
 
             m.addListener(new MonsterListener() {

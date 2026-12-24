@@ -42,6 +42,7 @@ public class ExpeditionBossLog {
         ZAKUM(2, 1, false),
         CHAOS_ZAKUM(1, 1, false),
         HORNTAIL(2, 1, false),
+        CHAOS_HORNTAIL(1, 1, false),
         PINKBEAN(1, 1, false),
         SCARGA(1, 1, false),
         PAPULATUS(2, 1, false),

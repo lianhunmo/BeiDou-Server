@@ -817,6 +817,8 @@ public class Monster extends AbstractLoadedLife {
                     Character controller = lastController.getLeft();
                     boolean aggro = lastController.getRight();
 
+                    log.warn("[REVIVE DEBUG] mob {} (oid={}) reviving with order: {}", getId(), getObjectId(), toSpawn);
+
                     for (Integer mid : toSpawn) {
                         final Monster mob = LifeFactory.getMonster(mid);
                         mob.setPosition(getPosition());
@@ -847,6 +849,27 @@ public class Monster extends AbstractLoadedLife {
                             }
 
                             for (int i = MobId.DEAD_HORNTAIL_MAX; i >= MobId.DEAD_HORNTAIL_MIN; i--) {
+                                reviveMap.killMonster(reviveMap.getMonsterById(i), killer, true);
+                            }
+                        } else if (MobId.isDeadChaosHorntailPart(mob.getId()) && reviveMap.isChaosHorntailDefeated()) {
+                            boolean htKilled = false;
+                            Monster ht = reviveMap.getMonsterById(MobId.CHAOS_HORNTAIL);
+
+                            if (ht != null) {
+                                ht.lockMonster();
+                                try {
+                                    htKilled = ht.isAlive();
+                                    ht.setHpZero();
+                                } finally {
+                                    ht.unlockMonster();
+                                }
+
+                                if (htKilled) {
+                                    reviveMap.killMonster(ht, killer, true);
+                                }
+                            }
+
+                            for (int i = MobId.DEAD_CHAOS_HORNTAIL_MAX; i >= MobId.DEAD_CHAOS_HORNTAIL_MIN; i--) {
                                 reviveMap.killMonster(reviveMap.getMonsterById(i), killer, true);
                             }
                         } else if (controller != null) {
