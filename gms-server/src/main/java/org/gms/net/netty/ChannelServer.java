@@ -21,6 +21,10 @@ public class ChannelServer extends AbstractServer {
 
     @Override
     public void start() {
+        if (nettyChannel != null) {
+            return;
+        }
+
         parentGroup = new NioEventLoopGroup();
         childGroup = new NioEventLoopGroup();
         ServerBootstrap bootstrap = new ServerBootstrap()
@@ -34,11 +38,19 @@ public class ChannelServer extends AbstractServer {
     @Override
     public void stop() {
         if (nettyChannel == null) {
-            throw new IllegalStateException("Must start ChannelServer before stopping it");
+            return;
         }
 
         nettyChannel.close().syncUninterruptibly();
-        parentGroup.shutdownGracefully();
-        childGroup.shutdownGracefully();
+        nettyChannel = null;
+
+        if (parentGroup != null) {
+            parentGroup.shutdownGracefully();
+            parentGroup = null;
+        }
+        if (childGroup != null) {
+            childGroup.shutdownGracefully();
+            childGroup = null;
+        }
     }
 }

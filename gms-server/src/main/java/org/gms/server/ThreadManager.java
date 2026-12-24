@@ -42,14 +42,22 @@ public class ThreadManager {
     }
 
     public void start() {
+        if (executorService != null && !executorService.isShutdown()) {
+            return;
+        }
         // 注意，虚拟线程不建议池化，所以也不需要拒绝策略
         executorService = Executors.newVirtualThreadPerTaskExecutor();
     }
 
     public void stop() {
-        executorService.shutdown();
+        ExecutorService executor = executorService;
+        if (executor == null || executor.isShutdown()) {
+            return;
+        }
+
+        executor.shutdown();
         try {
-            boolean ignore = executorService.awaitTermination(5, MINUTES);
+            boolean ignore = executor.awaitTermination(5, MINUTES);
         } catch (InterruptedException ignore) {
 
         }

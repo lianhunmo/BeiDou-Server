@@ -19,6 +19,10 @@ public class LoginServer extends AbstractServer {
 
     @Override
     public void start() {
+        if (channel != null) {
+            return;
+        }
+
         parentGroup = new NioEventLoopGroup();
         childGroup = new NioEventLoopGroup();
         ServerBootstrap bootstrap = new ServerBootstrap()
@@ -32,11 +36,19 @@ public class LoginServer extends AbstractServer {
     @Override
     public void stop() {
         if (channel == null) {
-            throw new IllegalStateException("Must start LoginServer before stopping it");
+            return;
         }
 
         channel.close().syncUninterruptibly();
-        parentGroup.shutdownGracefully();
-        childGroup.shutdownGracefully();
+        channel = null;
+
+        if (parentGroup != null) {
+            parentGroup.shutdownGracefully();
+            parentGroup = null;
+        }
+        if (childGroup != null) {
+            childGroup.shutdownGracefully();
+            childGroup = null;
+        }
     }
 }

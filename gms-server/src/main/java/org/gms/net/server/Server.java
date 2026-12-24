@@ -104,6 +104,7 @@ public class Server {
     private static final Set<Integer> activeFly = new HashSet<>();
     private static final Map<Integer, Integer> couponRates = new HashMap<>(30);
     private static final List<Integer> activeCoupons = new LinkedList<>();
+    private static final long CHANNEL_SHUTDOWN_TIMEOUT_MILLIS = 60_000L;
     private ChannelDependencies channelDependencies;
 
     private LoginServer loginServer;
@@ -1713,11 +1714,18 @@ public class Server {
         hpMpAlertService.clear();
 
         for (Channel ch : getAllChannels()) {
+            long deadline = System.currentTimeMillis() + CHANNEL_SHUTDOWN_TIMEOUT_MILLIS;
             while (!ch.finishedShutdown()) {
+                if (System.currentTimeMillis() > deadline) {
+                    log.error(I18nUtil.getLogMessage("Server.shutdownInternal.error1"),
+                            new IllegalStateException("channel shutdown timeout: world " + ch.getWorld() + ", channel " + ch.getId()));
+                    break;
+                }
                 try {
                     Thread.sleep(1000);
                 } catch (InterruptedException ie) {
                     log.error(I18nUtil.getLogMessage("Server.shutdownInternal.error1"), ie);
+                    break;
                 }
             }
         }

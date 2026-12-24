@@ -99,7 +99,7 @@ public final class Channel {
     private final List<ExpeditionType> expedType = new ArrayList<>();
     private final Set<MapleMap> ownedMaps = Collections.synchronizedSet(Collections.newSetFromMap(new WeakHashMap<>()));
     private Event event;
-    private boolean finishedShutdown = false;
+    private volatile boolean finishedShutdown = false;
     private final Set<Integer> usedMC = new HashSet<>();
 
     private int usedDojo = 0;
@@ -185,11 +185,11 @@ public final class Channel {
     }
 
     public synchronized void shutdown() {
-        try {
-            if (finishedShutdown) {
-                return;
-            }
+        if (finishedShutdown) {
+            return;
+        }
 
+        try {
             log.info(I18nUtil.getLogMessage("Channel.shutdown.info1"), world, channel);
 
             closeAllMerchants();
@@ -207,10 +207,13 @@ public final class Channel {
 
             channelServer.stop();
 
-            finishedShutdown = true;
             log.info(I18nUtil.getLogMessage("Channel.shutdown.info2"), world, channel);
         } catch (Exception e) {
-            log.info(I18nUtil.getLogMessage("Channel.shutdown.error1"), world, channel, e.getMessage(), e);
+            log.error(I18nUtil.getLogMessage("Channel.shutdown.error1"), world, channel, e.getMessage(), e);
+        } finally {
+            // 无论关闭过程中是否抛出异常，都必须标记为已关闭：
+            // Server.doShutdownInternal 会等待该标志，否则关服线程将永久卡住。
+            finishedShutdown = true;
         }
     }
 
