@@ -7,6 +7,7 @@ var OldTitle = "#e【BeiDou】技能学习中心#n\r\n";
 var status = -1;
 var lastSkillInfo = null;
 var resultType = "";
+var forgetTargets = [];
 
 var SKILL_FLASH_JUMP = 4111006;      // 飞侠二段跳
 var KEY_FLASH_JUMP = 68;             // 键盘 F10 键
@@ -37,6 +38,7 @@ function start() {
     status = -1;
     lastSkillInfo = null;
     resultType = "";
+    forgetTargets = [];
     action(1, 0, 0);
 }
 
@@ -56,6 +58,10 @@ function action(mode, type, selection) {
         handleSkillSelection(selection);
     } else if (status === 2) {
         handleResultSelection(selection);
+    } else if (status === 3) {
+        handleForgetSelection(selection);
+    } else if (status === 4) {
+        handleForgetResultSelection(selection);
     }
 }
 
@@ -93,7 +99,8 @@ function showSkillList() {
         text += "#L2##r#s" + SKILL_SPEED_INFUSION + "# #q" + SKILL_SPEED_INFUSION + "##k（四转职业专属解锁，绑定 #eF12#n 键）#l\r\n\r\n";
     }
 
-    text += "#L3#取消退出#l";
+    text += "#L3#遗忘额外学习的技能（等级归零）#l\r\n\r\n";
+    text += "#L4#取消退出#l";
 
     cm.sendSimple(text);
 }
@@ -121,6 +128,10 @@ function handleSkillSelection(selection) {
             keyName = "#eF12#n 键";
             break;
         case 3:
+            status = 2;
+            showForgetList();
+            return;
+        case 4:
             cm.dispose();
             return;
         default:
@@ -323,4 +334,146 @@ function bindSkill(skillId, skillName, keyCode, keyName, alreadyLearned) {
     } catch (e) {
         return {success: false, message: "绑定异常：" + e.toString()};
     }
+}
+
+function showForgetList() {
+    var player = cm.getPlayer();
+    forgetTargets = [];
+
+    var candidates = [SKILL_FLASH_JUMP, SKILL_TELEPORT, SKILL_SPEED_INFUSION];
+
+    var text = OldTitle;
+    text += "选择要遗忘的技能，遗忘后该技能等级将归零：#n\r\n\r\n";
+    text += "#b════════════════════════════════#k\r\n\r\n";
+
+    for (var i = 0; i < candidates.length; i++) {
+        var level = player.getSkillLevel(candidates[i]);
+        if (level > 0) {
+            text += "#L" + forgetTargets.length + "#b#s" + candidates[i] + "# #q" + candidates[i] +
+                "##k（当前等级 " + level + "，遗忘后归零）#l\r\n\r\n";
+            forgetTargets.push(candidates[i]);
+        }
+    }
+
+    if (forgetTargets.length === 0) {
+        text += "#r当前没有已学习的额外技能可供遗忘。#k\r\n\r\n";
+        text += "#L0#返回技能列表#l";
+    } else {
+        text += "#L" + forgetTargets.length + "#遗忘全部额外技能（等级全部归零）#l\r\n\r\n";
+        text += "#L" + (forgetTargets.length + 1) + "#返回技能列表#l";
+    }
+
+    cm.sendSimple(text);
+}
+
+function handleForgetSelection(selection) {
+    var learnedCount = forgetTargets.length;
+
+    if (learnedCount === 0) {
+        if (selection === 0) {
+            status = 0;
+            showSkillList();
+        } else {
+            cm.dispose();
+        }
+        return;
+    }
+
+    var allIndex = learnedCount;
+    var backIndex = learnedCount + 1;
+
+    if (selection === backIndex) {
+        status = 0;
+        showSkillList();
+        return;
+    }
+
+    var targets = [];
+    if (selection === allIndex) {
+        for (var i = 0; i < learnedCount; i++) {
+            targets.push(forgetTargets[i]);
+        }
+    } else if (selection >= 0 && selection < learnedCount) {
+        targets.push(forgetTargets[selection]);
+    } else {
+        cm.dispose();
+        return;
+    }
+
+    var result = forgetSkills(targets);
+    status = 3;
+    showForgetResult(result);
+}
+
+function showForgetResult(result) {
+    var text = OldTitle;
+    text += "#b════════════════════════════════#k\r\n";
+
+    if (result.success) {
+        text += "#e#g遗忘成功！#k#n\r\n";
+    } else {
+        text += "#e#r遗忘失败！#k#n\r\n";
+    }
+
+    text += "#b════════════════════════════════#k\r\n\r\n";
+    text += result.message;
+    text += "\r\n\r\n#b════════════════════════════════#k\r\n\r\n";
+    text += "#L0#返回技能列表#l\r\n";
+    text += "#L1#完成并退出#l";
+
+    cm.sendSimple(text);
+}
+
+function handleForgetResultSelection(selection) {
+    if (selection === 0) {
+        status = 0;
+        showSkillList();
+    } else {
+        cm.dispose();
+    }
+}
+
+function forgetSkills(skillIds) {
+    var player = cm.getPlayer();
+    var messages = [];
+    var success = true;
+
+    try {
+        var SkillFactory = Java.type('org.gms.client.SkillFactory');
+
+        for (var i = 0; i < skillIds.length; i++) {
+            var skillId = skillIds[i];
+            var skill = SkillFactory.getSkill(skillId);
+
+            if (skill == null) {
+                messages.push("#r技能定义不存在 (ID: " + skillId + ")#k");
+                success = false;
+                continue;
+            }
+
+            if (player.getSkillLevel(skillId) <= 0) {
+                messages.push("技能 #q" + skillId + "# 尚未学习，无需遗忘。");
+                continue;
+            }
+
+            player.changeSkillLevel(skill, -1, -1, -1);
+            messages.push("#g已遗忘技能 #q" + skillId + "#，等级已归零。#k");
+        }
+    } catch (e) {
+        return {success: false, message: "遗忘异常：" + e.toString()};
+    }
+
+    if (success) {
+        try {
+            player.saveCharToDB(true);
+            messages.push("#b[持久化状态]#k 技能状态已同步保存至数据库。");
+        } catch (e) {
+            // 忽略非致命存盘通知异常
+        }
+    }
+
+    return {
+        success: success,
+        message: messages.join("\r\n\r\n")
+    };
 }
