@@ -1,6 +1,6 @@
 -- 地图缓存淘汰扫描间隔（毫秒）：每隔该时长扫描各频道空闲地图并回收，用于抑制地图缓存随运行时间单调增长
 INSERT INTO `game_config`(`config_type`, `config_sub_type`, `config_clazz`, `config_code`, `config_value`, `config_desc`, `update_time`)
-SELECT 'server', 'Game Mechanics', 'java.lang.Long', 'map_cache_evict_interval', '60000', 'map_cache_evict_interval', '2026-12-20 00:00:00'
+SELECT 'server', 'Game Mechanics', 'java.lang.Long', 'map_cache_evict_interval', '3600000', 'map_cache_evict_interval', '2026-12-20 00:00:00'
 WHERE NOT EXISTS (
     SELECT 1 FROM `game_config` WHERE `config_code` = 'map_cache_evict_interval'
 );
