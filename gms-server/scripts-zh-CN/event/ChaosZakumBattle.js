@@ -121,9 +121,9 @@ function setup(channel) {
  */
 function playerEntry(eim, player) {
     // 未经历过重生的角色无法进入进阶扎昆副本
-    if (!GameConfig.getServerBoolean("use_rebirth_system") || player.getReborns() < 1) {
+    if (eim.isEventLeader(player) && (!GameConfig.getServerBoolean("use_rebirth_system") || player.getReborns() < 1)) {
         eim.unregisterPlayer(player);
-        player.dropMessage(5, "[远征队] 进阶扎昆只对经历过重生的冒险者开放，你已被移出远征队。");
+        player.dropMessage(5, "[远征队] 进阶扎昆要求开启远征队的队长是经历过重生的冒险者，你已被移出远征队。");
         return;
     }
 
