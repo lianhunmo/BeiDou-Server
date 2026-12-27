@@ -1232,6 +1232,25 @@ public class StatEffect {
         return bounds;
     }
 
+    /**
+     * 技能攻击框（WZ 中的 lt/rb）相对角色原点的最大可达距离平方。
+     *
+     * <p>外挂距离检测用这个值按技能实际配置的攻击范围推导阈值，避免在检测代码里
+     * 为每个技能写死距离常量；改动 wz 后阈值会自动跟随。</p>
+     */
+    public int getAttackBoxReachSq() {
+        if (!hasBoundingBox()) {
+            return 0;
+        }
+        long maxDx = Math.max(Math.abs((long) lt.x), Math.abs((long) rb.x));
+        long maxDy = Math.max(Math.abs((long) lt.y), Math.abs((long) rb.y));
+        // 全屏技能（如极限回响）会把范围设成 Integer.MIN/MAX，这里直接按最大有效距离封顶
+        if (maxDx > 10000 || maxDy > 10000) {
+            return Integer.MAX_VALUE;
+        }
+        return (int) (maxDx * maxDx + maxDy * maxDy);
+    }
+
     public int getBuffLocalDuration() {
         return !GameConfig.getServerBoolean("use_buff_everlasting") ? duration : Integer.MAX_VALUE;
     }

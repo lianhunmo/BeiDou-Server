@@ -40,15 +40,46 @@ import java.sql.Connection;
 import java.sql.PreparedStatement;
 import java.sql.ResultSet;
 import java.sql.SQLException;
+import java.util.ArrayDeque;
+import java.util.Deque;
 import java.util.HashMap;
 import java.util.LinkedList;
 import java.util.List;
+import java.util.Map;
 
 import static java.util.concurrent.TimeUnit.SECONDS;
 
 public class MapFactory {
     private static final Data nameData = DataProviderFactory.getDataProvider(WZFiles.STRING).getData("Map.img");
     private static final DataProvider mapSource = DataProviderFactory.getDataProvider(WZFiles.MAP);
+    private static final Map<Integer, Data> mapNameIndex = new HashMap<>();
+
+    static {
+        if (nameData != null) {
+            Deque<Data> queue = new ArrayDeque<>();
+            queue.add(nameData);
+            while (!queue.isEmpty()) {
+                Data current = queue.poll();
+                for (Data child : current) {
+                    queue.add(child);
+                    String childName = child.getName();
+                    if (childName == null || childName.isEmpty() || childName.length() > 9) {
+                        continue;
+                    }
+                    boolean numeric = true;
+                    for (int i = 0; i < childName.length(); i++) {
+                        if (!Character.isDigit(childName.charAt(i))) {
+                            numeric = false;
+                            break;
+                        }
+                    }
+                    if (numeric) {
+                        mapNameIndex.putIfAbsent(Integer.parseInt(childName), child);
+                    }
+                }
+            }
+        }
+    }
 
     private static void loadLifeFromWz(MapleMap map, Data mapData) {
         for (Data life : mapData.getChildByPath("life")) {
@@ -371,7 +402,7 @@ public class MapFactory {
         return mapName;
     }
 
-    private static String getMapStringName(int mapid) {
+    private static String getMapStringSection(int mapid) {
         StringBuilder builder = new StringBuilder();
         if (mapid < 100000000) {
             builder.append("maple");
@@ -381,6 +412,8 @@ public class MapFactory {
             builder.append("ossyria");
         } else if (mapid >= MapId.ELLIN_FOREST && mapid < 400000000) {
             builder.append("elin");
+        } else if (mapid >= 500000000 && mapid < 502000000) {
+            builder.append("thai");
         } else if (mapid >= MapId.SINGAPORE && mapid < 560000000) {
             builder.append("singapore");
         } else if (mapid >= MapId.NEW_LEAF_CITY && mapid < 620000000) {
@@ -397,6 +430,8 @@ public class MapFactory {
             builder.append("HalloweenGL");
         } else if (mapid >= 683000000 && mapid < 684000000) {
             builder.append("event");
+        } else if (mapid >= 700000000 && mapid < 800000000) {
+            builder.append("china");
         } else if (mapid >= MapId.MUSHROOM_SHRINE && mapid < 900000000) {
             if ((mapid >= 889100000 && mapid < 889200000)) {
                 builder.append("etc");
@@ -406,24 +441,60 @@ public class MapFactory {
         } else {
             builder.append("etc");
         }
-        builder.append("/").append(mapid);
         return builder.toString();
     }
 
     public static String loadPlaceName(int mapid) {
+        return loadMapString(mapid, "mapName");
+    }
+
+    public static String loadStreetName(int mapid) {
+        return loadMapString(mapid, "streetName");
+    }
+
+    private static String loadMapString(int mapid, String key) {
         try {
-            return DataTool.getString("mapName", nameData.getChildByPath(getMapStringName(mapid)), "");
+            String section = getMapStringSection(mapid);
+            String[] sections = "etc".equals(section) ? new String[]{section} : new String[]{section, "etc"};
+            for (String name : sections) {
+                Data data = nameData == null ? null : findMapStringData(nameData.getChildByPath(name), Integer.toString(mapid));
+                if (data == null) {
+                    continue;
+                }
+                String value = DataTool.getString(key, data, "");
+                if (value != null && !value.isEmpty()) {
+                    return value;
+                }
+            }
+            Data indexed = mapNameIndex.get(mapid);
+            if (indexed != null) {
+                String value = DataTool.getString(key, indexed, "");
+                if (value != null && !value.isEmpty()) {
+                    return value;
+                }
+            }
+            return "";
         } catch (Exception e) {
             return "";
         }
     }
 
-    public static String loadStreetName(int mapid) {
-        try {
-            return DataTool.getString("streetName", nameData.getChildByPath(getMapStringName(mapid)), "");
-        } catch (Exception e) {
-            return "";
+    private static Data findMapStringData(Data data, String name) {
+        if (data == null) {
+            return null;
         }
+        Deque<Data> queue = new ArrayDeque<>();
+        queue.add(data);
+        while (!queue.isEmpty()) {
+            Data current = queue.poll();
+            for (Data child : current) {
+                if (name.equals(child.getName())) {
+                    return child;
+                }
+                queue.add(child);
+            }
+        }
+        return null;
     }
 
     public static String getMapIdByLifeId(int lifeId) {

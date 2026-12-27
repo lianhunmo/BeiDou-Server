@@ -74,6 +74,26 @@ public abstract class AbstractDealDamageHandler extends AbstractPacketHandler {
 
     private static final Logger log = LoggerFactory.getLogger(ItemPickupHandler.class);
 
+    /**
+     * 伤害告警倍数。maxWithCrit 已按 WZ 中配置的技能伤害（damage/attackCount/bulletCount 以及暴击）算得，
+     * 这里只留出客户端暴击、元素克制、加成叠加等合理浮动，避免正常伤害被误报。
+     */
+    private static final double DAMAGE_HACK_ALERT_MULTIPLIER = 2.0;
+    /**
+     * 距离加分（累计封禁）倍数，用于拦截明显超出 WZ 配置的伤害。
+     */
+    private static final double DAMAGE_HACK_BAN_MULTIPLIER = 6.0;
+    /**
+     * 距离检测的基础同步余量（距离平方）。技能攻击框（WZ lt/rb）已经覆盖了技能本身的可达范围，
+     * 这里只留出角色与怪物位置同步、怪物碰撞框宽度等误差。
+     */
+    private static final double DISTANCE_HACK_BASE_SLACK_SQ = 200000.0;
+    /**
+     * 距离检测触发倍数。命中位置刚擦出阈值时不立刻记分，留出一档网络/位置同步抖动，
+     * 明显超出（如瞬移、远程改包）才会累计。
+     */
+    private static final double DISTANCE_HACK_TRIGGER_TOLERANCE = 1.25;
+
     private static int decodeDamage(int encodedDamage) {
         return encodedDamage < 0 ? encodedDamage & Integer.MAX_VALUE : encodedDamage;
     }
@@ -249,7 +269,7 @@ public abstract class AbstractDealDamageHandler extends AbstractPacketHandler {
             for (Integer oned : attack.allDamage.keySet()) {
                 final Monster monster = map.getMonsterByOid(oned);
                 if (monster != null) {
-                    double distanceToDetect = 200000.0;
+                    double distanceToDetect = DISTANCE_HACK_BASE_SLACK_SQ;
 
                     if (attack.ranged) {
                         distanceToDetect += 400000;
@@ -263,21 +283,12 @@ public abstract class AbstractDealDamageHandler extends AbstractPacketHandler {
                         distanceToDetect += 200000; // Arans have extra range over normal warriors.
                     }
 
-                    if (attack.skill == Aran.COMBO_SMASH || attack.skill == Aran.BODY_PRESSURE) {
-                        distanceToDetect += 40000;
-                    } else if (attack.skill == Bishop.GENESIS || attack.skill == ILArchMage.BLIZZARD || attack.skill == FPArchMage.METEOR_SHOWER) {
-                        distanceToDetect += 275000;
-                    } else if (attack.skill == Hero.BRANDISH || attack.skill == DragonKnight.SPEAR_CRUSHER || attack.skill == DragonKnight.POLE_ARM_CRUSHER) {
-                        distanceToDetect += 40000;
-                    } else if (attack.skill == DragonKnight.DRAGON_ROAR || attack.skill == SuperGM.SUPER_DRAGON_ROAR) {
-                        distanceToDetect += 250000;
-                    } else if (attack.skill == Shadower.BOOMERANG_STEP || attack.skill == ILArchMage.CHAIN_LIGHTNING) {
-                        distanceToDetect += 60000;
-                    } else if (attack.skill == Buccaneer.DRAGON_STRIKE) {
-                        // 龙之怒的客户端攻击范围较长，且近战包没有额外携带权威攻击原点，
-                        // 需要给距离检测留出一档同步误差余量，避免擦边命中被误判。
-                        distanceToDetect += 100000;
+                    // 距离余量按 WZ 中配置的技能攻击框（lt/rb）推导：技能实际能命中多远，
+                    // 阈值就放宽多远，不再为每个技能写死常量，改 wz 后阈值自动跟随。
+                    if (attackEffect != null && attackEffect.hasBoundingBox()) {
+                        distanceToDetect += attackEffect.getAttackBoxReachSq();
                     }
+                    distanceToDetect *= DISTANCE_HACK_TRIGGER_TOLERANCE;
 
                     if (!skipDistanceHack) {
                         boolean checkDistance = true;
@@ -1057,13 +1068,13 @@ public abstract class AbstractDealDamageHandler extends AbstractPacketHandler {
                     maxWithCrit *= 2;
                 }
 
-                // Warn if the damage is over 1.5x what we calculated above.
-                if (!skipDamageAlert && damage > maxWithCrit * 1.5) {
+                // Warn if the damage is over the WZ-derived max by a safe margin.
+                if (!skipDamageAlert && damage > maxWithCrit * DAMAGE_HACK_ALERT_MULTIPLIER) {
                     AutobanFactory.DAMAGE_HACK.alert(chr, "DMG: " + damage + " MaxDMG: " + maxWithCrit + " SID: " + ret.skill + " MobID: " + (monster != null ? monster.getId() : "null") + " Map: " + chr.getMap().getMapName() + " (" + chr.getMapId() + ")");
                 }
 
-                // Add a ab point if its over 5x what we calculated.
-                if (!skipDamageAlert && damage > maxWithCrit * 5) {
+                // Add a ab point if its far over the WZ-derived max.
+                if (!skipDamageAlert && damage > maxWithCrit * DAMAGE_HACK_BAN_MULTIPLIER) {
                     AutobanFactory.DAMAGE_HACK.addPoint(chr.getAutoBanManager(), "DMG: " + damage + " MaxDMG: " + maxWithCrit + " SID: " + ret.skill + " MobID: " + (monster != null ? monster.getId() : "null") + " Map: " + chr.getMap().getMapName() + " (" + chr.getMapId() + ")");
                 }
 
