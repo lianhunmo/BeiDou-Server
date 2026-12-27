@@ -58,7 +58,7 @@ function action(mode, type, selection) {
                     cm.gainItem(5152001, 1);
                     cm.sendOk("好好享受吧！");
                 } else
-                    cm.sendOk(""你没有足够的金币购买优惠券！"");
+                    cm.sendOk("你没有足够的金币购买优惠券！");
                 cm.dispose();
             } else if (selection == 2) {
                 facenew = Array();
