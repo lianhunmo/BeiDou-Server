@@ -1674,7 +1674,8 @@ public class ItemInformationProvider {
     }
 
     public int getCardMobId(int id) {
-        return monsterBookID.get(id);
+        Integer mobId = monsterBookID.get(id);
+        return mobId != null ? mobId : 0;
     }
 
     public boolean isUntradeableOnEquip(int itemId) {

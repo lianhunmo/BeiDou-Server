@@ -559,7 +559,8 @@ public class PacketCreator {
     private static void addMonsterBookInfo(OutPacket p, Character chr) {
         p.writeInt(chr.getMonsterBookCover()); // cover
         p.writeByte(0);
-        Map<Integer, Integer> cards = chr.getMonsterBook().getCards();
+        MonsterBook book = chr.getMonsterBook();
+        Map<Integer, Integer> cards = book != null ? book.getCards() : Map.of();
         p.writeShort(cards.size());
         for (Entry<Integer, Integer> all : cards.entrySet()) {
             p.writeShort(all.getKey() % 10000); // Id
@@ -2719,11 +2720,13 @@ public class PacketCreator {
         String allianceName = "";
         if (chr.getGuildId() > 0) {
             Guild mg = Server.getInstance().getGuild(chr.getGuildId());
-            guildName = mg.getName();
+            if (mg != null) {
+                guildName = mg.getName();
 
-            Alliance alliance = Server.getInstance().getAlliance(chr.getGuild().getAllianceId());
-            if (alliance != null) {
-                allianceName = alliance.getName();
+                Alliance alliance = Server.getInstance().getAlliance(mg.getAllianceId());
+                if (alliance != null) {
+                    allianceName = alliance.getName();
+                }
             }
         }
         p.writeString(guildName);
@@ -2756,16 +2759,25 @@ public class PacketCreator {
         } else {
             p.writeByte(0);
         }
-        p.writeByte(chr.getCashShop().getWishList().size());
-        for (int sn : chr.getCashShop().getWishList()) {
+        CashShop cashShop = chr.getCashShop();
+        List<Integer> wishList = cashShop != null ? cashShop.getWishList() : List.of();
+        p.writeByte(wishList.size());
+        for (int sn : wishList) {
             p.writeInt(sn);
         }
 
         MonsterBook book = chr.getMonsterBook();
-        p.writeInt(book.getBookLevel());
-        p.writeInt(book.getNormalCard());
-        p.writeInt(book.getSpecialCard());
-        p.writeInt(book.getTotalCards());
+        int bookLevel = 0, normalCard = 0, specialCard = 0, totalCards = 0;
+        if (book != null) {
+            bookLevel = book.getBookLevel();
+            normalCard = book.getNormalCard();
+            specialCard = book.getSpecialCard();
+            totalCards = book.getTotalCards();
+        }
+        p.writeInt(bookLevel);
+        p.writeInt(normalCard);
+        p.writeInt(specialCard);
+        p.writeInt(totalCards);
         p.writeInt(chr.getMonsterBookCover() > 0 ? ItemInformationProvider.getInstance().getCardMobId(chr.getMonsterBookCover()) : 0);
         Item medal = chr.getInventory(InventoryType.EQUIPPED).getItem((short) -49);
         if (medal != null) {

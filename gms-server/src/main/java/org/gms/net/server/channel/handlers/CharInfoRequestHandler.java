@@ -23,6 +23,7 @@ package org.gms.net.server.channel.handlers;
 
 import org.gms.client.Character;
 import org.gms.client.Client;
+import org.gms.config.GameConfig;
 import org.gms.net.AbstractPacketHandler;
 import org.gms.net.packet.InPacket;
 import org.gms.server.maps.MapObject;
@@ -38,7 +39,7 @@ public final class CharInfoRequestHandler extends AbstractPacketHandler {
         if (target != null) {
             if (target instanceof Character player) {
 
-                if (c.getPlayer().getId() != player.getId()) {
+                if (c.getPlayer().getId() != player.getId() && GameConfig.getServerBoolean("use_export_excluded_items_on_char_info")) {
                     player.exportExcludedItems(c);
                 }
                 c.sendPacket(PacketCreator.charInfo(player));
